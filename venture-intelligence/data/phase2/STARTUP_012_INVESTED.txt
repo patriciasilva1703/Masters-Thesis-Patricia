@@ -1,0 +1,98 @@
+    Query successful
+
+Slide 1: Title Slide
+
+ma STARTUP_NAME Location is key to your success, we help you calculate its potential.
+
+Slide 2: What is STARTUP_NAME
+
+STARTUP_NAME. STARTUP_NAME is web app that predicts customer needs and potential sales at specific address, helping to create winning sales strategy
+
+Slide 3: Traditional Retail
+
+STARTUP_NAME. TRADITIONAL RETAIL location is key success factor for majority of businesses - and knowledge about it can make a difference... 85% of consumers prefer brick & mortar over online stores Still over 300 000 retail companies open in Europe each year, out of which 20% fail within first year of operations For existing stores, price or product optimization to local environment can yield up to 20% uplift in profit
+
+Slide 4: FMCG, E-Commerce & Others
+
+STARTUP_NAME. FMCG, E-COMMERCE & OTHERS ...even for sectors that are not associated with brick & mortal stores or scaling back Sectors reducing brick & mortal presence (e.g. banks) spend millions EUR to understand how to scale back adequately FMCG companies invest more and more in understanding product demand on zipcode level to optimize promo & marketing budgets Even e-commerce giants (e.g. Uber and AirBnB) run analyses to understand potential of locations for expansion and optimization
+
+Slide 5: Difficulty Understanding Location
+
+Aveiro/ Move Rin Esteira das Frades Esgueira Cale da Same 930 ROQUE Canal das Piranlides N23 Aveiro IPS AS Aveiro How much Rent cost? Canal do Paraiso competition? Calão Terminal Sul- Porto de Aveiro Presa Parque qua độ Pega Rua do Freita Peoro N109 Logistica do STARTUP_NAME. Formonal Nolte Porto Tamal Roll 109-2 however, understanding location is difficult as data is not widely available and is hard to interpret if you were to place a restaurant in Aveiro, would you know which location has highest potential? Rua de Entre Campos Rua do Santuário Rua do Santuário M590 Rua Nova Rua Padre Lé Rua da Saudade M591 Gafanha da Encarnação Rua da Escola Rue 2 Rua Rua 25 de Abril via da Colónia Agricola Pour the Junke Rua 1 N587 Rio HOCO Ria Boco Gafanha de Aquem Adequate customer segment? Rua da Barra Universidade de Aveira Rua Nova How many potential Aradas customers? Ara Verdemilho Industrial das Aradas Rua da Coutada ICT N109 Rua da Agra Rua do Buraqal RUA Bom Sucesso MS86 Vilar Quir G São Berr N235 M584-2 Mauricia N335 Rua das Rua Pedra Mour
+
+Slide 6: Tool Proposal
+
+STARTUP_NAME. Q STARTUP_NAME. RAPORTY | AVEIRO Okoliczni Mieszkańcy WITVALIZACJA CACDEN MICS( ة what if you could use a tool telling how many clients & sales you can expect in specific address? WIEKU × Aveiro 300 EURO Cal Pataiso 350 EURO EVO Presa nal Sul to de eiro qua da Pega Parque Inainte D. Pearo N100 Rio Baco Universidade de Aveira Rua Nova 200 EURO Rio co 400 EURO Rua da CO ICT Verdemilho Aradas Area industrial das Aradas N109 Rua da Agra Rua do Buraqal Rua Vilar N235 Mauric 12:32 PM Sa
+
+Slide 7: Data to Insights
+
+STARTUP_NAME. can do just that! we turn data from many sources into insights to make better location decisions DATA Re Local inhabitants Pedestrian & car traffic Behavioral profiles Property lease cost Competition presence Infrastructure STARTUP_NAME ☑ ☑ INSIGHTS What is sales potential here? Where are white spots with no competition? How to adjust products and pricing?
+
+Slide 8: Online SaaS Tool
+
+STARTUP_NAME.
+we created it as easy to use online SaaS tool so everybody can use it, getting complex insights in few mouse clicks STARTUP_NAME NOWY RAPORT STARTUP_NAME RAPORTY SKLEP Θρ NOWE POSZUKIWANIE TWOJE PROJEKTY X WIZUALIZACIA A A هر 2 *
+
+DX the Le STARTUP_NAME. RAPORTY | AVEIRO 12:31 PM Cam Stare Miasto Cracow Grzegorzki
+
+Slide 9: Use Case - Validation
+
+~ STARTUP_NAME. use case: we deliver value by analyzing location to validate its potential (I/V) ΔΟΔΟ 129008400 EUR Δ∘∘​ 1. 4 321 000 EUR 2. 72 000 EUR 999 444 49 ९ 49 9 3. Polish Pizza Chain Upload a list of your selected addresses for investment Select key metrics important for your business (population, competition, infrastructure) Review report and ranking of your locations and select ideal one
+
+Slide 10: Use Case - Scanning
+
+STARTUP_NAME. use case: we deliver value by scanning all Poland to select most promising addresses (II/V) QR 4 49 4 949 수 4 New Bakery nearby 수 94 4 Fast Food Chain
+
+    Prepare a list of key success factors for your business (e.g. # and types of clients and competition)
+
+    Specify search area and thresholds (e.g. at least 50 000 clients, no competition, in all of Poland)
+
+    Receive a list of areas and addresses that are suitable for your business 
+
+Slide 11: Use Case - Advertising
+
+we deliver value by helping choose most suitable ad for local inhabitants (III/V) STARTUP_NAME. use case: we deliver value by helping choose most suitable ad for local inhabitants (III/V) bd 4804 Polish Marketing Platform
+
+    Connect your service via API to STARTUP_NAME engine 4 49 QR 49 PP 9
+
+    Request data on local environment and characteristics via API
+
+    Use the data to better match customer with adverts and achieve higher conversion 
+
+Slide 12: Use Case - Expansion Strategy
+
+STARTUP_NAME. use case: we deliver value by planning expansion strategy matching supply & demand (IV/V) ΔΟΔ △ △ 4۵۰ Δ △ Δ △ ΔΟΔ Portuguese Food Chain
+
+    949 Specify key factors driving for sales in local area (e.g. no of offices)
+
+    Upload list of your supply points / warehouses / service providers
+
+    O Analyze best places to expand taking into the consideration sales potential and logistics costs 
+
+Slide 13: Use Case - Customer Satisfaction
+
+we deliver value by improving customer satisfaction via VAS in B2B2C (V/V) STARTUP_NAME. use case: we deliver value by improving customer satisfaction via VAS in B2B2C (V/V) 49499 749 49 ९ Polish Bank 49
+
+    Offer STARTUP_NAME for free to your customers as VAS, increasing your core product sales 4994 49 ΔΩ 99
+
+    Leverage STARTUP_NAME in sales process, e.g. by consulting investment potential during loan application 
+
+Slide 14: Competition
+
+STARTUP_NAME. we outpace competitors by being scalable and providing insights instead of data visualization ONLINE APPS DIRECT COMPETITION geoblink GIS & DATA SCIENCE CONSULTING INDIRECT COMPETITION DataWise Locit G GFK GEOFABRIK pwc provide data visualization, not insights surprisingly, not scalable - mostly tailor-made projects expensive due to human analytics required form of outputs not adjusted to clients needs pwc GFK INSIGHTS STARTUP_NAME. SCALABILITY geoblink Locit G DataWise mapidea GEOFABRUK CARTO
+
+Slide 15: Expansion Plans
+
+STARTUP_NAME. and in many countries, we can be the first to deliver such service No direct competition Direct competition (i.e. solutions integrating data with web app for analytics and insights): Geoblink in Spain Expansion plans of direct competition Geoblink in UK & France Direct competition, but only in data visualization (no analytics or insights) Loclt - Poland Mapldea - Portugalia Atlas - Niemcy
+
+Slide 16: Clients and Traction
+
+STARTUP_NAME. our advantage is proven by interest of clients and secured deals & pilots despite early stage POLAND PORTUGAL secured pilots / committed deals Polish Bank pollster BURGER KIING tele netsprint SONAEMC eat Tasty negotiations Jerónimo Martins BAIN & COMPANY MEDICOVER leads / meetings SKANSKA Putka plus Piece Cubernie JLL Jerónimo Martins PHILIP MORRIS
+
+Slide 17: Team
+
+STARTUP_NAME. we are a strong Team with extensive experience in data science and using data for strategic decision-making in business [Name Removed] Founder / Product development experience in geoanalytical projects for large banks and retailers expertise in data science and IT development 3 years of experience in business consulting in The Boston Consulting Group and PwC [Name Removed] Marketing B2B marketing experience from Mercedes and JTI [Name Removed] Front-end dev. Experience in many commercial project & running own software house [Name Removed] Founder / Sales & Partnerships more than 10 years experience in B2B sales former CEE Supercomputing Sales Manager in IBM former Development & Collaboration Director in University of Warsaw expertise in big data & machine learning [Name Removed] Data science Scientific work (med / nuclear data) in Russia, Iran & Columbia [Name Removed] Backend developer Graduate of IT and Econometrics, with experience in Python in personal projects
+
+Slide 18: Forecast and Investment
+
+STARTUP_NAME. due to high interest we are running into capacity issues additional funding will allow use to secure all opportunities FORECASTED REVENUE (EUR) WITH INVESTMENT WITH INVESTMENTOUT 764 585 1 212 052 681 864 1 767 037 1 048 063 391 816 371 464 127 400 184 931 62 938 2018 2019 2020 2021 2022 Funding required for: • 3 FTEs data scientist, front-end developer & back-end developer • Pilots related investments (external development, data) Running offices in Lisbon and Warsaw Marketing expenses • Travel costs Enables: Expansion to Portugal and other countries Development of new products requested in pilots Higher sales capacity

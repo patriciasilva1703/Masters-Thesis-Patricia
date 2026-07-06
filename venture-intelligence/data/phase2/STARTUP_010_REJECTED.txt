@@ -1,0 +1,157 @@
+Slide 1: STARTUP_NAME INSURANCE SOFTWARE
+
+STARTUP_NAME INSURANCE SOFTWARE
+
+Slide 2: Challenges and targets
+
+Is the current Damage vehicles market satisfying all the users? Targets / users: Insurance companies STARTUP_NAME Rent-a-car companies Windshield repair shops Insured
+
+Major challenges to be solved: Poor vehicle/risk's assessment No quality control Fraud Cycle time
+
+Slide 3: Problem Big Picture
+
+STARTUP_NAME The Global Automotive Aftermarket Glass Market size is expected to reach $4.4 billion by 2025, rising at a market growth of 4.5% CAGR during the forecast period. (...) Portugal (2021): €90 Million Global Automotive Aftermarket Glass Market (2019-2025)
+
+% of windshields replaced in Portugal after insurance underwriting: 0-90 days: 12,50% 90-180 days: 9,50% 180-365 days: 14,00%
+
+    1 year: 64,00%
+
+$4.4 billion by 2025 Global Automotive Aftermarket Glass Market Losses due to fraud over EUR 10 M [0-90 days] According to analysis based en Portuguese insurance statistics and costs of windshield replacement companies.
+
+Slide 4: Market dimension in online pre-surveys windshield and quality control
+
+STARTUP_NAME Developed product In order to calculate the potential market dimension in the following assumptions were made: Assumptions: EU 25, Norway, Switzerland, Turkey, USA
+
+Online pre-surveys windshield w/ Al: [a] N° vehicles in use (2020): 591 844 733 [b] Insurance portfolio rotation: 15% [c] Sale Price: 1 EUR Potencial Market: 88 776 670 EUR
+
+Portugal Quality control for glass replacement providers: [a] N° vehicles in use (2021): 6 936 209 [b] Insurance portfolio rotation: 15% [c] Claims year Windshield: 6% [c] Sale Price: 5 EUR Potencial Market: 3 121 129 EUR
+
+Online pre-surveys/Quality control: [a] N° vehicles in use (2020): 591 844 733 [b] Claims year Windshield: 6% [c] Sale Price: 5 EUR Potencial Market: 177 553 419 EUR
+
+Sources: a https://www.acea.auto/files/ACEA-report-vehicles-in-use-europe-2022.pdf: https://hedgescompany.com/automotive-market-research-statistics/auto-mailing-lists-and-marketing/: https://www.asf.com.pt/ISP/Estatisticas/seguros/estatisticas_anuais/historico/ES2021/C7.pdf.
+
+Slide 5: Market dimension in online pre-surveys car body and claims
+
+Developed under product In order to calculate the potential market dimension in the following assumptions were made: STARTUP_NAME Assumptions: EU 25, Norway, Switzerland, Turkey, USA
+
+Online pre-surveys/Claims w/ Al (Portugal): [a] N° vehicles in use (2021): 6 936 209 [b] Insurance portfolio rotation: 15% [c] Claims year (80% < €3.000): 9% x 0.8 Sale Price: 8 EUR Potencial Market: 9 197 413 EUR
+
+Online pre-surveys w/ Al: [a] N° vehicles in use (2020): 591 844 733 [b] Insurance portfolio rotation: 15% [c] Sale Price: 5 EUR Potencial Market: 443 883 549 EUR
+
+Claims w/ Al damage estimation: [a] N° vehicles in use (2020): 591 844 733 [b] Claims year (80% < €3.000): 9% x 0.8 Sale Price: 8 EUR Potencial Market: 340 902 566 EUR
+
+Sources: a https://www.acea.auto/files/ACEA-report-vehicles-in-use-europe-2022.pdf: https://hedgescompany.com/automotive-market-research-statistics/auto-mailing-lists-and-marketing/: https://www.asf.com.pt/ISP/Estatisticas/seguros/estatisticas_anuais/historico/ES2021/C7.pdf.
+
+Slide 6: Developed products
+
+STARTUP_NAME's digital tool: Insured -> Underwriting -> Roadside assistance -> Claims assistance -> Car rental -> Insurer
+
+Online pre-surveys (windshield) w/IA / Glass replacements' quality control at providers w/IA Online pre-surveys Video expert online
+
+STARTUP_NAME INSURANCE SOFTWARE Welcome to Assist GLASS Make sure the photos are bright enough, in focus and that you catch the entire windshield. Step 1 MAIN VIEWS
+
+Slide 7: Glass replacements' quality control at providers
+
+STARTUP_NAME Developed product implemented in a large insurance company in Portugal Audits to auto glass providers, check in to verify the glass is damaged, check out to confirm the replaced glass, using Artificial Intelligence.
+
+Replaced glass volume in the auto market in Portugal: Portugal (2021): EUR 90 M 80% Windshields 20% other glasses Without quality control
+
+Insurer benefits: Control the veracity of existing damages through Al Individual validation of each photograph in its quality, focus and brightness Decreased probability of fraud Standardization of photographs taken at the various providers Random quality control with surprise effect at the centers
+
+STARTUP_NAME INSURANCE SOFTWARE Welcome to Assist Glass Please select the type of assistance that you will provide
+
+Slide 8: System Architecture
+
+Frontend: Graphic Interface Web App API connection
+
+Backend: Quarkus WEB RTC Java EE Data Base MariaDB Dedicated Server CentOS
+
+Artificial Intelligence Methodology CRISP-DM: Detection Training Full body Damage Detection Windshield Damage Detection Damage Cost Estimation
+
+STARTUP_NAME INSURANCE SOFTWARE Vídeo Demo
+
+Slide 9: SCALE-UP - Body Shell damage detection with Al
+
+Artificial Intelligence Methodology CRISP-DM Detection Training Full body Damage Detection
+
+STARTUP_NAME INSURANCE SOFTWARE Step 1 Vehicle Image Collection MAIN VIEWS Make sure that the photos are bright enough, are property Focused and that they capture the entire area indicated on the vehicle.
+
+Damage severity: Light - Green Medium - Yellow Severe - Red
+
+STARTUP_NAME
+
+Slide 10: SCALE-UP - Windshield Repair: The Sustainable Choice
+
+STARTUP_NAME Repair or Replace or the Windshield, a small choice that can change the world.
+
+Repair: The average carbon footprint from repairing a windshield is 0.6 kg C02 per completed repair Time Saver (can be done in 30 minutes) Repair is cheaper than replacement The energy needed to produce one windshield is equal to 10,000 repairs
+
+Replace: Manufacturing: The carbon footprint of manufacturing a windshield to be about 38.5 kg C02/windshield (1.2m2) Transport: The carbon footprint from transportation is estimated to be 3kg C02 per windshield Fitting: The carbon footprint of fitting a windshield to be about 2 kg C02 per replacement Handling of used glass: the average carbon footprint of transporting the windshield to recycling to be about 0.6 kg C02 per replacement
+
+The impact of the windshield replacement in the enviroment is massive. Most windshields are not recycled and end up in landfills, which are 10% to 12% glass.
+
+Slide 11: The main Competitors
+
+TRACTABLE: London, UK 404 Employees Total Funding $ 120 M Series B $ 25,0 M (2018) Series A $ 8,0 M (2017) Seed $ 1,5 M (2015) Valued at over $ 1,0 B (2022) Current Revenue: $ 70,0 M
+
+Bdeo: Madrid, Spain 35 Employees Total Funding € 6,3 M Series A € 5,0 M (2020) Seed € 1,0 M (2019) Pre Seed € 0,3 M (2017) Current Revenue: € 14,7 M
+
+CLAIM GENIUS: New Jersey, USA 94 Employees Total Funding € 13,7 M Series A € 6,0 M (2021) Series A € 5,5 M (2020) Seed € 2,2 M (2018)
+
+STARTUP_NAME
+
+RAWN: London, UK 25 Employees Total Funding € 23 M Series A € 15,0 M (2021) Seed € 8,0 M (2019)
+
+Slide 12: Pilot Projects & 1st Contract
+
+STARTUP_NAME Pilot Project's Roll Out
+
+Jan. 2022 (Pilot): Medium Insurance Company (PT). STARTUP_NAME's digital tools Online pre-surveys + Windshield Al. LUSITANIA. Feb. / Mar. 2022 (Pilots): Large Insurance Company (PT branch). STARTUP_NAME's digital tools Glass replacement's quality control at providers. FIDELIDADE. Large rent-a-car (PT branch). STARTUP_NAME's digital tools Online pre-surveys + Windshield Al. SIXT. International partnership (Australia, Indonesia and USA). STARTUP_NAME's digital tools Windshield Al. PROOFTEC. August 2022 (Contract): Large Insurance Company (PT branch). STARTUP_NAME's digital tools Glass replacement's quality control at providers. KPI's: 350 glass centers, 5000 pre-surveys control. ZURICH.
+
+Slide 13: App Features & User experience
+
+STARTUP_NAME's features: For Underwriting insurance policies - own damage (used or imported vehicles): STARTUP_NAME's digital tools Online pre-surveys For Underwriting liability insurance (windshield): STARTUP_NAME's digital tools Online pre-surveys Rent a car: STARTUP_NAME's digital tools Online pre-surveys
+
+Insured benefits: Cycle time reduction Greater convenience Access through web app (without app installation)
+
+Insurer benefits: Cost reduction Fair valuation of national and imported vehicles Correct identification of the vehicle/extras w/ geolocation Risk assessment w/ Al Fraud prevention Possibility of refusing to make the insurance policy Risk status check Requires new insurance policies Real-time result Possibility of budgeting the cost Automatic delivery of a Token e-signature
+
+Slide 14: Management Team
+
+[Name] Education: Graduated in Automotive Engineering by IPLeiria (2008) Work experience: Technical coordination of automotive surveys (2009 to date). Founder of CPZ (2014) and STARTUP_NAME (2019). The court's expert investigator, e.g. Leiria, Coimbra, etc. (2015 to date). President of the Portuguese Association of Automotive Engineering (2018 to date).
+
+[Name] Education: Graduated in Mechanical Engineering by IST (1997). Master in Engineer and Technological Management by IST (2001). Work experience: Administrator of STREAM Consulting, Freshwood, Stemgest SGPS, Stemcells, Stage Believe and STARTUP_NAME. Higher education teacher (1997-2016). Consulting in operations management (2005).
+
+Slide 15: Product & Biz Dev team
+
+[Name]: Associate Professor, IST (lisbon). PhD Electrical & Computer Engineering (IST) [Name]: Scrum product owner at VOID Software. BSC Civil Engineering (University of Coimbra) [Name]: Senior Consultant at STREAM. Master in Management and Industrial Engineering (University of Aveiro) [Name]: Software developer. MSC Aerospacial Engineering (IST) [Name]: Business Dev. Manager at VOID Software. BSC Computer Science (Polytechnic of Leiria) [Name]: Automotive & Digital Expert | Customer centric. Post graduated in Digital Marketing & Business Strategy. Master in Motorsport Engineering [Name]: Software Developer. MSC Information Systems Management (Polytechnic of Leiria) STARTUP_NAME
+
+Slide 16: Sales Turnover & EBITDA
+
+STARTUP_NAME Conservative scenario
+
+2023: Sales and services provided (€): 245 000 EBITDA (€): 15 300
+
+2024: Sales and services provided (€): 394 000 EBITDA (€): 42 000
+
+2025: Sales and services provided (€): 752 000 EBITDA (€): 137 500
+
+2026: Sales and services provided (€): 913 000 EBITDA (€): 195 146
+
+2027: Sales and services provided (€): 1 154 000 EBITDA (€): 267 500
+
+2028: Sales and services provided (€): 1 345 000 EBITDA (€): 345 600
+
+Slide 17: What we want
+
+Equity | EUR 600,000 STARTUP_NAME's needs | 18 months
+
+Management + Development Teams/ Client support: EUR 500,000 Marketing & Consulting: EUR 65,000 Other expenses: EUR 35,000
+
+2023 Cap Table: 57% [Name] 38% [Name] 5% VOID
+
+STARTUP_NAME
+
+Slide 18: Revolutionizing the Insurance Industry
+
+Rua da Floresta n.º 800 Ed. AOC Business Center, piso 0 2410-021 Leiria-Portugal STARTUP_NAME [Email Address] STARTUP_SOCIALMEDIA

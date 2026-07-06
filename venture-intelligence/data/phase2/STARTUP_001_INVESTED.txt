@@ -1,0 +1,151 @@
+Slide 1: Title STARTUP_NAME be smart There is no smart home without a smart lock!
+
+Slide 2: Problems/Opportunities (Trends) STARTUP_NAME be smart PROBLEMS/OPPORTUNITIES Trends - New Sharing Habits The modern society is facing new sharing habits enforced by digitization tendency:
+
+    Leisure spaces (outdoor and indoor)
+
+    Accommodation spaces
+
+    Work spaces
+
+    Storage spaces
+
+    Mobility assets (scooters, cars) are some of the physical resources that need to be accessed by its users in a quick and simple way but under strict (remote) control by its owners. In order to do this, the need for physical access keys or local human control must be eliminated. Private & Confidential, 2022
+
+Slide 3: Problems/Opportunities (Social Problem) STARTUP_NAME be smart PROBLEMS/OPPORTUNITIES Social Problem In particular, there is also a social problem that needs to be addressed urgently:
+
+    People with specific healthcare requirements also need a solution to grant an easy and secure access to their home by the home care or emergency teams.
+
+Facts In Portugal, more than 400,000 people above 65 years old are living alone at their own home.
+
+    This is a problem that is known worldwide.
+
+MEDIC EMERGENCY MEDICAL SERVICE Private & Confidential, 2022
+
+Slide 4: Solution STARTUP_NAME be smart SOLUTION STARTUP_NAME has the only agnostic solution to address these problems. Our solution allows the shared space owner to control how and when the space can be accessed as well as who can do it. "Who controls the door, controls the access" - our solution can be used in any type of door, in different doors at the same site. Physical keys are no longer needed! Digital keys are now the new convenient standard. Watch how convenient our solution is! Private & Confidential, 2022
+
+Slide 5: Product Structure STARTUP_NAME be smart PRODUCT STRUCTURE The STARTUP_NAME Box, as the "brain" of the solution has the availability to connect to different peripherals, either wireless or wired. It also allows these peripherals to be remotely controlled through the internet. All the control SW (Backend and Frontend) is developed by our technical team and is always evolving in order to supply our clients with new and exciting features. Wi Fi STARTUP_NAME
+
+Slide 6: Main Features & Benefits STARTUP_NAME be smart MAIN FEATURES & BENEFITS Adapted to all kinds of existing doors Retrofit solutions for existing mechanical locks Redundant opening methods - Web App (mobile phone); Digital Code; Keycard; Remote opening; Physical Key Keep control over your Smart Lock and check the status at any time on your smartphone Manage access permissions for your Clients, Suppliers, Family and friends Wireless implementation using standard telecom protocols (WiFi / Bluetooth) Easy installation (DIY). No screws, no drills Cutting edge technology Fast ROI for businesses through immediate operational savings. Private & Confidential, 2022
+
+Slide 7: Solutions Adapted to the Market STARTUP_NAME be smart SOLUTIONS ADAPTED TO THE MARKET BUSINESS SOLUTIONS RESIDENTIAL SOLUTIONS Private & Confidential, 2022
+
+Slide 8: Business Solutions (Rental/Hotel) STARTUP_NAME be smart STARTUP_NAME SHORT TERM RENTAL Property management Generation and delivery of Digital Keys with automatic Check-in / Check-out control Permanent keys Door opening log Integration with Airbnk, Booking, Avantio, Google calendar, etc.. Remote door opening Street door and Flat door opening Several smart lock models available
+
+BUSINESS SOLUTIONS STARTUP_NAME HOTEL Several smartlock models available RFID Card Encoder included Power Saver Switch (installed in each room) Management SW Check-In / Check-Out Multiple door opening options:
+
+    Rfid Card; Keypad code; Customer App Different Digital Keys Profiles:
+
+    Customers; Staff Room cleaning booking Entry log consultation Private & Confidential, 2022
+
+Slide 9: Business Solutions (Storage/Lockers) STARTUP_NAME be smart BUSINESS SOLUTIONS STARTUP_NAME SELF STORAGE BENEFITS Rental storage spaces management Digital keys management - validity according to the rental period Entry log Remote opening Several smart lock alternatives
+
+STARTUP_NAME SMART LOCKERS BENEFITS Digital keys management Door opening logs Remote door opening Several opening alternatives - App, fingerprint, RFid card Compatible with existing lockers Private & Confidential, 2022
+
+Slide 10: Residential Solutions STARTUP_NAME be smart BENEFITS STARTUP_NAME RESIDENTIAL SOLUTIONS Local or remote door opening (smartphone, smartwatch, keypad,...)
+
+    You can give controlled access to you housekeeper, family or friends in specific time periods Children coming from school no longer need physical keys People with mobility limitations can operate the door at distance Healthcare or emergency teams can access the premises if needed and if authorized to do it Entry events are logged and available for consultation Several smart lock alternatives according to aesthetics requirements Private & Confidential, 2022
+
+Slide 11: Market Evolution - Global STARTUP_NAME be smart Market Evolution - Global Expectations According to recent studies and international projections, the global smartlocking market value is expected to reach 3,4 billion USD in 2025. This number is supported by a growth rate above 13% between 2017 and 2025, considering the values for 2016 (1,1 billion USD) as the starting point and the pandemic effect in 2020/21. In terms of geographic analysis, Europe and the USA represent about 70% of the market, with 28% market share for european market. This means that the european market might reach a global value of 1 billion USD in 2025. Private & Confidential, 2022
+
+Slide 12: STARTUP_NAME's presence in the Market STARTUP_NAME be smart Argentina Norway UK Poland Netherlands France Portugal Brazil Spain Hungary Croatia Greece Italy Slovenia Cyprus Mozambique STARTUP_NAME's presence in the Market Currently our solutions are installed in 14 European countries and also in Mozambique and Brazil. We have more than 2,500 clients and we have performed more than 6 million door openings.
+
+Slide 13: Market Segmentation (Short Term Rental) MARKET SEGMENTATION STARTUP_NAME be smart Private & Confidential, 2022 Short Term Rental Market potential Portugal - about 111K properties registered Spain - about 140K properties registered Greece - about 58K properties registered Italy - about 101K properties registered Total - about 410K properties Today STARTUP_NAME has about 3,600 boxes installed and active in this segment, which represents less than 1% of this market. The potential is huge!
+
+Slide 14: Market Segmentation (Other Business) MARKET SEGMENTATION STARTUP_NAME be smart Private & Confidential, 2022 Other Business segments (Self Storage, Coworks, Offices, Shops...) Market Potential Portugal - Target 15K properties Spain - Target 30K properties Total - Target 45K properties Today STARTUP_NAME has about 700 boxes installed and active in this segment, which represents less than 2% of this market. The potential is enormous!
+
+Slide 15: Market Segmentation (Residential) MARKET SEGMENTATION Private & Confidential, 2022 STARTUP_NAME be smart Residential Market Potential People over 65 years old, living alone in Portugal
+
+    Target - 400,000 homes
+
+    Competition market share - not relevant STARTUP_NAME has not yet targeted this market. Our competitors are not looking at this particular segment. There is a relevant and successful opportunity here, with the right investment and partners.
+
+Slide 16: STARTUP_NAME's Value Proposition STARTUP_NAME's Value Proposition STARTUP_NAME be smart Need a smart access solution? You must choose STARTUP_NAME! STARTUP_NAME is the only solution provider in the market that integrates smart locks from different suppliers within the same property ecosystem, allowing the client to have the right smart lock for each specific door. STARTUP_NAME's solution allows you to control street doors, using the existing intercom inside the property. Our solutions give our clients the best cost/features ratio in the market.
+
+Competition Lack of flexibility Proprietary lock environment Limited lock portfolio Focus on business or residential markets, not both Higher system price implementation vikey NUKI STAY my way SALTO Inspiredaccess danalock tedee Yale RAIXER Private & Confidential, 2022
+
+Slide 17: Business Model BUSINESS MODEL Currently, we sell hardware (B2B, B2C) - STARTUP_NAME Box, STARTUP_NAME Keypad, Smart locks, Keypads with a 45% average gross margin. We sell SaaS (B2B, B2C) - recurrent revenue representing 10% of the current monthly hardware sales: We offer a free entry SaaS package with limited features. To upgrade for a pro version, clients have to pay a monthly fee. We intent to transform the HW sales model into HW as a Service in 2023 (HaaS), in order to increase the recurring revenue and make it the main incoming source. Sales Channels - Direct assisted sales, Retailers, Online Shop STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 18: Our Journey So Far OUR JOURNEY SO FAR In the last 12 months we have:
+
+    Redesigned our STARTUP_NAME BOX and PAD hardware, to face electronic components shortage
+
+    Developed two new versions of the STARTUP_NAME Box (in terms of FW) to integrate new smart locks;
+
+    Added 10 new smart locks to our catalogue, providing solutions to every type of existing doors in the market;
+
+    Improved Users' STARTUP_NAME Web App and owners' Dashboard
+
+    Partnered with Avantio and Chekin companies through a fully integration with those platforms;
+
+    Obtained Nuki's product line exclusive representation for Portugal
+
+    Partnered with installation companies that also provide customer support in Portugal, Spain & Italy
+
+    Optimized our warehousing and shipping process with new partners
+
+    Reduced operational costs to face pandemic market restrictions and keep alive and active STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 19: Traction (Box Sales vs Door Openings) Box Sales vs Door Openings TRACTION In the business market, the increasing usage of STARTUP_NAME's systems reflects customer's satisfaction and trust in our solutions. This is the basis for business consolidation and growth.
+
+Chart Data: 2017: Box sold ~600, Door openings ~100k 2018: Box sold ~800, Door openings ~600k 2019: Box sold ~1300, Door openings ~1.2M 2020: Box sold ~1000, Door openings ~1M 2021: Box sold ~1000, Door openings ~1.1M 2022 FCST: Box sold ~1500, Door openings ~4.1M
+
+STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 20: Traction (Sales Evolution) Sales Evolution TRACTION STARTUP_NAME be smart In spite of the constraints imposed by COVID19 crisis and the recent war in Ukraine, STARTUP_NAME was able to reinvent itself, keep its activity during that period and increase its presence in the business market in 2022.
+
+Chart Data (Sales Evolution): 2019: Total Sales 420 411 € 2020: Total Sales 302 193 € 2021: Total Sales 329 397 € 2022 Fcst: Total Sales 501 342 €
+
+Private & Confidential, 2022
+
+Slide 21: Market Validation MARKET VALIDATION The size of the Spanish market, the current sales % and the increasing market share owned by STARTUP_NAME, implies a strong commercial/marketing effort to consolidate our presence as the leading provider of smart locking solutions.
+
+2021 Total Sales (Jan to Oct) PT: 69% SP: 28% Other: 3%
+
+2022 Total Sales (Jan to Oct) PT: 64% SP: 31% Other: 5%
+
+STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 22: Team STARTUP_NAME be smart STARTUP_NAME Team 2022 [Name Removed] Fin. Controller [Name Removed] CEO [Name Removed] MKTG Director [Name Removed] Operations Director & Member of the Board TBH CTO [Name Removed] Sales Director
+
+Executive Management Key Employees [Name Removed], CEO Bull, Apple, Vodafone [Name Removed], COO Arquiled [Name Removed], CCO Runnics (Spain), Doist [Name Removed], Systems Eng. Movicontrol, iServices
+
+[Name Removed] Engineer (HW+FW) [Name Removed] Indirect Sales Manager [Name Removed] Engineer (FE+BE) [Name Removed] Direct Sales Manager [Name Removed] Cust. Support Private & Confidential, 2022
+
+Slide 23: Next Steps To Take NEXT STEPS TO TAKE Medium Term Objectives
+
+    New STARTUP_NAME box, based on standard electronic core to avoid electronic components shortage issues
+
+        Time to market: 12 months
+
+    New firmware to interact with standard IoT environment
+
+        sensors - Phase 1 and smart home devices (Google Home, Alexa,...) - Phase 2
+
+        Time to market: 12 months (Phase 1)
+
+        18 months (Phase 2)
+
+    New SaaS (paid) features
+
+        Time to market: 8 to 12 months
+
+    New solution to operate street door (interface with digital intercoms)
+
+        Time to market: 12 to 14 months To be able to achieve the goals above, we need to recruit additional resources to the Engineering team STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 24: Financial Projections (Income Statement) FINANCIAL PROJECTIONS The following table: Income Statement, Months, jan/23, fev/23, mar/23, abr/23, mai/23, jun/23, jul/23, ago/23, set/23, out/23, nov/23, dez/23, TOTAL New Clients with contract, 130, 143, 157, 173, 190, 209, 230, 207, 228, 251, 276, 290, 2 485 Clients with contract (cumul), 130, 273, 430, 603, 794, 1 003, 1 233, 1 441, 1 669, 1 919, 2 195, 2 485, 2 485 Clients w/o contract, 13, 14, 16, 17, 19, 21, 23, 21, 23, 25, 28, 29, 248 Total Clients w/ contract revenue, 9 425 €, 13 618 €, 18 229 €, 23 302 €, 28 882 €, 35 021 €, 41 773 €, 45 861 €, 52 545 €, 59 898 €, 67 986 €, 75 883 €, 472 423 € Clients w/o contract revenue, 7 038 €, 7 742 €, 8 516 €, 9 368 €, 10 305 €, 11 335 €, 12 468 €, 11 222 €, 12 344 €, 13 578 €, 14 936 €, 15 683 €, 134 534 € Monthly subscriptions, 4 308 €, 4 535 €, 4 054 €, 3 835 €, 4 063 €, 4 143 €, 4 764 €, 5 456 €, 4 788 €, 5 384 €, 5 653 €, 5 936 €, 96 801 € Revenue, 20 772 €, 25 894 €, 30 799 €, 36 505 €, 43 250 €, 50 499 €, 59 006 €, 62 538 €, 69 677 €, 78 860 €, 88 575 €, 97 502 €, 703 759 € Cost of Goods Sold, 21 450 €, 23 595 €, 25 955 €, 28 550 €, 31 405 €, 34 545 €, 38 000 €, 34 200 €, 37 620 €, 41 382 €, 45 520 €, 47 796 €, 410 018 € Gross Margin, - 678 €, 2 299 €, 4 845 €, 7 955 €, 11 845 €, 15 953 €, 21 006 €, 28 338 €, 32 057 €, 37 478 €, 43 055 €, 49 706 €, 293 741 € % Gross Margin, -3%, 9%, 16%, 22%, 27%, 32%, 36%, 45%, 46%, 48%, 49%, 51%, 42% Payroll, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 26 608 €, 319 292 € Services & Subscriptions, 3 189 €, 16 099 €, 9 347 €, 12 150 €, 12 450 €, 9 790 €, 17 231 €, 43 626 €, 14 487 €, 16 660 €, 19 159 €, 17 243 €, 244 012 € Other, 100 €, 120 €, 844 €, 1 905 €, 2 638 €, 5 792 €, 70 €, 620 €, 3 146 €, 188 €, 250 €, 188 €, 1 831 € Subsidies, €, €, €, €, €, €, €, €, €, €, €, 8 001 €, 8 001 € *R&D as Assets, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 4 229 €, 3 100 € SG&A Expenses, 25 467 €, 38 357 €, 32 569 €, 36 434 €, 37 467 €, 26 377 €, 39 680 €, 66 625 €, 40 011 €, 39 226 €, 41 787 €, 39 809 €, 554 033 € EBITDA, - 26 146 €, - 36 058 €, - 27 725 €, - 28 479 €, - 25 622 €, - 10 424 €, - 18 674 €, - 38 287 €, - 7 954 €, - 1 748 €, 1 268 €, 9 897 €, - 260 292 €
+
+Assumptions for subscription contract Entry fee: 60,00 € Contract monthly fee: 25,00 € HW cost average (box+lock): 150,00 € Bad debt rate: 10,00% Churn rate (after 24 months): 8% to 12%
+
+STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 25: Financial Projections (Business Plan) FINANCIAL PROJECTIONS Business Plan 2022 - 2026 STARTUP_NAME be smart
+
+The following table: Years, 2021, 2022, 2023, 2024, 2025, 2026 Hardware, 296 788 €, 449 709 €, 134 534 €, 92 066 €, 89 494 €, 77 821 € Monthly subscriptions, 34 424 €, 51 744 €, 569 224 €, 1 322 017 €, 1 810 220 €, 1 702 460 € Revenue, 347 546 €, 501 453 €, 703 759 €, 1 414 083 €, 1 899 715 €, 1 780 281 € Cost of Goods Sold, 183 850 €, 242 493 €, 410 018 €, 399 905 €, 398 702 €, 364 944 € Gross Margin, 163 696 €, 258 960 €, 293 741 €, 1 014 178 €, 1 501 012 €, 1 415 337 € % Gross Margin, 47,1%, 51,6%, 41,7%, 71,7%, 79,0%, 79,5% Payroll, 332 438 €, 295 800 €, 319 292 €, 335 257 €, 352 019 €, 369 620 € Services & Subscriptions (FSE), 105 465 €, 182 314 €, 244 012 €, 201 001 €, 211 051 €, 221 603 € Other, 29 683 €, 1 623 €, 1 831 €, 4 220 €, 4 642 €, 5 106 € Subsidies, 22 479 €, 6 001 €, 8 001 €, €, €, € *R&D as Assets, 6 565 €, 5 227 €, 3 100 €, 25 374 €, 12 687 €, 6 344 € SG&A Expenses, 379 176 €, 468 509 €, 554 033 €, 515 103 €, 555 025 €, 589 986 € EBITDA, - 215 480 €, - 209 550 €, - 260 292 €, 499 075 €, 945 987 €, 825 351 €
+
+Private & Confidential, 2022
+
+Slide 26: The Ask THE ASK Looking to raise €350K to increase our market share in 4 countries, strengthen our Engineering team and build our Hardware & Software new products and features, based on a recurring revenue BM. STARTUP_NAME be smart Private & Confidential, 2022
+
+Slide 27: Contact Details Thank You STARTUP_NAME be smart Contact details: [Name Removed] CEO [Email Removed] Private & Confidential, 2022

@@ -1,0 +1,179 @@
+COMPANY CONFIDENTIAL: This document contains proprietary and confidential information and is intended solely for the use of the individual or entity to whom it is
+addressed. Unauthorized disclosure, copying, or use of this information is strictly prohibited. © STARTUP_NAME 2025
+
+
+
+People want to create stories, but
+most struggle to start, structure, or
+finish them.
+AI can’t reliably produce complete,
+readable stories. It drifts, loses
+coherence, and fails at long-form
+narrative.
+Stories Are Hard to
+Finish
+Users are hungry for
+fiction
+Readers want snackable, bingeable
+serial fiction — but AI can’t reliably
+produce it.
+ai can’t solve this
+alone
+the gap
+
+Guided, step-by-step workflows that take creators from
+idea to finished story — forcing narrative decisions and
+preventing drift.
+We productise narrative craft into tools and agents that
+guide the AI — enforcing structure, coherence, and story
+logic.
+A complete creation-to-release pipeline that turns ideas into
+finished, readable stories and publishes them in one place.
+A dedicated consumer platform with a social layer for fast,
+visual, serialised stories — built for mobile consumption.
+
+SHORTS
+WEBNOVELS
+GAMES
+Develop
+STORY
+Acts, Chapters,
+Scenes
+Format
+Storyboard
+Image & Video
+Sound & effects
+COMICS
+
+STARTUP_WEBSITE
+
+TAM: $250B+
+Total Addressable Market
+$480B by 2027
+Global Creator Market growing 18-20% annually
+SAM: $27.1B
+Serviceable Addressable Market
+Web Novel & Online Publishing: $13.8B in 2025, growing 7.54% annually
+Webtoons Market: $8.3B in 2023, growing 27.3% annually
+200M+ people engaging with online storytelling platforms monthly worldwide
+SOM: $26M ARR
+Serviceable Obtainable Market
+Targeting 500k active users by 2030
+1 in 4 people create online content—and accelerating with AI accessibility
+
+People who want to make and experience stories.
+Use STARTUP_NAME to turn ideas into stories
+Feel genuine ownership and return to continue their creative
+journey
+Want to publish their work, earn and receive meaningful
+feedback, and discover what others are making
+Users who come to explore, follow creators, and engage with
+the stories the community produces.
+Users naturally gravitate to both sides of the
+platform: they want to create and browse
+Strong intent to return, publish, and explore
+others’ stories
+
+Free Creation, Then subscriptions
+Anyone can create stories for free up to a usage limit.
+Subscriptions unlock higher creation limits, more powerful
+development tools, and earning potential.
+Ad-Supported Platform
+Reading is free. Stories are unlocked via voluntary ads, keeping
+the platform accessible and driving audience scale from day one.
+Creator Revenue Share
+Subscribing creators earn a share of ad revenue and
+subscriptions, aligned to the engagement their stories generate.
+
+Curated Creator Cohorts
+Invite-only groups of creative users go through the guided creation
+flow, publish stories, and help set the quality bar, culture, and
+content DNA of the platform.
+Content to drive Scale
+We focus first on building a small but high-quality catalogue of
+followable stories that make the platform worth returning to.
+Created by a curated mix of human creators and AI agents.
+Community-Led Engagement Loops
+Story competitions, feedback, and visibility mechanics create
+reasons to return, improve, and publish again.
+Reader Acquisition
+Free, ad-supported access + targeted distribution to fiction,
+fandom, and AI-curious audiences once the initial catalogue exists.
+
+CategoryExamplesWhat They're Good AtWhat They Can't Do
+Reading & Publishing
+Platforms
+Wattpad, Inkitt, Webtoon,
+Tapas
+Massive audiences, proven
+consumption of serial fiction
+No new creation paradigm. No
+guided creation. No AI-native
+workflows. Very few creators
+suceed.
+AI Creation Tools
+LLM Foundation Model
+Providers.
+Best-in-class generation for
+text, images, video, audio
+No story structure. No
+publishing, no audience, no IP
+layer, no compounding
+content.
+AI Interactive Story
+Games
+AI Dungeon, Hidden Door Fun, replayable, interactive
+narrative experiences
+Not designed to produce
+finished works, canon worlds,
+or followable stories. No real
+publishing layer or creator
+ownership.
+
+£100K SMART Grant
+Awarded by Scottish Enterprise — competitive national R&D funding validating
+both technical innovation and commercial viability
+Product Development
+Creator Suite
+Interactive Plot Builder, Asset
+Studio, and Publisher tools
+enabling multi-format story
+generation and release
+Player Environment
+Fully functional homepage, story hosting
+pages, interactive player, and social
+features — profiles, forum-style
+commenting and voting system.
+user validation
+Conducted unmoderated user testing to validate core workflows and use cases
+Collected usage signals and survey feedback to assess product value, usability,
+and engagement
+
+0.08m 1.0 m 3.8m 8.8m 26.3m
+-1% 19% 22% 32% 39%
+(0.34m) (0.48m) (0.66m) 0.91m 5.32m
+3k 34k 86k 216k 534k
+61.9 11.0 7.4 7.2 5.7
+
+Our Focus
+Extend runway with pre-seed round to move
+from user testing to closed beta, generate
+actionable retention data, and enter seed
+round with validated PMF signals
+What We'll Build
+Launch closed beta: 20–40 invited creators
+Run 2+ creator cohorts through full
+workflow
+Instrument platform: track creation,
+publishing, reading, return behaviour
+Ship 2–3 product iterations based on real
+usage patterns
+What You'll See
+Live beta with published creator stories
+Cohort retention metrics (creators + readers)
+Clear retention curves across cohorts
+Seed deck backed by real usage data
+
+CO-FOUNDER_EMAIL
+COMPANY CONFIDENTIAL: This document contains proprietary and confidential information and is intended solely for the use of the individual or entity to whom it is
+addressed. Unauthorized disclosure, copying, or use of this information is strictly prohibited. © STARTUP_NAME 2025

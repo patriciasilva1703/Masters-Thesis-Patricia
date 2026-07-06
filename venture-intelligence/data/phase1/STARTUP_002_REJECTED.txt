@@ -1,0 +1,125 @@
+    Query successful
+
+Slide 1: STARTUP_NAME. THE FUTURE IN OUR HANDS. STARTUP_WEBSITE
+
+Slide 2: // ABOUT US STARTUP_NAME develops a new type of intelligent soft exoskeletons. Our product is a glove that feels and looks like a normal glove, but enables the user to hold up to 40 kg's of weight with their hands completely relaxed. The functional improvement can be used to support people with hand disabilities, to prevent damage, counteract fatigue, decrease pain and tremor levels and increase job safety. We are selling, increasing distributor partnerships and finishing our medical certification process. The origins of the name: Nuada. Nuada was the king of the Celtic Gods. He was a just God and Humanity prospered. One day, while protecting his kingdom, he lost a hand in battle. He was no longer perfect, and, because of that, he had to forfeit his crown, and humanity was thrown into chaos with the rise of a new King of the Gods. Fortunately, the God of Healing made Nuada a silver hand that was fully functional, making him perfect again, and enabling him to return to rule over the other Gods, and humanity prospered again. The reason why we chose Nuada as our company name will become clear with this presentation. A very earthly injury impacted our CEO, when he broke a bone in his hand and was unable to do simple tasks, such as holding a glass of water for a few months. Hand function only returned to normal after 2 years, and during that time he had seen the challenges of hand limitations. STARTUP_NAME. // PAGE 01/15
+
+Slide 3: // PROBLEM Millions of people suffer from lack of strength or pain in the hand. These problems have a very high negative impact in these peoples' lives. While these problems eventually affect everyone, we focus on people belonging to two main business areas: Healthcare and Industry HEALTHCARE patients that suffer from these problems may have many medical conditions, but some of the bigger groups are comprised of:
+
+    Elderly people 
+
+Patients recovering from strokes
+
+Patients suffering from several types of arthritis
+
+Neurodegenerative diseases INDUSTRY workers and business owners are commonly affected by Musculoskeletal disorders (MSDs), especially on hands and wrists, which is the most frequent of occupational diseases and results in long-term absenteeism and losses of several billions for industrial companies. The Risk factors that increase the number of Musculoskeletal Disorders are:
+
+repetitive work
+
+painful and/or tiring positions
+
+carrying and/or moving heavy loads
+
+vibrations STARTUP_NAME is the solution for these problems! STARTUP_NAME //PAGE02/15
+
+Slide 4: //SOLUTION STARTUP_NAME is a system that provides active support for the user's hand in a seamless manner. Watch the real system and how it works! The user can hold up to 40 Kg's (approximately 88 pounds) while relaxing their hand, which decreases muscle effort and prevents injury. It actively increases strength and hand function. User interaction is intuitive and seamless. The glove has two modes that allow users to choose between constant assistance or selectively determine when they need support. The glove is primarily made of soft materials designed with user comfort in mind that can be used during normal activities. STARTUP_NAME. // PAGE 03/15
+
+Slide 5: // VALUE PROPOSITION Because our soft exoskeleton characteristics, it can be used everyday, which translates in the actual solution for lack of strength and pain in the hand! It is:
+
+    Safe & Light 
+
+Simple
+
+Small & Discrete
+
+Affordable
+
+Compatible With Daily Use Added to the proved function of helping to hold objects with the hand relaxed we also provide a set of new services based on our sensor technology. Sensor arrays inside the glove understand user's intention and track hand movement metrics. The hand movement metrics are processed by a smartphone app and a cloud application system. Our platform provides different services for different users, such as ergonomic metrics for manufacturing. For healthcare we have a platform for quantitative hand function analysis that enables medical professionals to actually measure the patient's current state and progression during the treatment. We also have a rehabilitation app that motivates and guides people with their treatment, making sure that they are doing the exercises correctly and then generates clinical reports for the clinical team. In Industry, the same sensors can be used to detect if a user is maintaining ergonomic positions and even identify tiredness. STARTUP_NAME VP STARTUP_NAME. //PAGE 04/15
+
+Slide 6: // MARKET OPPORTUNITY & RISKS ➤ The initial market will be healthcare. ➤ The product was already validated in two independent pilots by more than 110 users and 4 international medical partners, all managed by Dr. Rui Santos in Portugal with incredible feedback. ➤ We also tested the system with representatives of Queen's Square Hospital in London and a group of US rehabilitation facilities named MyHandSpring. That generated the opportunity to pilot the system with their patients. The pilots are on hold due to Covid. ➤ We continue working with healthcare institutions to design additional tests required for the regulatory processes and to enable market expansion. ➤ We have distributors who recently started to do business development activities in France, Germany, Hong-Kong, Spain, Norway, Singapore, Portugal and the USA. ➤ We have 14 additional Letters of Intent (LOI's) from healthcare distributors and orthopedic resellers. ➤ Finally, without any kind of marketing, we have more than 1000 users that tried to buy the glove, and 300 industrial players that contacted us to ask for pilots. Healthcare 178 M potential users (EU and US) $267B calculated market size 4.2M potential users (EU and US) Automotive Industrial Market $4.2B calculated market size STARTUP_NAME. // PAGE 05/15
+
+Slide 7: //COMPETITION Many attempts were made at solving this problem. However, all solutions relied on motors pulling the fingers directly. Because of this they are:
+
+    Intrusive 
+
+Energy inefficient
+
+Need large batteries
+
+Heavy (2kgs vs our 300g)
+
+Expensive (more than 4x the price) Our system is built on a completely new approach to exoskeletons which translates into customer recognition and awards from international competitions around the globe!
+
+Much less powerful - Our system does not rely on motors pulling the fingers!
+
+Very specific use cases - Our system can be used by everyone everywhere! These are the only solutions on the market:
+
+SEM Glove
+
+NASA Glove STARTUP_NAME. // PAGE 06/15
+
+Slide 8: // BUSINESS MODEL | GLOVE MODELS | FEATURES | | :--- | :--- | | STARTUP_NAME Hand Exo System 1.0 (Current Price - 3500 €) will be co-paid by insurance and Governments in the near future. | Active support of user's hands. Motion generated activation and deactivation. | | STARTUP_NAME Hand Sensor System 1.0 | Sensor tracking of the user's hand movement and metrics. Hand function assessment focused software | STARTUP_NAME. // PAGE 07/15
+
+Slide 9: //TEAM We have an incredible team with almost 200 years of combined experience in our fields!
+
+    Idea 
+
+R&D
+
+Product development
+
+Testing
+
+Manufacturing
+
+Business development FOUNDERS
+
+CEO
+
+Biomedical Engineer
+
+Textiles
+
+CTO
+
+Distribution
+
+Compliance
+
+Certifications
+
+Chief Medical Officer
+
+Chief Product Officer
+
+Electronics Engineer
+
+Textile fashion
+
+CFO
+
+CSO ADVISORS
+
+Startup strategy -EU
+
+Spectrum Ergonomics
+
+Hospital director
+
+MyHandSpring
+
+University teacher - Critical systems
+
+IDEO Textiles
+
+University teacher - Wearables STARTUP_NAME. // PAGE 09/15
+
+Slide 10: // ROUND DEAL STARTUP_NAME is raising an investment round of 600K euros (652K dollars). 320K euros are already committed. We currently have a Portuguese VC as a lead investor. Termsheet is available. Convertible note with 6M∈ cap. STARTUP_NAME. //PAGE15/15
+
+Slide 11: //TEAM GROWTH AND CAPITAL ALLOCATION Part of the 600K euros will be initially used to allow grant expenditures while maintaining current activities. The production tools and supplies will be used to improve manufacturing speed and quality for current device, while also being part of the tasks required for mass manufacturing. With the improved manufacturing ability, we can grow our pilots and increase partner list size. The team will be focused on business development and sales, creating relevant traction metrics for company growth and crucial for next round valuation. As we start to have users with gloves, we expect organic content generation and increase new user and partner engagement. The remaining activities are associated with CE mark and Class I medical device certification user guides and information and customer support. There are two critical profiles for the next steps of STARTUP_NAME. We have been an engineering focused team, and will move toward business development, partnership creation and sales. As such, with this round we will hire:
+
+    Presales technical salesperson (Bioengineer or similar) 
+
+Distribution and Healthcare account manager //PAGE14/15
+
+Slide 12: STARTUP_NAME. YOUR LIFE.HANDS ON CEO

@@ -1,0 +1,704 @@
+Autonomous Construction Technologies That
+Deliver Faster, Cheaper, Higher Quality and
+More Sustainable Buildings
+STARTUP_NAME · Private & Confidential 1 / 62
+
+Building a world where sustainable, high-quality housing and
+infrastructure are fast to construct, affordable, and accessible everywhere.
+VISION
+To deliver high-quality, net-zero housing through advanced technologies,
+by overcoming the limitations that have prevented large-scale
+adoption of 3D printing and automation in construction.
+MISSION
+We are not just another 3D printing construction company.
+Our technologies are groundbreaking, diverse, and unique. We are not the
+first, but we are building the definitive platform for automated construction.
+ABOUT US
+STARTUP_NAME · Private & Confidential 2 / 22
+Our Company
+
+Our Values
+We Are Human-Centric:
+Our work exists to solve real problems
+for the benefit of our society.
+We Practice Disciplined Execution:
+Innovation is irrelevant without tangible,
+successful outcomes.
+We Design For Sustainability:
+Environmental benefits are core
+features, not mere compliance.
+We Choose Radical Pragmatism:
+No reinventing the wheel – we invest
+only in unique IP.
+We Democratise Housing:
+Access to a quality, modern, organic, and
+spacious home is a fundamental right.
+We Build A Safer World:
+Reducing risk by prioritising safety and
+reliability in every decision.
+STARTUP_NAME · Private & Confidential 3 / 22
+
+Combined more than 100 years of professional experience. “Vision without execution is just hallucination” – Thomas Edison
+Our Team Has Vast And Relevant Experience
+CEO
+CO-FOUNDER_NAME_1
+25+ years in construction,
+robotics, and 3D printing (all
+relevant industries). Serial
+entrepreneur who built and
+exited Africa’s first industrial
+robotics company and
+started Africa's first smart
+IIoT 3D print farm. Expert in
+turning hardware concepts into
+qualified, certified, industrialised
+and commercialised products
+with small teams and budgets.
+[LINKEDIN_PROFILE]
+CTO
+CO-FOUNDER_NAME_2
+Mechatronics and quality leader
+with over a decade of high-tech
+R&D experience. Specialising in
+industrial and legged robotics,
+he built the quality
+infrastructure for a
+quadrupedal robotics startup in
+Zurich, ensuring Physical-AI
+compliance in unpredictable,
+regulated environments.
+[LINKEDIN_PROFILE]
+Advisor
+ADVISOR_NAME_1
+35+ years in robotics,
+embedded hardware, and
+sensing systems. Leads robotics
+development at PREVIOUS_COMPANY_1,
+delivering next-gen
+energy-efficient platforms. Has
+brought 26 products to market
+and advised multiple startups,
+turning advanced hardware
+into commercial solutions.
+[LINKEDIN_PROFILE]
+CFO & CIO
+CO-FOUNDER_NAME_3
+Seasoned finance leader with
+expertise in M&A, project
+finance, and capital raising.
+Secured Series A funding and
+drove global expansion in
+previous companies. Strong
+track record in optimising
+capital structure, managing
+financial risk, and leading cross-
+functional teams across finance,
+HR & legal.
+[LINKEDIN_PROFILE]
+STARTUP_NAME · Private & Confidential 4 / 22
+
+Across Europe, housing is
+becoming increasingly
+unaffordable and architecturally
+uninspired.
+Labour shortages, inflated
+material costs, and outdated
+construction methods make
+new builds slow and expensive.
+To stay viable, developers
+standardise designs and cut
+corners, flooding cities with
+repetitive, soulless housing.
+The Problem Is A Housing System
+Under Strain
+9.7%
+of young Europeans (15–29) spend over 40% of their
+income on housing (2024) 
+(1)
+EU house prices up sharply since 2015, with Hungary
+(+275%), Portugal (+169%), and Lithuania (+162%)
+seeing the largest increases. 
+(1)
+52%
+1
+Increase in construction producer prices
+for new residential buildings across the EU
+between 2010 and 2023, rising by 22%
+since 2021.
+(1)
+20%
+2
+EU households spend 19–20% of their
+disposable income on housing (2024),
+rising to 38% for lower-income
+households.
+(1)
+(1) 
+Housing in Europe – 2025 Edition, Eurostat interactive publication with data across all EU countries.
+STARTUP_NAME · Private & Confidential 5 / 22
+
+PERSON_NAME_1, a homeowner, cannot afford his dream home and settles
+for less. PERSON_NAME_2, an architect, gets her bold designs rejected as too
+complex. PERSON_NAME_3, an engineer, faces challenges integrating modern
+solutions with BIM. PERSON_NAME_4, a builder, faces skills shortages, safety
+hazards, and delays. These issues plague Europe's housing market.
+Imagine PERSON_NAME_2 designing PERSON_NAME_1's ideal free-form home. PERSON_NAME_3 has
+access to seamless BIM integration. They refine the design, then
+PERSON_NAME_4's robots build it silently and precisely. No restrictions,
+waste, injuries, or delays.
+A house done in a week. This future starts today.
+Welcome to
+STARTUP_NAME · Private & Confidential 6 / 22
+Industry Pains & Possibilities
+
+The Opportunity Size
+Over 30% of construction workers in Europe are aged 50 or older (CEDEFOP/Eurostat, 2021). 
+The European residential
+construction market is forecast to
+reach €1,72T by 2030 (Mordor
+Intelligence). Structural shells account
+for roughly 35% of that spend,
+defining a €600B addressable shell
+market in Europe and about €2,9T
+globally. Assuming 0.5% of residential
+shells are produced via 3D-printing
+by 2030 (a rate consistent with
+current pilot growth and policy
+signals such as Dubai's 25% target),
+this yields a €14B global printed-
+output market.
+Equipment and material vendors
+typically capture around 20% of that
+value, producing a €2,8B global
+vendor-revenue pool, of which the
+EU share is roughly €0,5B. Our 2030
+goal of €45 million revenue therefore
+represents about 10–15% of the EU
+SAM, or roughly 2% of the global
+TAM.
+References:
+1. Mordor Intelligence – Europe Residential Construction Market 2024–2030
+2. Oxford Economics – Global Construction 2030
+3. Grand View Research – 3D Construction Printing Market 2024–2030
+4. NAHB / Statista – Cost Breakdown of New Home Construction
+5. ICON / COBOD / Apis Cor – real-world project and pricing data
+€2,9T
+Global Residential
+Shell Market
+€14B
+Global 3D
+Printed by 2030
+(0.5%)
+€2,8B
+Global Vendor
+Revenue Pool
+(20%)
+€0,5B
+EU Vendor Pool
+10% of EU SAM
+€0,05B
+EU SOM by 2030
+STARTUP_NAME · Private & Confidential 7 / 22
+
+Our Solution Is Unique
+A modular, small, and efficient building solution that combines AI, robotics and 3D printing.
+STARTUP_NAME delivers a new construction method built around
+AI, Robotics & 3D Printing to make homebuilding faster,
+cheaper, and more sustainable.
+Our in-house multi-material printing system produces
+structure, support, and insulation in a single process,
+reducing material waste, labour costs, and build time while
+improving quality and design freedom.
+Silos Robot
+On-site refilling and material
+supply platform.
+Printing Robot
+Mobile platform for large
+structures without limitations.
+Jib System
+Low-cost, low-complexity jib system.
+(Low-fidelity concept shown here)
+Printing Head
+Mixing material at the printhead
+to reduce mass of material
+transported and to enable multi-
+material printing.
+(Low-fidelity concept shown here)
+STARTUP_NAME · Private & Confidential 8 / 22
+
+Our Solution Includes Proprietary Technology
+In-house developed technology that simplifies construction.
+Dry material
+precipitation cyclone
+Mixing screw
+Injection screw
+Printing info and
+swarm execution
+strategy
+Admin, Configuration &
+Management
+STARTUP_NAME's custom-designed printing head mixes
+multiple materials on demand in order to print the
+structure, insulation, or support for doors and
+windows. In addition to this it can print materials with
+small aggregates to reduce cement content.
+Capabilities no other system on the market can
+match.
+By printing temporary supports instead of using
+manual formwork, the system further reduces building
+times and labour requirements, and unlocks complete
+geometric design freedom.
+Cloud STARTUP_NAME_OS
+Data synchronisation
+and on the edge
+coordination
+STARTUP_NAME_OS coordinates every robot's actions, creating an
+intelligent, synchronised swarm. The system oversees the
+entire construction, ensuring precise execution, adaptive
+task allocation, and real-time collaboration across all
+units. Each robot operates with edge AI algorithms for
+accurate, autonomous performance.
+Printing Layout, 3D model &
+Configuration
+STARTUP_NAME · Private & Confidential 9 / 22
+
+Our Product Vision
+Our product landscape includes
+hardware and software platforms,
+covering the entire value chain.
+Muser uses AI to bridge the gap
+between an architect's creativity,
+local regulations and 3D printing
+technologies.
+Composer handles project
+costs, risks and performance, by
+integrating with BIM.
+Orchestra is a field controller
+unit; it handles fleet swarm
+awareness and job management.
+Our building robots, Build.R and
+Silo.R, are autonomous units that
+operate under human supervision
+to print concrete structures.
+Same stakeholders, but a better way to build.
+PERSON_NAME_2, an architect, uses Muser, an AI-driven platform to
+assess her concepts against local regulations and heuristic
+guidelines. She can develop her creative ideas, without
+spending months gaining the know-how of 3D printed
+methods.
+PERSON_NAME_3, an engineer, links his projects with Composer. This
+cloud-based tool integrates directly to his BIM and generates a
+step-by-step building plan for the field robots Silo.R and
+Build.R, enabling the construction to start fast.
+Muser
+Orchestra
+PERSON_NAME_4, a builder, employs a fleet of Silo.R and Build.R robots operated by the controller unit Orchestra.
+This solution removes hours of tough labour and hazard risks, changing his role to a supervision task from a field office instead of
+manual outdoor labour.
+Build.R
+Silo.R
+Composer
+STARTUP_NAME · Private & Confidential 10 / 22
+
+Year 1 Milestones
+i) An autonomous robotic
+solution to build walls
+ii) A field unit to monitor
+and coordinate the fleet
+iii) Build a structure with
+human assistance
+Year 2 Milestones
+i) Build.R and Silo.R released
+for CaaS and direct sales
+ii) O.Rchestra and Compose.R
+early adopters release
+iii) Autonomously build homes
+with minimal supervision
+Our Product Roadmap
+What we make, when we make it, how we sell it.
+MVP Starts
+12 Months
+Y1 Milestones
+24 Months
+Y2 Milestones
+Technology milestones are
+clearly defined with measurable
+verification outcomes. Progress
+below starts after completion of
+scaled-down prototype (months
+1 to 6):
+MVP Platform 
+CE
+Field Control
+Unit
+O.Rchestra and Compose.R
+First Release
+Pilots and
+Field trials
+CaaS Projects
+Muse.R
+Pre-Release
+Early Adopter Programme
+Development Phase Go-to-Market
+Build.R and Silo.R
+Industrialised 
+Robot Sales
+SW Sales
+(SaaS)
+STARTUP_NAME · Private & Confidential 17 / 62
+
+Multiple Configurations And Use Cases
+We can do what none of our competitors can.
+Standalone Configuration
+The printing mechanism and printhead can be used in standalone configuration
+mounted on a euro pallet size platform for easy relocation without a mobile
+robot using a forklift or manual pallet jack.This enables easy installation and
+relocation in smaller spaces or on higher levels in multi-storey buildings.
+Use Cases
+• Printing non-load-bearing interior and exterior walls between structural
+concrete members (e.g., columns) in multi-storey apartment buildings.
+• Capable of printing load-bearing columns and permanent formwork for slabs.
+• Suitable for confined-space printing inside existing factories to build offices,
+storerooms, etc.
+• Underground printing (data centres, bunkers, power facilities, and other
+infrastructure) for protection against natural disasters and armed conflict.
+Mobile Configuration
+The printing mechanism and printhead can also be
+mounted on a mobile robot platform to enable
+construction of structures over a large area.
+Use Cases
+• Housing
+• Offices
+• Showrooms
+• Other single or double-storey structures
+STARTUP_NAME · Private & Confidential 11 / 22
+
+Current TRL Levels
+Technology Readiness Level as per EU HORIZON standard.
+Research 
+Deployment
+Development
+1 2 
+3 
+4 5 
+6 
+7 8 
+9
+Printing Mechanism
+Prototype build underway.
+TRL 4 currently.
+TRL 5 by April 2026.
+Printhead
+Design complete.
+TRL 3 currently.
+TRL 4 by April 2026.
+TRL Scale
+Navigation System
+SLAM and VIO odometry.
+TRL 5 currently.
+TRL 6 by April 2026.
+Mobile Robot
+Partnering with 
+PARTNER_COMPANY_3 to supply
+platform.
+Software
+Control complete.
+TRL 4 currently.
+TRL 5 by April 2026.
+Rather than reinventing the wheel, our funds will be directed towards buying in a proven mobile platform, allowing us to focus investment on developing unique IP.
+STARTUP_NAME · Private & Confidential 12 / 22
+
+Social and Sustainability Impact
+Emotionally Intelligent Design
+Research in neuroarchitecture shows that organic architectural
+forms and natural design elements improve mood, support brain
+function, and enhance psychological well-being, making living spaces
+emotionally enriching as well as functional.
+Our technologies enable these principles, promoting better mental
+well-being through design freedom and organic form. We are also
+exploring pigments to avoid creating depressing and soulless
+concrete jungles.
+Our system uses significantly less cement, a material behind
+approximately 8% of global CO₂ emissions, reducing construction's
+carbon footprint. The unique printhead enables us to develop
+greener mix designs.
+We also produce less waste when printing and flushing, and building
+structures on-site reduces transport emissions. Further, we enhance
+insulation performance, thereby lowering energy consumption.
+Environmental Performance by Design
+STARTUP_NAME · Private & Confidential 16 / 22
+
+Growth Projections
+2026 2027 2028 2029 2030
+45,000
+12,000
+1,300
+CaaS Begins
+Equipment Sales
+Begins
+Scalable growth with strong EBITDA and diversified revenue streams. 
+Operations commence in 2028 by
+printing 1 house per month, scaling to
+an average of 3 houses per month over
+a 12-month period. This initial phase is
+our pilot with customers and
+operational validation, generating an
+estimated €1,3 million in revenue.
+With market traction established, we
+transition to Equipment Sales. We
+target 24 robots sold during 2029,
+reaching €12 million revenue plus €3,8
+million for CaaS and then scaling to an
+average of 10 robots/month thereafter.
+This phase is expected to deliver €45
+million in total revenue, positioning the
+company for rapid international
+expansion and strong profitability.
+Robot D&D
+€20 Million
+EBITDA after 5 Years
+Revenue Numbers are in (‘000)
+3,800
+STARTUP_NAME · Private & Confidential 17 / 22
+
+Our Business Model
+Value Proposition Customer Segment Revenue Stream Cost Drivers
+Automation of the full structural shell
+construction process through 3D printing of
+structural, insultation, and support materials.
+Delivering up to 30% lower costs than 3D
+printing competitors and up to 90% faster
+build times compared to traditional methods.
+Decreases LTA ratio and lowers insurance
+exposure, resulting in fewer risks and health
+and safety improvement .
+Property developers specialising in 1–2
+storey residential projects (houses and
+villas).
+Developers in the luxury housing market.
+Architects seeking design freedom and
+creative flexibility.
+Per house CaaS subscription
+€1000/m
+2
+Based on usage. Short-term. Used to self-fund
+the next company stage.
+Robot sales via global distributor
+€500k
+Printing and Silo Robot combined. Longer Term.
+CaaS Model
+Team (73%)
+Development (14%)
+Direct Sale Model
+Team (18%)
+Development (11%)
+Marketing (21%)
+Production (50%)
+Channels
+Developer partnerships, tenders,
+architect alliances, demo projects,
+inbound leads.
+Global distributors, enterprise deals,
+supplier partnerships, trade fairs.
+CaaS Model
+Distributor Sale Model
+COGS (13%) 
+Team Development COGS
+Team Development Marketing COGS
+Margin: €50k/house
+Margin: €350k/robot
+STARTUP_NAME · Private & Confidential 18 / 22
+
+We Do More Than The Competition
+Minimal setup time before printing.
+Printing automation of structural walls.
+Multi-material printing. Support for
+windows and doors. Insulation.
+True architectural design freedom.
+The STARTUP_NAME platform enables
+continuous 3D printing of wall
+structures, insulation, door and window
+openings without interrupting the print
+process, reducing labour needs by up to
+90% and increasing build speed by up to
+92% compared to traditional
+construction methods 
+(i)
+.
+This automation also cuts labour
+requirements by a further 20% with
+respect to competing 3D printing
+systems 
+(ii)
+, improving health and safety
+performance, lowering insurance costs,
+and reducing downtime caused by
+accidents.
+STARTUP_NAME will, in the future, expand its
+ecosystem with additional specialised
+robots to automate further
+construction tasks such as electrical
+installation, plumbing, and painting,
+creating a fully integrated swarm-based
+construction platform.
+(i) 
+Assuming a 1-storey house.
+(ii) 
+Assuming a material swap time of 3 minutes and
+removal of 6 minutes for a 15-aperture house.
+We remove the technological limitations our competitors face, to do more better and faster.
+Unlimited printing surface.
+Automate all construction tasks.
+STARTUP_NAME · Private & Confidential 19 / 22
+Multi-Storey building interior and exterior walls, columns and permanent formwork
+for slabs. We also do confined space and underground printing.
+
+We Can Do Much More
+Defence Infrastructure
+Fast-to-build, damage-resistant buildings
+for defence and field operations. Designed
+for rapid deployment and durability in
+extreme conditions.
+STARTUP_NAME’s strategy is to expand into new markets through technology and partnerships.
+Emergency Shelters
+3D-printed shelters that can be deployed
+after natural disasters. Adaptable to
+become permanent homes for affected
+communities.
+Commercial & Workplace
+Bringing design freedom to high-value
+architectural spaces. Ideal for boutiques
+and environments seeking expressive form
+and function.
+Transport Hubs
+Resilient structures for next-generation
+stations, ports, and depots. Combining
+durability with adaptable design to meet
+evolving infrastructure needs.
+Space Economy
+Enabling automated, material-efficient
+building for lunar bases, Earth satellite
+stations, and future off-world habitats.
+Off-Grid Settlement
+Construction for remote areas, islands, or
+research outposts where traditional
+building logistics are impractical. Self-
+sufficient, easily transported systems.
+18
+STARTUP_NAME · Private & Confidential 20 / 22
+
+Our Current Partners
+Companies that believe in and support our mission.
+Construction Industry
+PARTNER_COMPANY_1 funded an early
+research to test whether
+recycled fireproof plastic could
+be used in construction. The
+results showed that producing
+plastic materials required too
+much costly energy, so STARTUP_NAME
+shifted its focus to more
+sustainable concrete
+alternatives.
+Consultants
+PARTNER_COMPANY_2 helped with initial
+concept designs and validation
+of various mobile robot
+configurations.
+Startup Accelerators
+STARTUP_NAME was one of ten
+startups selected for an eight-
+week PROGRAM_NAME_1 programme,
+which helped refine its business
+model and reduce risk. It was
+also selected to join the
+PROGRAM_NAME_2 accelerator.
+Tools & Ecosystem
+STARTUP_NAME has partnered with
+leading startup programmes,
+including NVIDIA, Solidworks,
+and Microsoft, securing support
+and funding for product
+development.
+STARTUP_NAME · Private & Confidential 21 / 22
+
+Finish Early Prototype
+Create essential prototypes
+to test and refine our core
+concepts.
+File Patents
+Protect our innovations by
+securing necessary patents,
+ensuring a competitive edge.
+Build Our Team
+Recruit a talented team with
+diverse skills to drive the
+project’s success.
+The team has made good progress through bootstrapping and self-funding. With investor capital, we can accelerate development,
+expand testing, and achieve market readiness sooner. Early construction service contracts allow partial self-funding, reducing dilution
+and proving real-world viability. The team has a strong track record in bringing hardware and software products to market with lean
+budgets, small teams and disciplined execution.
+Ideation (This Round)
+6 Months
+Goals
+Complete Prototype
+Submit Patents
+Build Our Team
+Funders
+Angel
+VC
+EU Grants
+Total Funding:
+€1M
+MVP
+12 Months
+Goals
+Detailed Design
+First MVP Robot
+CE of MVP Robots
+Funders
+VC
+EU Grants
+Total Funding:
+€2,5M
+Early Adoption
+12 Months
+Goals
+Robot Industrialisation
+Release Our Platform
+Early Adoption CaaS
+Funders
+VC
+EU Grants
+Total Funding:
+€2,5M
+Use of Funds For
+Current Round €1M:
+Funding Required and Use of Capital
+Go-to-Market
+12 Months
+Goals
+Robot Commercialisation
+Platform SaaS Sales
+Expansion of CaaS
+Programme
+Funders
+Revenue Driven
+No Funding Required
+STARTUP_NAME · Private & Confidential 36 / 62
+
+We are
+raising funds!
+Website
+STARTUP_WEBSITE
+Address
+Tomar, Portugal, EU
+Email
+STARTUP_EMAIL
+This is a brief teaser. Our full investor deck includes detailed financials, product plans,
+market strategy, funding breakdown, and cap table. All available upon request.
+Detailed design information and progress pictures have been excluded for IP protection.
+Available after signing an NDA.
+We believe the opportunity we are pursuing will transform the industry on Earth and
+beyond. We are building that future, and we want to build that with you.
+22 / 22

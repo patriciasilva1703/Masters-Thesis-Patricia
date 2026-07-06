@@ -1,0 +1,131 @@
+Slide 1: STARTUP_NAME
+
+CYCLE PLATFORM WOMENSWEAR MENSWEAR ARCHIVE/PRE OWNED SUSTAINABILITY 7 IS THE AVERAGE NUMBER OF TIMES A GARMENT IS WORN
+
+Slide 2: Landscape to disrupt
+
+USER Overwhelmed by brands, retailers and platforms, users are either Primary and Secondary Market consumers, but without a unique easy value solution to buy/sell, return or recycle their apparel under the same platform.
+
+INDUSTRY Brands are totally out of the Secondary Market business looking forward to find a way to enter in. Also don't have visibility or performance analytics along the product lifecycle.
+
+PLANET Post consumer fashion waste will clog landfills by 2050. In 2020 an estimated 18.6millon tonnes of clothing end up in landfill. That means a truck worth of textiles every second. Consumers throw away 60% on their clothes in the first year.
+
+Slide 3: OUR MISSION
+
+We are on a mission to reshape the future of fashion by changing the way users consume, joining for the first time Primary and Secondary Market. An online B2C+B2B2C fashion platform that scales a circular business model through which customers can buy products for a determined period of time and return them back to us for reselling againg, extending the product lifecycle the major number of times, and scaling our Secondary Market with other brands and retailers worldwide. At the end of the lifecycle all products will be recycled or upcycled. STARTUP_NAME
+
+Slide 4: Our solution
+
+STARTUP_NAME NEW BALANCE 530 FULL PRICE 100€ REPURCHASE 55€ BUY NOW EXPLORE COLOURS AND MODELS MAYBE LATER THE NORTH FACE PURPLE LABEL MIDWEIGHT 65/35 Mountain Coat CHOOSE YOUR PLAN 3 MONTHS 6 MONTHS 9 MONTHS 12 MONTHS
+
+Slide 5: Mock-Ups
+
+Video running full screen mobile and desktop STARTUP_NAME SKIRT 300.00€ REPURCHASE PAYBACK 105.00€
+
+Slide 6: MARKET TO IMPACT
+
+LUXURY ECOMMERCE MARKET: $270.000M 2020 FASHION SECOND HAND MARKET: $28.000M 2020, $64.000M 2025 MARKET VOLUME Target Market Share to 2030 1,2% FASHION RECYCLING MARKET: $6.000M in 2020, $7.800M in 2027 ONLINE FASHION GLOBAL MARKET: $759.5 billion
+
+Slide 7: Business Model: Business to Consumer + Business to Business to Consumer
+
+STRICTLY CONFIDENTIAL Start of the garment lifecycle: BRANDS & DESIGNERS supply -> STARTUP_NAME Drop in STARTUP_NAME PRIMARY MARKET: New seasonal product, 1st USER market. Includes MODA OPERANDI, YOOX, FARFETCH, NET-A-PORTER, MYTHERESA, SSENSE, zalando. SECONDARY MARKET: Pre-owned product, 2nd and following USERS. Includes Vinted, The RealReal, Vestiaire Collective, stockX, THREDUP. BUY/SELL mechanism shown for seasons and 3 month periods. End of the garments lifecycle -> Recycling Process Competitors scope: only one market, only one user
+
+Slide 8: Business Model: B2B2C How to Scale flow
+
+STRICTLY CONFIDENTIAL Diagram showing multiple BRANDs feeding into the PRIMARY MARKET (1st USER STARTUP_NAME e-commerce). Transition to SECONDARY MARKET scaled in STARTUP_NAME e-commerce with supply from brand's clients or other retailers (2nd, 3rd, Following USERS). End of the garments lifecycle -> Recycling Process
+
+Slide 9: Business Model: SECONDARY MARKET SCALE. RESALE PROGRAME
+
+STARTUP_NAME Network diagram showing BRANDS, RETAILERS, USERS, PRODUCTS revolving around STARTUP_NAME
+
+Slide 10: How to track
+
+STRICTLY CONFIDENTIAL 1-WHOLESALE DATA: Brand collection -> UNITARY CODING per item -> STARTUP_NAME with solution -> PRIMARY MARKET -> BRAND (online+physical) / STARTUP_NAME e-commerce / RETAILER (online+physical). 2-PERFORMANCE AND COMMERCIAL DATA: USER 1 -> SECONDARY MARKET -> USER 2 -> USER 3 -> USER 4 -> USER X -> Recycling. 3-SUSTAINABILITY, END OF LIFECYCLE AND RECYLING DATA ACORDING TO EU REQUIREMENTS: App screen showing environmental impact data (€7).
+
+Slide 11: How to track
+
+STRICTLY CONFIDENTIAL OPTION 1: QR + Unitary code (printed in tag) OPTION 2: Product Recognition (Shazam for fashion) OPTION 3: Manual selection: Brand + Style + Retailer App Screen 1: COPERNI Micro Baguette Bag light blue. FULL PRICE 450€, REPURCHASE 250€, BUY NOW 200€. QR Code. App Screen 2: SCANNING PRODUCT. App Screen 3: TRACK YOUR PRODUCT. CHOOSE THE BRAND: CALVIN KLEIN, CELINE, COPERNI, COURREGES, COLUMBIA.
+
+Slide 12: Case study: B2B2C platform insights, traceabilicty and commercial performance
+
+Item value along its lifecycle Graph showing value curve of "THE NORTH FACE Down Jacket Himalayan" and "Limited edition STARTUP_NAME X Supreme". Phases: SUPPLY (Manufacturing, Pre Order, Brand, Drop in), PRIMARY MARKET (390€ retail price), SECONDARY MARKET (Value decreases: 307€, 242€, 175€). End of lifecycle -> UpCycling process -> PRIMARY MARKET After Renewed -> SECONDARY MARKET. Users tracked: USER A, USER B, USER C, USER D, USER E, USER F, USER G, USER H.
+
+Slide 13: Case study: B2B2C platform insights, traceabilicty and commercial performance
+
+Item value along its lifecycle Graph showing value curve of items across PRIMARY MARKET and SECONDARY MARKET. Restoration process -> UpCycling spikes value (e.g., to 2275€). Prices shown at different stages: 2400€, 2016€, 1612€, 1510€, 1375€, 370€, 291€, 230€, 195€, 145€, 106€, 84€. Users: USER A, USER B, USER C, USER D, USER E, USER F, USER G, USER H.
+
+Slide 14: Our growth strategy
+
+Financial Projections:
+
+    Users/orders: 395 (2023), 10.189 (2024), 48.940 (2025), 116.803 (2026) 
+
+Revenue: 119.582€ (2023), 2.294.095€ (2024), 10.510.960€ (2025), 24.834.492€ (2026)
+
+Direct Costs: 62.151€ (2023), 455.602€ (2024), 1.518.413€ (2025), 18.200.921€ (2026)
+
+Marketing: 76.902€ (2023), 662.462€ (2024), 1.575.388€ (2025), 2.323.312€ (2026)
+
+Overheads: 274.310€ (2023), 1.063.310€ (2024), 2.036.103€ (2025), 2.675.836€ (2026)
+
+EBITDA: -244.372€ (2023), -735.854€ (2024), 12.827€ (2025), 2.221.004€ (2026)
+
+CASHFLOW: 195360€, 511190€, 1604339€ Our item break even is covered with the first user. After inverviewing 90 users, 98% will prefer our model than traditional ones, same item same price and 70% of them are willing to return the item back for the 30% of the initial price. Our proposal will be by average of 37%. Our mark-up will be by average X2.6 for the first user, and by X2 in the followings. In case of B2B2C mark-up will be 20% as inventory purchase won't be in cash. This will be the base of our growth model. Our model could get by avergae 60% more revenue than traditional retail/online models. LTV=638€/Y (2.2 purchases/year on a AOV 290€) Average CAC=150€ LTV/CAC ratio = 4,2 100% of the items that finish its lifecycle into the platform won't end into landfild, will be recycled of upcycled supported with legal documentation We are considering reverse logistics costs in our model, so all items with a finished lifecycle returned by users will be under our responsability, avoiding public authorities this duty and costs.
+
+Slide 15: Traceability, Blockchain, BI and performance analytics
+
+We'll create and monitorize the traceability info of the product performance during all post-industrial lifecycle process, across the different users till the end of the lifecycle, sharing this info on real time with brands and consumers. This process will give brands the option to finally come directly into the Secondary Market for the first time, from a commercial perspective as, users data, control products value, authenticity, to a sustainability perspective, as CO2 emissions along the items lifecycle, an Environmental P&L per unit, durability or recyclability developed with in-house-technology. We'll be able to mark the correct price for any item after the first user and being a reference for customers and competitors, matching offer and demand using Al. Recycling processes will be implemented by us at the end of garmet's lifecycle with the support of the partners we gathered into an industrial symbiosis located in Spain. Our platform will include in the data all legal documentation which supports these process App screen showing IMPACT BY ENVIRONMENTAL INDICATOR, €7, Environmental P&L or product ID updated along the lifecycle. Graph showing 1% Commission across 1st USER, 2nd USER, 3rd USER, 4th USER.
+
+Slide 16: Our Ask
+
+Pre-Seed 500k€
+
+    Continue building the platform and e-commerce 
+
+First hires: CTO + Marketing Team
+
+Supply and strong go-to-market
+
+Q2-Q3 2024: Seed 3M€
+
+    Marketing & growth, incl. edited campaigns, create own content, bring traditional luxury houses onboard. 
+
+Scale the platform in the B2B2C
+
+Grow Team
+
+Q2-Q3 2025: Series A X TBC
+
+    Expand e-commerce to new markets (USA, ASIA) 
+
+Grow Team
+
+Scale the platform worldwide
+
+Recycling and sustainability goals
+
+Pre-Seed breakdown: Go-to-market 35%, Supply 25%, Platform 25%, Team 15%
+
+Slide 17: Go-to-market
+
+Bi-directional Digital strategy: from up to down and down to up. Macro Influencers to down, KOL (Key Opinion leaders) to up. Macro Influencers: proven track record in our target audience Opinion Leaders: Spreading and informing their cohorts with our values, interests and commercial actions Camille Charriere 1,3MILL, Pernille Teisbaek 1.2 MILL, Pelayo Diaz 1,1 MILL, Mirjam Flatau 1,1 MILL, Hypebeast Media 15 MILL, Nina Urgell 800Mil, Sophia Roe 477Mil, Giorgia Tordini 380Mil, Alizee Gamberini 180 Mil. Specialized fashion media ads.
+
+Slide 18: Competitors
+
+Chart comparing competitors based on Sustainability/Circularity vs Greenwashing and Mainstream Oriented vs Fashion Curated. STARTUP_NAME positioned in high Sustainability/Circularity and Fashion Curated. Other competitors: Vinted, THREDUP, Vestiaire Collective, The RealReal, stockX, MYTHERESA, MODA OPERANDI, NET-A-PORTER, YOOX, FARFETCH, SSENSE. Spider charts comparing STARTUP_NAME with Vinted (Market value $4.5B), Vestiaire Collective (Market value $1.7B), and FARFETCH (Market value $5.8B). Comparison axes: Primary Market, Secondary Market, GenX, GenZ, Fashion Curated, Circularity, Streetstyle, High-End.
+
+Slide 19: with whom:
+
+1309SR/3.1 Phillip Lim/ACW/A.P.C./Acne Studios/ Ader Error/Adidas/ Adidas by Stella McCartney / Alaïa / Alexander McQueen/Alexandre Vauthier/Ami Paris/Ambush/Ann Demeulemeester/ARKET/Area/Aries / Armoni Studio/Arcteryx/ Asics/Axel Arigato / Awake NY/Balenciaga/Balmain /Bettter Us /Bottega Veneta/Burberry/By Far/Calvin Klein/C2H4/Closed Official/Cartier/Castañer/Celine/Chloé/Christopher Kane / Chloé/Closed/Comme Des Garçons/Courrèges/Columbia/ Coperni/Delarge/Deveaux New York/ Diane von Furstenberg / Dior /Dion Lee / Dolce & Gabbana / Dries Van Noten/Elie Saab/ Emilio Pucci/Etro/Fendi/Filling Pieces/Frankie Shop/Junya Watanabe/Gabriela Hearst / Ganni/Giambattista Valli/Gianvito Rossi/Givenchy/Gucci/Helly Hansen/Helmut Lang / House of Sunny/Hyke/Isabel Marant/Isabel Marant, Étoile/Jacob Lee / J Brand/Jacquemus/Jil Sander/Jimmy Choo / Joseph/Junya Watanabe/Juun-J/JW Anderson/Khaite/KAR/Kwaidan Editions/Lemaire / Loewe / Lous Vuitton / Loro Piana / Lou Lou Studio/Ludovic de Sant Sernin/ Maison Margiela/Matteau/Marc Jacobs/Marine Serre/Marni /Mara Hoffman/ Mark Kenly/Max Mara/Missoni / Miu Miu/MM6 Maison Margiela / Moncler Genius/Moncler Grenoble / Mugler/Nanushka/Nensi Dajaka/ Nike/North Face/NOAH/NIKE Nocta / Nº21/Off-White/ Omega/Oct31/Ottolinger/Palace/Paco Rabanne/Palm Angels/ Patagonia / Peter Do/Prada/Proenza Schouler / Raf Simons/ Reebok/Repossi/ReDone / Reformation/Rokho Official / Rick Owens/Rodarte/Roger Vivier/Samsung/Sacai/Saks Pots/Saint Laurent/Salvatore Ferragamo/Sandro / See By Chloé / Self-Portrait /Simone Rocha/Rejina Pio / Solid & Striped/ Sophie Buhai/ Supreme / Stone Island / Stella McCartney/Stussy / Sunnei/ Supriya Lele /The Attico/The Garment/TheRow/Thom Browne/ Toteme / Undercover / Valentino/Vetements/Veilance/Viridi Anne/Well done/Y-Project/Yohji Yamamoto / Zimmermann and many more
+
+Slide 20: Team
+
+STRICTLY CONFIDENTIAL [Name]: co-founder and CEO. 20+ years of experience in the fashion and retail industry. Recently doing consultancy on sustainable and circularity solutions for many relevant brands as H&M, MANGO, PVH, LVMH or CHANEL [Name]: co-founder and Brand Director. 15 years working in fashion as designer and creative director in brands and retailers as LOEWE, ZARA or MANGO [Name]: Angel Investor and Buyer WW. ZARA and MANGO womenswear purchaser and wholesale manager in BALMAIN and ALEXANDER WANG [Name]: CMO and Buyer WW. Top fasion influencer in Europe with 800k followers with vast experience in Digital Marketing in the fashion industry [Name]: COO. 15 years in the retail industry working for brands and retailers as Galerie Lafayette or L'Oreal in Paris [Name]: (Advisor) Previously product manager at DELIVEROO, ex-IBM Blockchain; Built 10+ products, with a strong consumer experience; hired and scaled engineering and product teams [Name] (advisor): Former chief executive and co-founder of VESTIARE COLLECTIVE with a current value of $1.7 bi [Name] (advisor): 10 years in ZARA strategy board, 2 in PVH, and 6 years as online analytics Director at NIKE EMEA. [Name] (advisor): International Business Angel with focus on Climate & Fintech start-ups. Ex-investment banker currently working as an investor in VC in NY. [Name]: Film Director (advisor). SAINT LAURENT, BALMAIN, PRADA, VOGUE, CALVIN KLEIN [Name]: Stylist. VETEMENTS and CHLOE art director With the support of PWC, Banco SABADELL Startups and Caixa Bank
+
+Slide 21: Timeline
+
+January 1st 2023: Testing Launch January 1st 2024: Go into market 119K€ 2.3M€ 10,5M€ 24,8M€
+
+Slide 22: Join our Guerrilla
+
+STARTUP_NAME Join our Guerrilla Credits: Courreges/Sustainable Apparel Coalition, Kaithe/Nanuska/The Row/Celine/NB, The North Face/Prada/Balenciaga/Nike, Nensi Dojaka/Jil Sander/Hypebeast/Better Us email: [Email] [Phone Number] 

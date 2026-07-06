@@ -1,0 +1,111 @@
+Slide 1: STARTUP_NAME Inspired by you not by insurance
+
+STARTUP_NAME Inspired by you not by insurance June 2023 Confidential
+
+Slide 2: Have you ever really understood insurance?
+
+Have you ever really understood insurance? Most of us feel bemused and confused. Most of us find insurance complex and intimidating (this is why we outsource our agency)
+
+Slide 3: It's 2023 and it's still hard to...
+
+It's 2023 and it's still hard to... • Contact your insurer or broker • Understand and be understood • Make a knowledgeable choice • Buy, claim or simply check your policy • Worst if you are insured with multiple carriers
+
+Slide 4: Imagine a digital insurance broker...
+
+Imagine a digital insurance broker that is delightful in how it engages with people. Imagine a digital insurance broker crafting enduring personalized trusted relationships (at scale). Imagine a digital insurance broker designed to sit at the intersection of a modern broker and a modern insurer. Imagine a digital insurance broker that is the human to human digital version.
+
+Slide 5: STARTUP_NAME, market opportunity
+
+STARTUP_NAME, market opportunity
+
+Slide 6: Insurance market is ripe for disruption
+
+Insurance market is ripe for disruption Massive industry 5€ trillion worldwide and 1,3€ trillion in Europe. Highly competitive: the largest insurer holds only a 7.6% MS (100€ Bi) and there are +695,000 agents & brokers in Europe. 15.5€ billion in commissions paid out to agents & brokers in Germany alone.
+
+An industry that is unloved & intimidating Referred to as complex and untrustworthy, shunned for small print or technical lingo far from the social good it should stand for. Clients testimonials say insurers & brokers are difficult to reach in critical moments.
+
+It needs to step up the pace • Insurance was optimized for the pre-internet era with consumers only interacting locally with their preferred agent. Risk-averse legacy culture and technology. Consumers want a direct (yet personal) online experience. This is true in retail and financial services, and in insurance.
+
+Slide 7: Trends favor a new approach
+
+Trends favor a new approach Increasing inequality Increasing levels of economic inequality drive need for large portions of society to find savings and new revenue sources.
+
+Online services have crossed the generation gap Older generations are increasingly using online services and millennials are reaching the age of 40. COVID accelerated trend making strong case for investment and continuous growth of online sales and engagement.
+
+Stellar experience expected The cultural effect led by Amazon, airbnb and Spotify in user experience and immediacy are the only benchmark on how consumers want to interact and be served.
+
+Simple yet personal services Mental health and high cognitive load, demand for a reduction in user uncertainty with emphasis on empathy to support people to achieve their goals. Remote work and digital access turned the tables on the way we work, live and insure ourselves.
+
+Slide 8: Opportunity for a radically new type of broker
+
+Opportunity for a radically new type of broker Need to heavily invest on digital capabilities Insurers need to re platform their systems to keep up with change - up to 5 years project and millions in investment. Insurtech built to thrive in this new environment. • Huge advantage to the ones that best gather data, use it to fine tune their model, build algorithms and Al.
+
+Adjust or perish Online & direct are the fastest-growing channels in Europe (expected CAGR of ~7.6% between 2019-24). Over 70% of clients would like to buy online while +70% still buying via a local broker. Pure offline customers to decrease from 60% to 20% by 2024*.
+
+The age of the digital middleman economy Intermediation will only be strengthened: people want freedom to choose (options) and personalized support. • Millennials are not inherently different and Gen X with remarkably similar motivations, concerns and fears. Consumers look beyond transactions to personalized experiences that acknowledge their context.
+
+*Forecast on European personal lines market.
+
+Slide 9: STARTUP_NAME, our unique way
+
+STARTUP_NAME, our unique way
+
+Slide 10: Our approach
+
+Our approach A proprietary system built from scratch Chat with bot Lara, get a personalized quote and buy in 5 - 10 minutes. Simple, fun & consistent interactions. No print complexity, no technical lingo but a beautiful interface and a relentless focus on the user. Ambition is to buy fast, claim fast, and get support at all times (regardless of insurer).
+
+Get personal Re-imagining the entire process leads to easier interactions and better UW data, improving risk assessment capabilities, risk profiling and services. Partnering with the right insurers ensures best prices. Digging into the small print and the intricacies of policy coverages combined w/ a deeper customer understanding enables us to personalize everything.
+
+Building a virtuous cycle We gather 10X to 100X more data points than traditional players allowing personalized interactions, better UW & context driven claims engines that will be 10X better. • More data also means the ability to see market blind spots and craft new product and services - insight, test, deploy.
+
+Slide 11: Competitors
+
+Competitors Full market advice / support vs. Single market advice / support. Online transaction vs. Offline transaction.
+
+Entities mapped: STARTUP_NAME Traditional Brokers Other digital brokers Traditional Agents Hybrid brokers Digital insurers* Traditional insurers* Banks
+
+    Own brand only vs. multi-brand. Exemple of digital agents Portugal.
+
+Slide 12: STARTUP_NAME, our roadmap & learnings so far
+
+STARTUP_NAME, our roadmap & learnings so far
+
+Slide 13: Our roadmap
+
+Our roadmap 3 step approach
+
+Wave 1 (2022): strategic choice to begin w/ Life insurance in Portugal. Life insurance is dominated by banks (+80% MS). Price of life insurance policies sold by banks up to 50% higher than the ones sold by specialized insurers. • Step 1: build the system and generate clients.
+
+Wave 2 (2023): fast follow with home & motor. We expect economic environment to prime people for change & save now propositions. Savings from transferring insurance to specialized insurers higher than benefits from lower spreads on house loans. • Step 2: optimize data collection and improve distribution and claims model. • Improve product - market fit. • Launch additional products to widen offering. • Implement bundle discounts to decrease CAC. Add stellar claims experience to STARTUP_NAME skills.
+
+Step 3: scale & expand product, services and geographies. • Move fast to gather more data, conquer market share and expand breath of products.
+
+Slide 14: Where we stand
+
+Where we stand The good and the not so good.
+
+What we have learned. We have partners with 5 insurers. We have built a working system. • We have been able to create interest from insurers for stand alone (black box) services: we are discussing with Allianz a bundling solution and with Aegon Santander a claims solution. We have not yet reached PMF, and traction is still low. People value our approach but Life insurance is a hard nut to crack - banks have a grip on people and the decision making process is slow. Need expand product breath to appeal to a broader audience - we will launch household, renters and motor insurance in 2023. People are craving for good support.
+
+What we need - what the money is for. • Increase skill & talent pool. Improve marketing approach. Expand breath of products and services. Speed up implementation (B2C & B2B markets).
+
+Slide 15: STARTUP_NAME, our team
+
+STARTUP_NAME, our team
+
+Slide 16: Core Team
+
+Core Team.
+
+CEO & co-founder CEO & co-founder, with over 15 year industry experience, insurance and medtech at executive committee level in national and international insurers.
+
+CTO CTO, over 10 years experience in the tech having led projects across industries while working for everis. Main areas of expertise include data analytics.
+
+Design lead Design lead, with over 10 years of experience as a designer in Brazil and Portugal.
+
+Slide 17: STARTUP_NAME Inspired by you not by insurance
+
+STARTUP_NAME Inspired by you not by insurance June 2023 Confidential
+
+Slide 18: European Market Size
+
+European Market Size. Source: European insurance.eu. €710bn Life premiums. €371bn P&C premiums. €101 Bn Property insurance market. €132bn Health premiums.

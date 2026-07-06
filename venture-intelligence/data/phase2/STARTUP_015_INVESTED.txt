@@ -1,0 +1,85 @@
+    Query successful
+
+Slide 1: Title Slide
+
+STARTUP_NAME Presentation December 2015 STARTUP_NAME
+
+Slide 2: Problem
+
+Current Mobile Ads USERS: No added value, not targeted. BRANDS: No engagement, poor brand awareness.
+
+Slide 3: Solution - The App
+
+Solution STARTUP_NAME The app that rewards users!
+
+Slide 4: Solution - Chat & Rewards
+
+Solution You won 1 credit! Congratulations! You archived 1 more credit! Chat with friends. Get credits for it. Powered by [Partner Name - excluded].
+
+Slide 5: Solution - Choose Reward
+
+Solution Choose your favourite reward. [Image showing various rewards like food, surf lessons, etc. with credit costs]
+
+Slide 6: Solution - Simply Get It
+
+Solution Simply get it. You got a voucher, please consult the menu Voucher History. [Image showing a voucher confirmation screen]
+
+Slide 7: Target
+
+Target Young Students Chat Rewards Gamification
+
+Slide 8: Clients
+
+Clients Theaters Festivals Fast Food Brand Activation
+
+Slide 9: Team
+
+Team Design and Mobile Development: [Name excluded]. 5 years of experience in IT Consulting and Development. Business Development: [Name excluded]. 4 years of experience in Business Development and Project Management. Strategy & Organization: [Name excluded]. 5 years of experience in Management Consulting and Banking.
+
+Slide 10: Annexes
+
+Annexes
+
+Slide 11: Investment
+
+Investment Seed Funding We are seeking for €50k of pre-seed to: Finish the development of the technology; Define marketing plan; Execute the go to market strategy; Seek for more clients. With that investment, we will achieve in the first semester of 2016: 10.000 users; 2 main partners; First paying campaigns.
+
+Slide 12: Roadmap Overview
+
+Roadmap 2015: 1. Development and Test (Pilot in Faro) 2016: 2. Roll out Nationwide (Partnerships with big Brands) 2016/2017: 3. Expand to other Geographies
+
+Slide 13: Roadmap - Phase 1
+
+Roadmap
+
+    Development and Test (Pilot in Faro) Start Date: 16/11/2015 Budget for Promotion: 150€ in Facebook campaigns Number of Downloads: 330 downloads in 4 weeks and counting Active Users: 70% are returning users Rewards Requested: 27 rewards requested
+
+Slide 14: Roadmap - Phase 2
+
+Roadmap 2) Roll out Nationwide (Partnerships with big Brands) [Gantt Chart showing timeline from March 2016 to December 2016] Brand Activation: Moche, Festival Village, Roadshow X-travel, Festas e festivais verão, Recepções ao Caloiro. Rewards: Moche, Festival Village, Main, Place, Studio 44, Number 5, Zomato, Sportzone, Deply, Berg, FNAC, Cinemas NOS. Legend: Confirmed (Green), Possible (Yellow), In negotiations (Orange), Not Applicable (Light Blue).
+
+Slide 15: Roadmap - Phase 3
+
+Roadmap 3) Expand to other Geographies Asia-Pacific Latam Joint Ventures with marketing companies responsible for taking care of the local partnerships in each territory. Integrate with international rewards platforms.
+
+Slide 16: Market Size and Trends
+
+Market Size and Trends Mobile Ad Spending ($ Bilion): 2013: 19 2014: 43 2015: 69 2016: 101 2017: 134 2018: 167 2019: 196 Chat is the most used way of communication. Almost inexisting ads in chats. Users interact with ads if there is a reward involved. Source: https://www.merriam-webster.com/dictionary/exclude
+
+Slide 17: Advantages of Rewards Systems
+
+Advantages of Rewards Systems Source: https://www.merriam-webster.com/dictionary/exclude 32% Increase in DAU 15% Conversion Rate 45% Increase in Session Lenght
+
+Slide 18: Campaigns Process - Overview
+
+Campaigns Process
+
+    Reward -> 2. Target -> 3. Costs Reward: The partner inserts the details of the reward. Target: Decides the criteria of the campaign. Prints: Occur in 2 different moments: 1) Chat-promotion in conversations; 2) Store promotion on categories. Ranking: When occurs a print, our algorithm selects in real time the best campaign by eCPM value, targeted for each user. Legend: eCPM-Cost per thousand prints; CPE-Cost per Engagement charged when a reward is claimed.
+
+Slide 19: Campaigns Process - Detail
+
+Campaign Example Reward: 1. Description - "Se fores Moche, este voucher é para ti! Requisita-o e vê a magia acontecer ;)"; 2. Price - 7€; 3. Discount value - 7€ (100%); 4. Number of rewards - 100; 5. CPE (Cost per engagement) - 0,50€ (average price charged in Kiip). Target: 1. Period 30 days; 2. Target - between 16 and 20 years. Costs: 1) Expected cost for the eCPM - 350€; 2) Total CPE - 50€; 3) Total costs - 400€. eCPM that is willing to pay - 35€ (value suggested by STARTUP_NAME, but defined by the brand). Number of prints expected - 10.000 (considering an Expected Engagement Rate of 1%). Note: The campaign costs vary according to the number of prints needed to drain the submitted rewards, being a minimum of 100 prints (number of rewards submitted) and the maximum value that the brand desires.
+
+Slide 20: Contact
+
+STARTUP_NAME STARTUP_WEBSITE Available on the App Store Android play Coming Soon

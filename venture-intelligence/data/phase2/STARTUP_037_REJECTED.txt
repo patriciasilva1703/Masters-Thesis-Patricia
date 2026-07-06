@@ -1,0 +1,120 @@
+STARTUP_NAME
+Second
+Billboard
+Introduction à STARTUP_NAME
+Présenté par CO-FOUNDER_NAME
+Own Your Second. Own Your Visibility.
+
+The global digital video advertising market reaches €80 billion in 2025,
+with traditional formats fully saturated, making it difficult for brands to
+stand out and capture user attention. Innovation is needed to create
+unique opportunities and provide new spaces for advertisers to express
+their message.
+Ads are ignored
+Rising CPMs
+Low engagement
+No ownership
+Small creators are invisible
+Ads are ignored by people
+The Issue
+STARTUP_NAME 2
+“Dreams without goals are just dream, and they
+fuel disappointment?”
+- CELEBRITY_NAME
+
+STARTUP_NAME is revolutionizing video advertising with time-based space sales,
+offering digital scarcity, increased virality, and an accessible interface for
+all users.
+STARTUP_NAME Product Overview
+My solution
+STARTUP_NAME 3
+A global digital billboard limited to 1,000,000 seconds.
+“They call you crazy, until they call you genius”
+- CELEBRITY_NAME
+
+Exactly 1,000,000 seconds
+Buy seconds
+Upload video
+Appear in public feed
+Permanent visibility
+How It Works? :
+Attention is the
+new currency
+STARTUP_NAME 
+4
+Why would people buy? :
+Scarcity Drives Value
+Limited supply increases demand
+Digital ownership creates emotional value
+Permanent presence > temporary ads
+“It's good to be the best, but it's better to be the
+most original.”
+- CELEBRITY_NAME
+
+Secure payments (Stripe) - Intent Payment
+Active
+Cloudflare video infrastructure (play & Upload
+videos)
+Customer Service Section Active
+Admin dashboard (manage all Users and
+payments Request)
+What’s already done ?
+Summary
+STARTUP_NAME 
+5
+Improve and/or enhance the Mobile experience
+(Tiktok Scroll)
+Create An app for admin User (instalable on
+Mobile)
+Translate the Website in English
+To do List :
+
+Viral scarcity narrative
+Social media launch
+Influencer campaigns
+PR storytelling
+Early adopter incentives
+Go-to-Market :
+Launch
+Strategy
+Strong scalability
+innovative concept
+Tiktok/Instagram experience alike
+Publishable project
+Why invest on
+STARTUP_NAME
+6
+STARTUP_NAME
+“If i don’t do it, who will?”
+- CO-FOUNDER_NAME
+
+Capital will be used for :
+Marketing
+AI tools & website Security
+Infrastructure scaling
+Brand global positioning
+Legal fees for incorporating my company
+Investment
+Opportunity
+7
+STARTUP_NAME
+“My goal is to leave a lasting mark on the web History —
+not just by launching a project, but by building a true
+digital Empire.”
+- CO-FOUNDER_NAME
+
+Contact Info
+Join Me!
+Phone
+CONTACT_PHONE
+Email
+STARTUP_EMAIL
+Website
+STARTUP_WEBSITE (not deployed yet)
+STARTUP_NAME
+1 million seconds.
+1 global stage.
+Infinite visibility.
+The World’s
+Largest Digital
+Billboard

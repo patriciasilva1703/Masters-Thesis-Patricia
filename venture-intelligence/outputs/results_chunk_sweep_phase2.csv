@@ -1,0 +1,13 @@
+Model,ChunkSize,Recall,Accuracy,F1
+MPNet,1,0.0,0.83,0.0
+MPNet,3,0.0,0.809,0.0
+MPNet,5,0.5,0.915,0.667
+MPNet,8,0.375,0.83,0.429
+Finance2,1,0.0,0.83,0.0
+Finance2,3,0.0,0.83,0.0
+Finance2,5,0.125,0.851,0.222
+Finance2,8,0.25,0.83,0.333
+GTE-base,1,0.0,0.809,0.0
+GTE-base,3,0.0,0.83,0.0
+GTE-base,5,0.125,0.851,0.222
+GTE-base,8,0.0,0.702,0.0

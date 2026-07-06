@@ -1,0 +1,1 @@
+It appears that the text to be anonymized was not included in your request. Please provide the text, and I will process it according to your instructions, using the specified placeholders (e.g., STARTP_NAME, STARTUP_EMAIL, CO-FOUNDER_NAME) and omitting any introductory or concluding remarks.

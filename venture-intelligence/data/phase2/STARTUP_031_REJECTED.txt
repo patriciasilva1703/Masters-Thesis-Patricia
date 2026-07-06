@@ -1,0 +1,296 @@
+Building the Future of Intelligent Parkinson’s Care
+
+Parkinson's Patients Trapped Between ON and OFF States
+[1] RESEARCHER_NAME et al (2019)
+medication works
+mobility is normal
+medication wears off
+symptoms return abruptly
+• 10M+ people live with Parkinson’s worldwide
+• 1.2 million new cases every year (and accelerating)
+• 70%+ experience daily OFF episodes
+OFFON
+OFF episodes are unpredictable,
+disabling, and largely preventable —
+but patients can’t see them coming
+No data → no prediction → no prevention
+30-50% of
+waking hours in
+OFF episodes
+€8,500+ per
+patient/year in
+preventable
+hospitalizations¹
+
+Patient monitoring
+Parkinson’s Treatment Is Reactive by Design:
+The Data Blindspot
+Parkinson’s has advanced therapies — but
+no predictive data layer to control them
+Adaptive Deep Brain Stimulation
+• ~€40K investment per patient
+• Parameters adjusted manually, infrequently
+• Limited adaptation to daily symptom
+fluctuations
+Infusion pump
+Duopa, Apomorphine
+• Inspired by diabetes “artificial pancreas”
+• Continuous drug delivery — but fixed protocols
+• No real-time motor feedback → cannot adapt
+dynamically
+Pharmacology
+Levodopa, dopamine agonists, MAO-B inhibitors
+• Requires precise timing
+• Dose optimization is critical
+• Effects vary daily and unpredictably
+• No solution captures all
+relevant motor symptoms
+• Existing tools are reactive, not
+predictive
+• Rigidity not measured (affects
+~90% of patients)
+
+Predict. Prevent. Personalize.
+Multi-device flexibility. Single-platform intelligence.
+Complete symptom profiling.
+• Complete symptom monitoring
+• Only solution measuring rigidity (patented) + tremor + bradykinesia + gait
+at home (wearables) and in clinic (proprietary hardware PRODUCT_NAME)
+• Predictive digital biomarkers
+• Forecasts OFF episodes before they happen
+• Gives patients time to take preventive action
+• Closed-loop therapy optimization
+• Real-time data enables proactive medication timing
+• Integrates with DBS devices for automatic adjustments
+• Continuous therapy optimization
+The first predictive digital health platform for
+Parkinson’s that forecasts OFF episodes in advance.
+
+TEAM LEADERSHIP
+CO-FOUNDER_NAME_1, PhD
+CEO
+15+ years in deep tech & MedTech.
+Founder & former CEO of PREVIOUS_STARTUP_1, responsible
+for first sales and industry partnerships.
+Raised over €4M and brings solid FDA and EU
+MDR experience.
+Hiring soon: Clinical Affairs (regulatory + clinical studies) | Full-stack developer |
+AI/ML Engineer (predictive algorithms) | Business Development (pharma + DBS partnerships)
+CO-FOUNDER_NAME_2, PhD
+Founder, CSO
+Full Professor at UNIVERSITY_NAME_1. Leads R&D activities in
+biomedical engineering and neurotechnology at
+RESEARCH_INSTITUTE_1. Scientific co-founder in tech startups
+(STARTUP_NAME, OTHER_STARTUP_1, OTHER_STARTUP_2).
+.
+Mentors:
+INSTITUTIONAL SHAREHOLDERS:
+TEAM_MEMBER_NAME_1, PhD
+COO (interim)
+Specialized in tech commercialization and
+business management.
+Expanded a Portuguese MedTech company
+in the USA. Track record in IP licensing and
+commercial partnerships.
+TEAM_MEMBER_NAME_2
+Head of Product
+Biomedical Engineer.
+Managing product development,
+clinical collaborations, and user-
+driven design for PRODUCT_NAME.
+MENTOR_NAME_1
+Neurologist
+UNIVERSITY_NAME_2, Maastricht
+MENTOR_NAME_2
+CEO
+COMPANY_NAME_1
+MENTOR_NAME_3, MD
+CMO
+Neurologist at HOSPITAL_NAME_1
+
+BUILT ON A DECADE OF CLINICAL SCIENCE
+3 international clinical partnerships
+200+ patients in clinical studies
+Only technology capable to measure rigidity
+1 patent pending (drug adjustment algorithms)
+PRODUCT_NAME proprietary hardware
+Multi-device flexibility.
+Single-platform intelligence.
+Complete symptom profiling.
+PROTOTYPE
+PRODUCT
+REGULATORY
+MARKET ACCESS
+SCALING
+Adapting technology for wearables
+Regulatory strategy
+3 new patent families (requires funding)
+Predictive feature @ home @ clinical
+Spin-out from 10+ years of R&D
+1 patent granted (rigidity algorithm)
+A NEW PHASE (FDA/EU MDR):
+2019
+-
+2025
+DBS surgery
+Pharmacology
+
+PLANNED DEVELOPMENT PHASES
+PRODUCT EVOLUTION:
+STARTUP_NAME ROADMAP
+PoC 
+DEVELOP 
+REGULATORY (FDA) 
+SALES USA
+PREDICTIVE
+ADAPTIVE 
+PLAN 
+PoC 
+DEVELOP REGULATORY (FDA) SALES USA
+€ 4.5MFuture Investment Round (2027):
+REGULATORY (EU MDR) 
+SALES EU
+REGULATORY (EU MDR)
+Key industry partnerships
+Higher MOAT
+Market leadership
+USA – €1.5M
+USA – €1.0M
+EU – €1.0M
+EU – €1.0M
+PoC 
+DEVELOP REGULATORY (FDA) 
+SALES USA
+MONITORING 
+USA – €1.3M
+Faster T2M, acquisition of
+large patient datasets (MOAT),
+Lower regulatory risk
+PLAN
+2025 2026 2027 2028 2029 2030
+Funding need: € 1.0M
+
+BUSINESS MODEL
+Reimbursable by Design
+• Solid clinical need supported by established reimbursement policies.
+• High-margin recurring revenue with strong clinical stickiness.
+• This reimbursement model enables rapid scaling.
+• STARTUP_NAME monetizes by enabling reimbursable clinical workflows
+around Parkinson’s monitoring, prediction, and therapy optimization.
+• Hospitals have a Revenue Stream with Remote Patient Monitoring
+Reimbursement
+1 
+Illustrative. Exact rates may vary;
+Typical Monthly RPM Stack 
+1
+• 99453 Device setup & patient onboarding: ~$21
+• 99454 (device + data): ~$60–70
+• 99457/99458 (20 min clinical review): ~$50–60
+• 99490 (non face-to-face CCM): ~$60–64
+MDaaS
+REIMBURSMENT
+HOSPITALS & NEUROLOGY CLINICS
+Medical Device-as-a-Service (MDaaS)
+Customers:
+Model:
+Key takeaways:
+$35 /patient /month
+depending on utilization and payer
+$110-180 /patient /month
+What Hospitals Pay Us:
+What Hospitals Receive:
+
+FINANCIAL PROJECTIONS
+Key assumptions:
+• Average Contract Value: €150-160K per hospital
+• Patients per hospital: ~350/year (advanced Parkinson's centers)
+• Pricing: ~$35/patient/month (MDaaS SaaS model)
+• Sales cycle: 6-9 months (pilot to full deployment)
+• Market entry: USA first (2027), EU from 2028
+FDA 510k
+MONIITORING
+FDA 510k
+AUTOMATION
+FDA 510k
+MONIITORING
+
+BUILDING THE PREDICTIVE STANDARD OF CARE FOR PARKINSON’S
+€1M
+18-month funding need
+• Deploy proprietary algorithms on wearables (Apple Watch & smart ring)
+• Expand home and clinical datasets
+• FDA 510k & EU MDR approvals
+• Strategic partnerships with DBS & pharma leaders
+€2.6M Regulatory & Clinical
+€0.6M Commercial launch
+€0.3M Operations & IP
+€1.0M Product development
+57.8%
+13.3%
+6.7%
+22.2%
+Amount secured: €300k ID&T Pt2030
+Fundraising: €250k
+Co-investment: up to €750k by INVESTOR_NAME_1
+
+STARTUP_WEBSITE | STARTUP_EMAIL
+
+STARTUP_NAME
+
+EXTENDED VERSION – additional slides/backup
+
+VISION
+To transform the care of movement disorders through
+intelligent, data-driven insights that empower clinicians
+and improve every patient’s quality of life.
+
+MISSION
+We combine wearable
+sensing and advanced
+analytics into digital
+biomarkers, delivering
+precise and predictive data
+for personalized neurocare
+for Parkinson's patients.
+
+STRATEGIC
+FOCUS
+Pioneer predictive Parkinson's management: leverage multi-modal
+intelligence and proprietary rigidity data to forecast OFF episodes
+before they occur, enabling preventive interventions through
+medication optimization and integration Deep Brain Stimulation
+for proactive care.
+Transforming reactive monitoring into proactive care.
+
+COMPETITION & MOAT
+Feature STARTUP_NAME COMPETITOR_NAME_1 COMPETITOR_NAME_2 COMPETITOR_NAME_3 COMPETITOR_NAME_4 COMPETITOR_NAME_5 EEG Headband
+All Motor
+Symptom's
+Including rigidity 
+✓ 
+x x x x x x 
+✓
+Predictive AI
+✓ 
+x x x x x x x
+aDBS integration /
+Duopa infusion pump 
+✓ planned 
+x 
+✓planned 
+x x x x x
+FDA clearance /
+EU MDR 
+✓planned ✓ ✓ ✓ 
+x 
+✓CE Mark only 
+x x
+From Monitoring to Prediction: A Category of One
+MOAT 
+Proprietary rigidity data creates a compounding advantage — the more patients we monitor, the better our
+predictive models become, widening the gap competitors must cross.
+acquired COMPETITOR_NAME_6
+KEY
+DIFFERENTIATOR
+• We're the only solution measuring muscular rigidity remotely - the missing data to predicts falls
+• Predictive AI for individualized and adaptive treatments.

@@ -1,0 +1,292 @@
+STARTUP_WEBSITE
+Transforming the future of work.
+FOUNDER_NAME, Founder
+Lisbon, 2025
+
+PROBLEM
+The
+
+The Remote
+Work Gap
+Remote and hybrid work have become standard
+for millions globally, but alternatives to home
+offices are often costly and unattractive.
+Workers have extremely limited
+options for affordable, remote
+workspaces.
+Traditional coworking is rigid and
+costly for occasional use.
+Cafés and restaurants lose
+revenue from crowded peak
+hours and empty off-peak tables.
+Many venues adopt no-laptop
+policies, creating barriers.
+Venues often face laptop
+users hogging tables and not
+paying their fair share.
+3
+
+“We need to keep those tables
+busy and turned around.
+We can't have people hogging
+the table.”
+CONTACT_NAME
+( VENUE_NAME )
+“Having [people using]
+laptops isn’t really ideal... it
+does mean a lower
+turnover.”
+CONTACT_NAME
+( VENUE_NAME )
+“We’ve had customers who
+have ordered an espresso and
+sat for eight hours.
+After two years we realised that
+the numbers weren't working
+out.”
+CONTACT_NAME
+( VENUE_NAME )
+“This policy seems
+overly restrictive,
+especially for travellers
+or locals looking for a
+cosy corner to work in.”
+CRITIC_OF_CAFE_POLICIES
+“I know lots of people here
+glamorise the idea of
+working from coffee shops,
+but it’s both socially
+unacceptable and
+burdensome to the business
+much of the time.”
+COMMENTER_ON_REDDIT
+
+STARTUP_NAME
+is a new
+disruptor.
+STARTUP_NAME connects professionals with
+venues, enabling them to monetize on
+remote worker’s stays through a fair, pay-
+per-use platform. From its Lisbon trial, this
+tech startup is poised to disrupt the $13B
+flexible workspace market, offering investors
+a chance to shape the future of work.
+
+Future:
+Venues:
+Free to join, venues select
+their hourly rates (e.g.,
+€5/hour, varies by venue)
+Premium features
+(e.g., priority bookings, wifi
+unlocking) for additional revenue.
+Workers:
+Pay-per-use fees
+(STARTUP_NAME takes a
+commission per booking).
+Scalable
+Revenue
+Model
+9
+
+$B
+2019 2020 2021 2022 2023 2024 2025 2026 2027
+0
+2
+4
+6
+8
+10
+12
+14
+A Growing
+Global Market
+Remote/Hybrid Working: Nearly 60% of the global
+workforce engages in remote or hybrid work arrangements,
+with 30% working fully remotely and 50% in hybrid setups,
+according to 2023 data with trends expected to hold or
+grow by 2025. (SOURCE_NAME)
+Coworking market: €17B per annum, 16% CAGR (SOURCE_NAME).
+Urban hubs (Lisbon, Barcelona, Berlin, etc.) drive demand
+for flexible workspaces.
+Cafés/restaurants seek new revenue streams amid
+fluctuating demand.
+7
+
+How
+Works
+VENUES:
+List for free,
+manage bookings,
+& monetize
+quiet hours.
+Search
+Find nearby work-friendly venues
+by location, vibe, or price.
+book
+Book workspaces in
+real-time, paying per
+use to support venues.
+work
+Enjoy curated spaces with
+reliable Wi-Fi and ambiance.
+
+PROFESSIONALS STARTUP_NAME VENUES
+Find nearby, work-friendly
+venues with ease
+STARTUP_NAME connects
+workspaces and workers
+Increase discoverability
+and attract more footfall
+Discover spaces where
+laptop users are genuinely
+welcome
+STARTUP_NAME facilitates
+seamless transactions
+Monetize under-utilized
+spaces
+Browse, book, and pay for
+desks through a user-
+friendly platform
+STARTUP_NAME empowers
+flexible work
+Control laptop-user
+traffic with a dedicated
+venue dashboard
+STARTUP_NAME:
+A Win-Win Platform
+5
+STARTUP_NAME connects professionals seeking flexible workspaces with laptop-friendly venues, creating value for both.
+8
+
+90%
+Early Traction
+in Lisbon Trial
+Launched pilot in Lisbon in November 2025, obtaining in less than
+a month a total of 200+ users, 150+ bookings and over €1,000
+in GMV. We have organized meetup events for digital nomads,
+achieving a 100% interest rate and receiving great feedback.
+200+
+Onboarded over 100 venues across Portugal in only three months,
+from small family run businesses to large international hotel
+chains (VENUE_NAME, VENUE_NAME, VENUE_NAME, VENUE_NAME, VENUE_NAME...)
+100+
+Featured in MEDIA_OUTLET, MUNICIPALITY_NAME, MEDIA_OUTLET,
+named the “AirBnB of Workplaces”, accepted to the INCUBATOR_NAME Incubator Program and EVENT_NAME’s Alpha
+Programme and invited to EVENT_NAME Speaker’s Dinner.
+Positive feedback:
+90% user satisfaction in initial surveys. Users report liking the
+variety of options which include cafés, restaurants, hotels, rooftop
+bars, coworking spaces, private members clubs and more.
+VENUE_NAME
+VENUE_NAME
+11
+
+Driving Global
+Adoption
+Trial: Test in Lisbon, refine app
+with user/venue data.
+Scale: Expand to urban hubs
+(Amsterdam, Barcelona,
+Madrid, Berlin) via partnerships.
+Promotion: Social media ads,
+SEO, influencers, physical
+marketing (small & large-scale).
+Partnerships:
+Digital Nomads groups,
+venues, hospitality chains. 
+10
+
+Product Demo
+STARTUP_NAME’s Minimum Viable Product (MVP) highlights
+STARTUP_NAME’s core features: a user-friendly interface
+for browsing, booking, and paying for desks and secure
+payment integration for hourly billing.
+Currently in the trial phase, we’re testing the MVP with
+select venues in Lisbon to validate user demand, refine
+functionality, and gather early feedback.
+Based on insights from this phase, we plan to enhance
+and develop a fully-featured app including features like
+a venue dashboard for hosts to manage availability
+and bookings, a social media feed for users, and many
+other features.
+Explore the crafted prototype further by clicking the
+button below.
+12
+
+FOUNDER_NAME
+FOUNDER_NAME is the founder of STARTUP_NAME
+and has a background in emerging
+markets consulting, with a focus on real
+estate and investment advisory.
+He has undertaken work for dozens of
+Fortune 500 companies across almost
+every region of the world, with a
+particular focus on, and love for, Sub-
+Saharan Africa.
+Chief Executive Officer
+Co-Founder & Director
+CO-FOUNDER_NAME
+CO-FOUNDER_NAME holds a Business
+Management degree from the
+UNIVERSITY_NAME and
+has built a cross-sector career
+spanning public administration and
+private-sector sales. She has led
+client relations, negotiations, and
+business development initiatives,
+combining operational insight with a
+commercial mindset.
+Head of Sales & Partnerships
+TEAM_MEMBER_NAME
+TEAM_MEMBER_NAME holds a Graphic Design bachelor’s
+degree from the UNIVERSITY_NAME and has a masters degree in
+Web Marketing, Branding, and
+Merchandising. She previously served
+as Social Media Manager for the EVENT_NAME in Lisbon and has enhanced
+global brands and services across
+diverse companies and projects.
+Chief Marketing Officer
+TEAM_MEMBER_NAME
+TEAM_MEMBER_NAME is a seasoned PR consultant with
+4+ years in sales and a background in
+Communication Science. He has worked
+with global brands like COMPANY_NAME & COMPANY_NAME,
+honing expertise in client
+acquisition, high-value negotiations, and
+premium brand positioning. Combining
+mass media communication strategies with
+an entrepreneurial, multicultural
+perspective, he has a deep understanding of
+global consumer needs.
+Head of Communications & PR
+The Founding Team
+ContactAbout UsHome
+Founder & Director
+ADVISOR_NAME
+Executive Advisor
+ADVISOR_NAME is a seasoned tech
+executive and cybersecurity
+expert, currently leading product
+and innovation at COMPANY_NAME. With a
+first-class degree in Network &
+Systems Management, he blends
+deep technical know-how with
+strategic vision. At STARTUP_NAME, he
+advises on platform architecture,
+security best practices, and
+scaling systems for growth.
+
+Make
+working
+better for
+everyone.
+
+Contact Us
+STARTUP_PHONE_NUMBER
+STARTUP_WEBSITE
+STARTUP_EMAIL
+STARTUP_ADDRESS, London, UK
+15
+STARTUP_SOCIAL_HANDLE
+STARTUP_SOCIAL_HANDLE

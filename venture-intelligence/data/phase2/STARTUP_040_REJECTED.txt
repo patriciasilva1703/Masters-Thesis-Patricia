@@ -1,0 +1,257 @@
+Towards green and affordable jet fuel
+STARTUP_WEBSITE
+January, 2025
+
+2
+data from: Statista 2024
+• Aviation alone emitted 420 Mt of CO₂ in 2022
+• Hardest-to-abate transportation sector
+• Strong regulation
+• Inefficient production of SAFs
+Problem | How to decarbonise aviation?
+
+Problem | Prohibitive cost of SAFs
+3
+• Fossil jet fuel* market price: 600 - 700 €/ton
+• SAF production plant (180 ktons/year): 585 M€
+• OPEX: biomass, electricity, syngas, green H
+2 
+or CO
+2
+• Most with carbon abatement ≥ 600 €/ton
+CO2eq
+data from: ICCT 2019, Peters et al. 2015
+0
+0.5
+1
+1.5
+2
+2.5
+3
+FT - Municipal
+waste
+FT -
+Agricultural
+residues
+FT - Energy
+crops
+HEFA PtJ AtJ
+Levelized cost of production (€ /liter)
+ 
+CAPEX OPEX
+
+4
+• Net-zero and affordable jet fuel
+• Container-based modular systems
+• 3x lower production cost than competitors
+• No need for new or adapted infrastructures
+Solution | Decentralysed production units of SAFs
+
+5
+• Green jet fuel production from CH
+4 
+and CO
+2
+• Decentralised production in biogas plants
+• Abatement of CO
+2 
+and unconverted hydrocarbons in refineries
+• Decoupled production of H
+2 
+and CO for tunable syngas
+Solution | Biogas and off-gas to green syngas
+
+6
+Competitive Landscape | SAFs
+Affordable
+Emission-free
+Fat-to-fuel
+Crop-to-fuel
+Air-to-fuel
+Waste-to-fuel
+Advantages:
+• Able to use abundant feedstock (waste valorisation)
+• Avoid restrictive policy issues associated to crops
+• Lowest energy demand
+• Biogenic CO
+2 
+from biogas avoiding direct air capture
+• Benefit from present infrastructures
+
+7
+Market Opportunity
+Sales of hardware, software and maintenance services to biogas plant operators
+SAFs projected to follow a CAGR of 48 % (2023 – 2030)
+data from: SAF market size from Statista 2024, Marketsandmarkets and Lufthansa Group
+Europe, US, Asia, South America
+European Union
+Portugal, Spain, Italy, France
+ca. 10 %
+SOM (1.2 bn€)
+2030
+SAM (3.6 bn€)
+2030
+TAM (17 bn€)
+2030
+Market
+Share
+CORSIA (through SCS)
+ReFuelEU Aviation
+Including RED II/III
+Regional Incentives
+LCFS
+National Legislation
+GHG Protocol
+CORSIA
+EU ETS
+Including RED II/III
+SAF producer Fuel supplier 
+Airliners 
+Passengers/
+shippers
+SAF regulations along the supply chain
+
+8
+Case Study | Demonstration system (TRL 8)
+• System capacity: 1200 m
+3
+/day of biogas
+• Electrical power: 350 kW
+• Production: 1200 tons/year
+• Target levelized price: 0.75 €/liter
+Portuguese market
+▪ Biogas: 50 €/MWh
+▪ Electricity: 0.2 €/kWh
+▪ Jet fuel: 2000 €/ton
+STARTUP_NAME system
+▪ 2.5 – 3 M€ (PARTNER_COMPANY, Austria)
+▪ 10 years lifetime
+▪ 20 ft container size
+CAPEX
+26%
+Biogas
+(OPEX)
+26%
+Electricity
+(OPEX)
+48%
+Costs: 1.15 M€/year Revenue: 2.4 M€/year
+Jet fuel
+
+9
+Traction and Go-To-Market Strategy
+• Biogas to produce maritime and aviation fuels
+• Off-gas (unconverted hydrocarbons) feedstock from
+petrochemical plants
+• Validation and secure jet fuel certification
+• Syngas for maritime fuel and carbon fiber
+Technology
+partners 
+Pipeline Upsides 
+Awareness
+▪ Posts
+▪ Videos
+▪ Articles
+▪ Fairs
+Evaluation
+▪ Case study
+▪ Product design
+▪ Pricing
+Purchase 
+Retention
+▪ Demos
+▪ Training
+▪ Models
+▪ Contact
+▪ Remote tracking
+▪ Maintenance
+
+10
+Team
+Founders
+CO-FOUNDER_NAME_1, CEO | Chemical Engineer (PhD)
+Eight (8) years experience in hydrogen, catalytic reactors and process engineering. Invited
+Professor at UNIVERSITY_NAME. Team Leader in 2 european projects.
+CO-FOUNDER_NAME_2, COO | Mechanical Engineer (MSc)
+Six (6) years experience in product design, automation and software coding. Consultant for
+negotiating and project industrial pilot lines.
+
+11
+Team
+CO-FOUNDER_NAME_2
+COO
+CO-FOUNDER_NAME_1
+CEO
+Advisory Board
+ADVISOR_NAME_1
+Group Leader at the RESEARCH_INSTITUTION
+ADVISOR_NAME_2
+CEO and Co-founder
+at COMPANY_NAME
+To hire in 2024:
+• 1x Process Engineer
+• 1x Marketing/Sales Manager
+TEAM_MEMBER_NAME_1
+Chemical Engineer
+TEAM_MEMBER_NAME_2
+Materials Engineer
+
+12
+Product Roadmap
+Small scale
+pilot system
+(ca. 800 k€)
+Demo
+system
+(2.5 – 3 M€)
+Industrialisation
+Proof-of-
+concept
+Dec ’27Jul/Sep ’24 
+Dec ’26 ’29
+Milestones 
+➢ STARTUP_NAME launched
+➢ Patent application
+➢ Selectivity: 99 %
+➢ Efficiency: > 85 %
+➢ Profit margin: > 50 %
+➢ Certification
+10 g
+syngas 
+h
+-1 
+120 kg
+SAF 
+day
+-1 
+3 tons
+SAF 
+day
+-1 
+ktons
+SAF 
+day
+-1
+Production scale
+➢ Energy input: < 500 kWh ton
+-1
+➢ Levelised cost of SAF: < 1 € kg
+-1
+
+13
+Investment
+We are looking for:
+• passionate partners to promote strategic collaborations and business opportunities
+• to construct the pilot system over the next 24 months
+• round now open for an investment of 1.3 – 1.5 M€ in exchange for 15 % equity
+900 k€ 50 k€350 k€ 50 k€ 50 k€
+Consumables &
+Equipments
+Staff 
+Space & others 
+IP Protection 
+Other Key Activities
+
+Thank you
+CO-FOUNDER_EMAIL
+January, 2025

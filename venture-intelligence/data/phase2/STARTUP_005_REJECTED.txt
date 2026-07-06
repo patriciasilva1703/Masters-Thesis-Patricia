@@ -1,0 +1,267 @@
+Slide 1: STARTUP_NAME
+
+STARTUP_NAME ON DEMAND CAR WASH PLATFORM PITCH DECK
+
+Slide 2: THE PROBLEM
+
+THE PROBLEM CLEAN PEA
+
+Slide 3: THE PAINS
+
+THE PAINS Getting stuck in transit to go to an automatic car wash. Facing long lines at an automatic car wash. Spending significant money by reloading the vendor machine for a complete full wash. Getting really tired Spending significant time overall to wash your car Staying in transit again while going back home
+
+Slide 4: THE SOLUTION
+
+THE SOLUTION The main motto and concept of STARTUP_NAME is to be on demand, ecological, affordable for anyone. ECO FRIENDLY We don't use water and only use ECO cleaning products. ON DEMAND Wash your car only when it is needed. ANYWHERE Our cleaners come to your car location. TIME EFFECTIVE Within 30-40 min your car is clean ANYTIME Request a car wash at any convinient time for you. BUDGET FRIENDLY In average you will spend only 3.95€-10€ for washing your car
+
+Slide 5: OUTCOME
+
+OUTCOME: Your day belongs to you! SAVE TIME FOR WHAT REALLY MATTERS
+
+Slide 6: Just for the price of a coffee
+
+Just for the price of a coffee 3.95€
+
+Slide 7: Our advantages
+
+Our advantages:
+
+Slide 8: Competition analysis
+
+Competition analysis Most of the companies who are doing similar products have some disadvantages for scalability Affordable pricing STARTUP_NAME (PT) Get Spiffy (USA) Funding: $ 90.1M Xicheda (China) Funding: $ 17M DROPLESS (UK) Funding: $ 2.5M Scalability STARTUP_NAME (PT) Get Spiffy (USA) Xicheda (China) DROPLESS (UK) Heavy operations STARTUP_NAME (PT) Get Spiffy (USA) Xicheda (China) DROPLESS (UK) Contractual base STARTUP_NAME (PT) Get Spiffy (USA) Xicheda (China) DROPLESS (UK)
+
+Slide 9: STARTUP_NAME vs competition
+
+STARTUP_NAME vs competition Most of the companies who are doing similar product have some disadvantages for scalaibility Pricing: STARTUP_NAME 3.95€ | COMPETITORS 20€-45€ Equipment: Light & Compact (5kg) | Large heavy equipment which fits only in a car (20-30kg) Use of water: Waterless & Ecofriendly | 100L-200L per wash Workforce: Freelancers | On contract Business model: By providing cheaper prices we encourage clients wash cars more often | Big margines - higher prices - less clients
+
+Slide 10: The main advantage
+
+The main advantage:
+
+Slide 11: Keyless solution
+
+Keyless solution By connecting APIs of car brands to our app, no keys are needed to open the car NEW CARS (year 2016+) API connection MAKES Audi 2015+ BMW 2013+ Citroen 2016+ DS 2017+ Ford 2013+ Jaguar 2016+ Kia 2020+ Land Rover 2016+ Lock & unlock OPEN CAR FROM OUR APP
+
+Slide 12: Keyless solution
+
+Keyless solution By building a hardware, a locker where the car owner can leave his key in a safe place enabling the washer to open and close the car without accessing the key. OLD CARS (2006-2016) Smart Lock The Smart lock has 3 layers: 1st layer opens by introducing a digital one-time code (washer will be receiving it on his STARTUP_NAME app) The 2nd layer is closed for the washer and only has access to the OPEN and Close buttoms of the car key through the oppening. The 3 rd layer allows the car owner to leave the key securely stored
+
+Slide 13: Size of the market
+
+Size of the market
+
+Slide 14: Market size
+
+Market size TThe car wash industry is growing 3-4% every year and has a huge potential NORTH AMERICA 51% $32.15 BILLION EUROPE 23% ASIA 21% LATIN AMERICA 4% In the North america people are used to the car wash, and it became a routine, so in average people wash cars 2-3 times a month. Also people there are ready to spend much more on the car care than in other regions. In Europe, most of the car washes are popular in the big cities as Paris, Madrid, Barcelona, Berlin, London where the the population is high and there is not enough convinient offer In Asia and especially Middle East - like in Dubai, car washing is much more popular then in other countries, since it is very dusty there because of the desert In Latin America, a huge potential has Brazil, with its growing population, and love to car care
+
+Slide 15: Number of wahes in Portugal / Month
+
+Number of wahes in Portugal / Month SELF-SERVICE 700K MANUAL GARAGE WASH 350K ROLL OVER 550K
+
+Slide 16: Target audience
+
+Target audience:
+
+Slide 17: Targret audience B2C
+
+Targret audience B2C Over the past 8 month we realized that the biggest needs in Portugal come from two target audience PARENTS WITH KIDS 4.4 MILLION PEOPLE WITH DOGS 2.1 MILLION
+
+Slide 18: Targret audience B2B
+
+Targret audience B2B Over the past 8 month we realized that the biggest needs in Portugal for B2B come from 6 main companies TOUR COMPANIES TRANSFER COMPANIES TAXIS SANTORINI Bolt UTILITIES CAR ESPRESSO CAR SHARING PUBLIC SERVICE COMPANIES
+
+Slide 19: Our traction
+
+Our traction:
+
+Slide 20: Traction B2C
+
+Traction B2C We did not use any marketing, just word of mouth, and returning clients Duration: 6 month N of clients: 55 N of washes: 432 Average price per wash: 10€ Revenue: 4320€
+
+Slide 21: Traction B2C: case study
+
+Traction B2C: case study Client with a dog / smoker Duration: 6 month N of washes per month: 4 Price per wash: 19€ Revenue: 456€
+
+Slide 22: Traction B2B
+
+Traction B2B We did not use any marketing, just word of mouth, and returning clients Duration: 6 month N of clients: 7 N of washes: 1008 Average price per wash: 5-10€ Revenue: 9230€
+
+Slide 23: Traction B2B: case study
+
+Traction B2B: case study Company: Inside Lisbon Duration: 6 month Fleet: 30 N of washes per month: 4 Price per wash: 10€ Revenue: 7200€
+
+Slide 24: Our technology & MVP
+
+Our technology & MVP
+
+Slide 25: Our MVP
+
+Our MVP STARTUP_NAME prototype consist of 2 apps, admin panel and our webpage DOWNLOAD OUR APP GET IT ON Google Play Download on the App Store STARTUP_NAME
+
+Slide 26: User expereince MVP
+
+User expereince MVP SMALL CAR 3.95€ Service fee €0.30 Total €6.23 Your cars: MINI Black color 91 XP 10 Select your wash: EXTERIOR CLEANING Required €3.95 INTERIOR CLEANING Add CONGRATS!!! You car wash is scheduled Your car: Mini (91XP10) Your wosher: 4.9 Time & Date 23.05.2023 10am-12pm Adress 14, Av Joao Crisostomo, Lisboa Add the details of your car Set the location of your car Choose options for the wash Choose the date & time of your wash Based on differet profiles, pick the best fit washer available Receive the confirmation of your car wash booking
+
+Slide 27: Washer app MVP
+
+Washer app MVP Register, and wait to be approved SET your availability Select the zone where you will work Receive bookings Total earnings €0 Your products HORRAY NEW WASH!!! 11.2€ Cleaning time: 20min Distance: 1.5km GOT IT
+
+Slide 28: Manage your stock and refills
+
+Manage your stock and refills The app evaluates and help the washer track his material stock The app sends reminders and push notifications when the stock is about to end E-commerce shop for washers to always keep their work going YOUR STOCK Brush 100% TOWELS 100% Gloves 100% Vacuum cleaner 55% SHOP BRUSH In stock: 5000 /Qnt 0.03€ TOWELS In stock: 5000 /Qnt 0.03€ GLOVES In stock: 5000 /Qnt 0.03€ Vacuum cleaner
+
+Slide 29: Our financial Model
+
+Our financial Model
+
+Slide 30: Price list
+
+Price list SMALL CAR: External wash 3.95€ | Internal wash 3.95€ MEDIUM CAR: External wash 4.95€ | Internal wash 4.95€ BIG CAR: External wash 5.95€ | Internal wash 5.95€ Rims & Tyres wash (1.99€) Dead insect removal (1.99€): 1.99€ | 2.99€ | 3.99€ Super dirty EXTERIOR (1.99€): 1.99€ | 2.99€ | 3.99€ Super dirty INTERIOR (1.99€): 1.99€ | 2.99€ | 3.99€ Pet hair removal (1.99€): 1.99€ | 2.99€ | 3.99€ Car seats simple wash (1.99€): 1.99€ | 2.99€ | 3.99€ Carpets simple wash (1.99€): 1.99€ | 2.99€ | 3.99€
+
+Slide 31: Subscribtion
+
+Subscribtion GEAR 1 11.99€/month External wash: 1 wash Internal wash: 1 wash Rims & Tyres wash: 1 wash Dead insect removal (1.99€) Super dirty EXTERIOR (1.99€) Super dirty INTERIOR (1.99€) Pet hair removal Car seats simple wash (1.99€) Carpets simple wash (1.99€)
+
+GEAR 2 22.99€/month External wash: 2 washes Internal wash: 2 washes Rims & Tyres wash: 1 wash Dead insect removal (1.99€): 1 wash
+
+GEAR 3 33.99€/month External wash: 3 washes Internal wash: 2 washes Rims & Tyres wash: 1 wash Dead insect removal (1.99€): 1 wash Super dirty EXTERIOR (1.99€): 1 wash
+
+Slide 32: Revenue channels
+
+Revenue channels
+
+Slide 33: From the USER side
+
+From the USER side SERVICE FEE KEYLESS SOLUTION ACESSORIES ONLINE SHOP VIP LUXYRY CAR CLUB FAST TRACK INSURANCE
+
+Slide 34: Service fee from the user
+
+Service fee from the user ON EACH WASH STARTUP_NAME IS TAKING A COMISSION AVERAGE SPEND PER WASH 10€ +23% (VAT) +5% (Service fee) CLIENT'S CHECK OUT PRICE 12.8€ STARTUP_NAME SERVICE FEE 0,50€
+
+Slide 35: Car accessories shop
+
+Car accessories shop DELIVERED INTO YOUR CAR AIR FRESHENER 3.99€ STOCK: 50 PHONE SUPPORT 10.99€ STOCK: 20 PHONE CHARGER 5.99€ STOCK: 50 ADULT ON BOARD
+
+Slide 36: Fast track
+
+Fast track GET YOUR CAR WASHED BEFORE OTHERS Fixed schedule: 09:00-18:00 FREE PRIORITY WASH REQUEST A TIME RANGE WHICH FITS YOU THE BEST 08:00-12:00 13:00-17:00: 1.99€ EARLY BIRD 06:00-08:00: 3.99€ NIGHT OWL 22:00-00:00: 3.99€
+
+Slide 37: Insurance
+
+Insurance MAKE SURE YOUR CAR IS SAFE AND PROTECTED DURING THE WASH MONTHLY 10.99€ YEARLY 120.99€ Protect your car from scratches during the wash Protect your leather seats Protect your glass from damages Protect your car from being stolen
+
+Slide 38: Keyless solution
+
+Keyless solution WITH THIS SOLUTION YOU WILL NO LONGER NEED TO MEET WITH THE WASHER IN PERSON MONTHLY 4.99€ YEARLY 59.99€ Cars 2016+ API integrations Cars older 2016 - Smart Lock One time code access Enhanced security Alarm system GPS tracking
+
+Slide 39: VIP LUXYRY car club
+
+VIP LUXYRY car club FOR THOSE WHO OWN EXPENSIVE CARS AND WANT THE BEST TREATMENT FOR THEM MONTHLY 15.99€ YEARLY 175€ VIP AUTO CLUB Choose from best washers specialized in washing luxury cars Priority services for free Detailing services available Get free access to STARTUP_NAME events Subscribe for a spesific washer you like
+
+Slide 40: From the WASHER side
+
+From the WASHER side SERVICE FEE STARTING WORKING KIT SUPPLY SHOP VISIBILITY BOOST CLEANING PRODUCTS SELF MARKETING LAUNDRY & FOLD PARTNERS VIP WASHERS CLUB
+
+Slide 41: Service fee from the washer
+
+Service fee from the washer ON EACH WASH STARTUP_NAME IS TAKING A COMISSION AVERAGE SPEND PER WASH 10€ -20% (Service fee) WASHER'S EARNINGS 8€ STARTUP_NAME SERVICE FEE 2€
+
+Slide 42: Starting working kit
+
+Starting working kit TO START WORKING WITH STARTUP_NAME EVERY WASHER NEEDS TO HAVE THIS KIT (ONE TIME SELL) 20 microfiber towels Gloves Portable vacum cleaner Branded backpack A head lamp 1 rims brush 1 carpets brush 3 cleaning products PRICE OF THE KIT 34,99€ 20% GLOWOSH GROSS PROFIT 6,96€
+
+Slide 43: VIP WASHERS CLUB
+
+VIP WASHERS CLUB THIS FEATURE IS ONLY AVAILABLE FOR THE WASHERS WITH MORE THAN ONE HUNDRED 5 STAR REVIEWS WEEKLY 5.99€ Have access to the washes of luxury cars with higher prices per service Receive bigger tips from luxury car owners Receive a VIP badge washer club for more visibility Learn detailing technics
+
+Slide 44: Visibility boost
+
+Visibility boost IF WASHER WANTS TO STAND OUT AND RECEIVE MORE REQUESTS - WE GIVE A POSSIBILITY TO APPLY OUR WEEKLY VISIBILITY BOOST WEEKLY 7.99€ BOOSTED Appear on the top of the search Get fully booked for the month ahead Predict your revenues See your detailed stats Possibility to cancel or reschedule washes
+
+Slide 45: Self marketing
+
+Self marketing WASHER CAN PURCHASE CUSTOMIZED MARKETING TOOLS WHICH WILL HELP HIM TO GET DIRECT CUSTOMERS WHO WILL BOOK HIS SERVICES ON STARTUP_NAME PLATFORM Tote bag 5.95€ Cap 6.95€ Phone app mockup 2.99€ A-Frame sign 10.99€ T-Shirt 9.99€ STARTUP_NAME BOOK A WASH WITH ME NOW!
+
+Slide 46: Supply shop
+
+Supply shop ON OUR PLATFORM THE WASHER CAN BUY ANY SUPPLY MATERIALS WHICH HE NEEDS TO MAKE HIS WASHES EVEN MORE EFFICIENT
+
+Slide 47: Laundry & fold partners
+
+Laundry & fold partners OUR PARTNERS CAN EARN EXTRA MONEY BY COLLECTING, WASHING AND DISTRIBUITING TOWELS AND CLEANING PRODUCTS TO THE WASHERS EARN up to 500€ WORK FROM HOME FLEXIBILITY
+
+Slide 48: How it works for car washer
+
+How it works for car washer WASHER IS REQUIRED TO WASH HIS TOWELS WITH OUR PARTNERS AFTER EVERY 4-5 WASHES TO ENSURE THE QUALITY OF THE WASH. 1 GET STARTING KIT 2 WASH 4 CARS 3 FIND THE CLOSEST Laundry & Fold Partners 4 EXCHANGE DIRTY TOWELS FOR CLEAN ONES 5 KEEP WASHING
+
+Slide 49: How it works for laundry & fold partners
+
+How it works for laundry & fold partners LAUNDRY PARTNERS CAN WASH MICROFIBER TOWELS FROM HOME OR FROM LANDROMATS PARTNERS Set your availabilities Meet a washer Collect dirty towels Wash & fold dirty towels Get ready to meet a washer Give clean towels + Cleaning products
+
+Slide 50: How many towels are spent per day
+
+How many towels are spent per day BASED ON OUR EXPEREINCE ON AVERAGE 7 TOWELS NEEDED FOR 1 CAR 1 washer 5 washes 7 towels TOTAL TOWELS PER DAY 35
+
+Slide 51: Price of laundry service for 35 towels
+
+Price of laundry service for 35 towels BASED ON OUR EXPEREINCE ON AVERAGE 35 TOWELS WILL BE SPENT PER WASHER PER DAY TOTAL TOWELS PER DAY 35 LAUNDRY PARTNER EARNINGS 1.05€ VALUE FOR 35 WASHED TOWELS 1.26€ STARTUP_NAME LAUNDRY FEE 20% 0.21€
+
+Slide 52: Cleaning products
+
+Cleaning products WE HAVE 3 MAIN TYPES OF CLEANING ECO PRODUCTS WHICH ARE ENOUGH TO PERFORM AN EXCELLENT WASH STARTUP_NAME Inside cleaning Plastics and leather Dust removal for tabulier Seats cleaner Outside cleaning Car body Glass Shining wax Paint protection Tyres & Rims Rims old dirt removal Tyres natural shine
+
+Slide 53: Cleaning products margines on each bottle
+
+Cleaning products margines on each bottle STARTUP_NAME BUYS LARGE QUANTITIES FROM OUR SUPPLIER AND DISTRIBUTES TO THE WASHERS OUTSIDE: Supply price 0.61€ | STARTUP_NAME margine per bottle 67% 1.26€ | Price for the washer 1.87€ (+23% VAT) INSIDE: Supply price 0.17€ | STARTUP_NAME margine per bottle 89% 1.33€ | Price for the washer 1.50€ (+23% VAT) TYRES & RIMS: Supply price 1.77€ | STARTUP_NAME margine per bottle 32% 0.84€ | Price for the washer 2.61€ (+23% VAT)
+
+Slide 54: Total consumption & gross profit per day
+
+Total consumption & gross profit per day EACH WASHER IN AVERAGE WASHES 5 CARS A DAY 1 washer 5 washes per day OUTSIDE 1.25 bottles/day -> STARTUP_NAME gross profit / day 1.57€ INSIDE 1 bottles/day -> STARTUP_NAME gross profit / day 1.33€ TYRES & RIMS 0.5 bottles/day -> STARTUP_NAME gross profit / day 0.42€ TOTAL STARTUP_NAME GROSS PROFIT / DAY 3,32€
+
+Slide 55: Total gross profit per day per washer
+
+Total gross profit per day per washer WE SUMMED UP ALL OUR POSSIBLE EXTRA GROSS REVENUES FROM DIFFERENT CHANNELS 1 DAY 1 WASHER 5 WASHES 15,63€ CLEANING PRODUCTS 3.32€ VISIBILITY BOOST 1.14€ VIP WASHERS CLUB 0.50€ MARKETING TOOLS 0.30€ LAUNDRY & FOLD PARTNERS 0.21€ SUPPLY SHOP 0.16€ SERVICE FEE 10€
+
+Slide 56: Total gross profit per day from users
+
+Total gross profit per day from users WE SUMMED UP ALL OUR POSSIBLE EXTRA GROSS REVENUES FROM DIFFERENT CHANNELS FROM USERS 1 DAY 5 USERS 5 WASHES 7,05€ SERVICE FEE 2.5€ FAST TRACK 1.99€ ONLINE SHOP 0.95€ INSURANCE 0.93€ LUXURY CAR CLUB 0.53€ KEYLESS SOLUTION 0.15€
+
+Slide 57: Total gross profit per day per 1 washer
+
+Total gross profit per day per 1 washer WE SUMMED UP ALL OUR POSSIBLE EXTRA GROSS REVENUES FROM DIFFERENT CHANNELS FROM BOT USER AND WASHER PER 1 DAY From the washer side 15,63€ From the users side 7,05€ TOTAL PER DAY 1 WASHER 22,68€
+
+Slide 58: Total gross PROFIT per year
+
+Total gross PROFIT per year № OF WASHERS/DAY 1000 WASHERS № OF DAYS/MONTH 30 DAYS Nº OF MONTHS 12 MONTHS 8 164 800 €
+
+Slide 59: Our team
+
+Our team
+
+Slide 60: Meet the Team
+
+Meet the Team CO-Founder Team, product, marketing, sales. growth CEO & founder at Portugal For Everyone (Tours operator - Portuguese top seller 2019 CEO & Co-founder at The Circus Factory (Virtual team building activities startup)
+
+CO-Founder (Partners, Finance, HR, Legal) 5 years in managment positions in fintech companies such as Adyen. COO & Co-founder at The Circus Factory (Virtual team building activities startup)
+
+Technical partner Founder at Solveit a software company of the year in Poland with over 70 people
+
+Advisor Founder at Cherry (First on demand car wash app back in 2014 in SF) COO at Lyft VP at UBER
+
+Advisor Ex Co-founder at Get Spiffy (the biggest on demand car wash chain in the US) CEO at Pronto wash (second biggest chain of shopping mall car washes in the US)
+
+Slide 61: What do we need?
+
+What do we need?
+
+Slide 62: We need 550K of investment
+
+We need 550K of investment We need this investment, mainly to build our full version of technology as soon as possible TECHOLOGY 100K We need to optimize our two apps by adding many new features as well as building the admin panel and webpage to better answer the needs of our cleints TEAM 250K We will need to hire 10-15 people in the team and sustain them during 1 year SMART LOCK 50K We will neeed to produce and make the first order of the smart lock from China CLEANING PRODUCTS 80K We need to order products and STARTING KITS and organize the logistics and distribution LEGAL 20K We will need to hire lawyers and to establish all legal entities MARKETING 50K We will use a lot of word of mouth, build our branding, Gorilla marketing and some paid ads
+
+Slide 63: Get In Touch With Us
+
+Get In Touch With Us Location Lisbon, Portugal
+
+Slide 64: Thank you!
+
+Thank you!

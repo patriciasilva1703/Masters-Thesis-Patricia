@@ -1,0 +1,131 @@
+Slide 1: HEKATE A SATELLITE QKD PAYLOAD
+
+STARTUP_NAME HEKATE A SATELLITE QKD PAYLOAD [Name Redacted] CEO @ STARTUP_NAME [Email Redacted] [Phone Redacted] STARTUP_WEBSITE
+
+Slide 2: FUTURE OF Quantum COMPUTING
+
+A THREAT Financial Times reports that Chinese researchers claim to find a way to break encryption using quantum computers. Experts assess whether the method outlined in the scientific paper could be a sooner-than-expected turning point in the technology.
+
+MIT Technology Review discusses how a quantum computer could break 2048-bit RSA encryption in 8 hours. A new study shows that quantum technology will catch up with today's encryption standards much sooner than expected, which should worry anybody who needs to store data securely for 25 years or so .
+
+Slide 3: OPPORTUNITY
+
+CYBER Biden signs quantum computing cybersecurity bill into law. The legislation will require the Office of Management and Budget to prioritize federal agencies' acquisition of and migration to IT systems with post-quantum cryptography.
+
+QUANTUM SUPREMACY Delloitte has estimated that about 25 percent of bitcoins are potentially vulnerable to hacking by a quantum computer.
+
+Slide 4: OPPORTUNITY
+
+POST QUANTUM ALGORITHMS Is it Future Proof?. Post-quantum encryption contender is taken out by single-core PC and 1 hour. Leave it to mathematicians to muck up what looked like an impressive new algorithm.
+
+QUANTUM KEY DISTRIBUTION (QKD) Relies on Laws of Physics.
+
+Slide 5: QKD commercially available products
+
+QKD commercially available products Existing solutions include IDQ, Quintessence Labs, and Toshiba. Quintessence Labs offers the Clavis XG QKD System for production environments requiring high key transmission rate or extended range interconnection.
+
+Long range capabilities are currently up to 150 km. Key rate performance drops with distance:
+
+    5 km: 240 Kb/sec 
+
+10 km: 194 Kb/sec
+
+20 km: 100 Kb/sec
+
+30 km: 28 Kb/sec
+
+40 km: 4.3 Kb/sec
+
+Slide 6: PROBLEM
+
+Unfortunately, currently available QKD solutions have an insurmountable limitation. P(Out)=Pin​⋅10−α⋅d. Long distance QKD is not viable due exponentially growing optical losses in fibers.
+
+Slide 7: SOLUTION
+
+If, for instance, we think of a distance of 500km and an optical input power of 1W a fiber would have 100dB LOSSES. This means that the output power would be 0.0000000001 W.
+
+For the same distance and power, through the atmosphere, we would have a power at the receiving end of 0.25W that roughly corresponds to 6dB losses.
+
+Slide 8: SOLUTION
+
+The only known viable solution for truly long range QKD is satellite based QKD!. The solution involves Space components (Satellite) communicating Keys to Ground stations (Alice and Bob) .
+
+Slide 9: TAQS TRANSPORTABLE AGNOSTIC QUANTUM STATION
+
+TAQS: TRANSPORTABLE AGNOSTIC QUANTUM STATION. Being developed under an ESA ARTES 4S contract .
+
+Slide 10: TAQS TRANSPORTABLE AGNOSTIC QUANTUM STATION
+
+Modularity for different QKD architectures .
+
+    Common Modules (Telescope, Beacon, Tracking, Satellite comms, others).
+
+Specific Modules for DV-QKD & CV-QKD.
+
+TAQS Software capable of handling several QKD Protocols BB84, BM92, others.
+
+Integrated Key Management System (KMS) (plug and play).
+
+Features include Compact SNSPD (Super conductive Nanowire Single Photon Detector). ESA Contract No. 4000142644/23/NL/AF/jxh "Transportable Agnostic Quantum Station (TAQS)".
+
+Slide 11: HEKATE
+
+Hekate, a notable figure in Greek mythology, is intricately linked with keys and light. She is often portrayed with a key, symbolizing her role as a guardian of crossroads and thresholds. Furthermore, Hekate, who holds the keys to hidden knowledge, is frequently depicted carrying torches that cast light upon the paths of both travelers and souls, guiding them through darkness and the unknown.
+
+Slide 12: HEKATE A CubeSat satellite for QKD
+
+HEKATE A CubeSat satellite for QKD.
+
+    Compatible with TAQS.
+
+Slide 13: HEKATE A satellite QKD payload
+
+HEKATE: A satellite QKD payload. Features include: QKD source, High Performance Coarse and Fine beam steering (for higher pointing accuracy), Small Sats form factor compatibility, LEO orbits, Design for Constellations, and TAQS compatible .
+
+Components shown in design: Payload Electronics Assembly, Radio Assembly, Photon Emitter Payload, AOCS, Electrical Power System, Mechanical Chassis, and Beacon / Tracking System .
+
+Slide 14: TRL ROADMAP
+
+2023-2026 (TRL 3-6): Grant & Research Contracts. During the research phase, STARTUP_NAME will support its costs via R&D contracts European / National funding schemes & co-funding from current investors .
+
+2026-2028 (TRL 7-8): Breadboard Phase. Grant & Direct Investment. During the pre-industrialization phase the main funding will come from grant and new investors .
+
+2029 (TRL 9): In orbit Demonstration, Industrialization. First revenue from Beta testers and direct investment. Engineering Model Phase and Flight Model Phase .
+
+2030- (TRL 9): Product Phase. Deployment & Commercialization Phase. The sales revenue will be the main funding source for growth .
+
+Slide 15: Potential Customers
+
+Potential Customers include Financial Institutions, Healthcare Institutions, Any cybersecurity tech provider, Energy, Telecom, and Government (Embassies, another) / Military .
+
+Example: The Portuguese Bank wants to exchange critical information between a Branch (B) and the Central Offices (A) where confidentiality is paramount. Quantum Key Distribution ensures a 100% unique, uncopied, safe key to encrypt the sensitive data between both.
+
+Slide 16: COMPETITIVE ANALYSIS
+
+There is very limited public information regarding development activities being done by other companies (that could be envisaged as competitors in the future) in satellite-based quantum key distribution.
+
+    ARQIT: Direct competition. UK based company that is currently building its first quantum communication satellite.
+
+SPEQTRAL: Direct competition. Singapore based company with relevant previous space developments in this field. It aims at launching its first commercial small sat in 2024.
+
+IRIS2: Direct competition. IRIS2 will be a satellite constellation developed by EU/ESA. Our competitor will be the operator of the said constellation that is envisaged to include a QKD service.
+
+Slide 17: BUSINESS MODEL
+
+Sales Strategy: STARTUP_NAME sells Agnostic Ground Stations (TAQS). STARTUP_NAME sells secure Keys (Hekate).
+
+Revenue Stream: Direct Product Sale + Fee per key. Quantum key as a service (QKaS) = TAQS + Hekate (at a later stage).
+
+Slide 18: FINANCIAL PROJECTIONS
+
+Financial indicators show Total Sales Revenue, Total Cost of Sales, Total Operating Expenses (includes R&D), Net Profit, and Total Company Value .
+
+    Profitable on the very first year of sales – in 5 years.
+
+Return on investment in 8 years - 2031.
+
+No grants included in these projections.
+
+Slide 19: HEKATE
+
+HEKATE STARTUP_NAME QUANTUM KEYS AS UNBREAKABLE AS THE LAWS OF PHYSICS.

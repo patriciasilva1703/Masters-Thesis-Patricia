@@ -1,0 +1,4 @@
+Model,Recall_global,Acc_global,F1_global,Recall_boost,Acc_boost,F1_boost,Recall_restr,Acc_restr,F1_restr
+MPNet,0.5,0.915,0.667,0.25,0.851,0.364,0.0,0.809,0.0
+Finance2,0.25,0.83,0.333,0.125,0.809,0.182,0.0,0.787,0.0
+GTE-base,0.125,0.851,0.222,0.125,0.851,0.222,0.0,0.83,0.0

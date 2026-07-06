@@ -1,0 +1,245 @@
+STARTUP_NAME
+Reconquering the values of Medicine
+Digital Medical Devices, Artificial Intelligence and Deep Learning for a
+new era in healthcare
+
+STARTUP_NAME
+Company founded by doctors who experience the operational reality of European
+hospitals.
+Our focus is to develop simple, reliable technology aimed at immediate impact
+4 tools that give time back to clinicians and eliminate operational waste
+We believe that hospital modernization should be guided by those on the front lines,
+with solutions designed to reduce administrative burden, increase efficiency, and
+improve patient safety.
+Founders:
+CO-FOUNDER_NAME_1, MD 3 Product, technology, and functional architecture
+CO-FOUNDER_NAME_2, MD 3 Clinical strategy and operational integration
+CO-FOUNDER_NAME_3, MD 3 Research, data science, and user experience
+
+Clinicians Who Build
+Our core team combines deep clinical expertise, operational leadership, and hands-on product development experience across 21+ hospitals.
+CO-FOUNDER_NAME_1, MD
+Internal Medicine physician and clinical trials
+investigator. Led hospital operations and heart-
+failure clinic initiatives. Serves as CEO/CTO,
+bridging clinical insight with technical execution.
+CO-FOUNDER_NAME_2, MD
+Internal Medicine & Intensive Care specialist with
+emergency medicine leadership experience. Drives
+product strategy and clinical safety frameworks,
+ensuring every feature meets frontline care
+standards.
+TEAM_MEMBER_NAME_1, Engineer
+Technology leader with strong background in
+system architecture, product development, and
+digital innovation. Experienced in building
+scalable solutions and leading technical teams in
+high-impact projects.
+
+The Bigger Problem
+Hospitals Operate Blindly
+European hospitals still rely on phone calls, WhatsApp, papers, and loose sheets to
+coordinate beds, cleaning, transport, and admissions. The lack of real-time visibility
+causes chain delays, redundant communication, and slow decisions, leading to
+frustration among teams and a direct impact on patients.
+This lack of coordination affects the entire functional network of the hospital:
+emergency, inpatient care, operating room, discharge, and critical care units.
+NHS England –Safer, Faster, Better (Bed Management): SOURCE_LINK
+NAO –Inpatient Admissions and Bed Management:
+SOURCE_LINK
+OECD –Health at a Glance Europe 2024: SOURCE_LINK
+
+The Real Weight of the Problem
+Measurable Operational Impact
+4h
+Losses per day
+Nurses lose up to 4 hours per day on manual
+coordination tasks
+Source: European Newsroom 2024
+25-35%
+Clinical time
+Expenditure on administrative work, not care-related
+Source: European Newsroom 2024
+30%
+Increase in waiting time
+Communication failures increase waiting times in
+emergency rooms
+Underutilized Capacity
+Hospitals operate 15–20% below actual capacity, with beds remaining unused for
+3–8 hours after patient discharge.
+Source: OECD 2024
+Financial Loss
+A 250-bed hospital loses €2 million/year due to flow inefficiencies
+Market Research Future (2024): SOURCE_LINK
+Data Bridge Market Research (2024): SOURCE_LINK
+EFPIA –20% Healthcare Inefficiency: SOURCE_LINK
+OECD –Health at a Glance Europe 2024: SOURCE_LINK
+
+The Perfect Storm
+Demography + Lack of
+Professionals + Loss of
+Capacity
+Europe has lost 171,000 beds in the last decade, despite increasing demand (OECD 2024).
+At the same time, the population aged 65 and over will rise to 29% by 2050, with an
+additional 38 million elderly people (Eurostat 2024).
+The workforce crisis threatens to collapse systems: there is currently a shortage of 1.2M
+professionals, with a forecast of 4.1M missing by 2030 (OECD 2024). One in five nurses
+intends to leave the profession (European Newsroom 2024).
+European Newsroom (2024) –Where have all the nurses gone?:
+SOURCE_LINK
+OECD (2024) –Health and Care Workforce: SOURCE_LINK
+NHS Community Beds Flow Guidelines (2023): SOURCE_LINK
+
+An Unprecedented Market Opportunity
+Dimension and Rapid Growth
+2.3 million beds
+Hospitalizations in Europe (Eurostat/OECD
+2024)
+15,000 hospitals
+No segmento-alvo (100–400 camas) 
+9–10% growth
+Annual in the hospital digitization market
+European Funding
+€50 billion in European funding for digitalization until 2027 (European
+Commission)
+Favorable Regulation
+Regulations such as the EHDS (2027) mandate interoperability, creating
+ideal conditions for adoption.
+
+Largest funding wave in Digital Health history
+Germany — €4.3k million
+(until 2025)
+Hospital Future Act (KHZG):
+€3B federal
+€1.3B Länder
+Focus: hospital modernization, digitization, and
+interoperability
+Italy — €8.6k million
+(até março 2026)
+PNRR – Mission 6
+€2.8B to digitize 280 hospitals
+€1.38B for EHR 2.0
+€1.5B for telemedicine
+United Kingdom — £3.4k million
+(until 2026)
+IT Modernization + Universal EHR in the NHS
+Europe Global — €50 billion until 2027
+Includes:
+EU4Health (2021–2027): €4.4 billion
+EHDS (2024–2026): €204M+
+Horizon Europe (2025–2027): €13B
+França (Ségur Numérique): €2B
+Netherlands: €162M for hospital digitalization
+→ There has never been a better time to scale digital hospital solutions — funding exists, pressure exists, and the need is critical.
+References: KHZG (2024); PNRR (2024); UK Spring Budget (2024); EU4Health (2024); EHDS (2024–2026); Horizon Europe (2025–2027)
+
+The Solution
+PRODUCT_NAME
+A Plataforma de Fluxo Hospitalar em Tempo Real
+PRODUCT_NAME provides hospitals with instant visibility of the status of each bed and coordinates the
+collaboration between emergency, inpatient, cleaning, and transport teams.
+It is a solution created by doctors to address one of the greatest operational challenges:
+hospitals do not know in real time what is available. 
+AirPort-like management system
+PRODUCT_NAME makes the hospital
+faster,
+more predictable,
+and more efficient.
+
+The Solution
+PRODUCT_NAME
+Four Pillars of Intelligent Operation
+Instant Visibility
+Single dashboard with all beds in real time
+Status always updated: Occupied, Empty, Cleaning, Ready, Reserved
+Accessible via desktop, tablet, or mobile
+Automatic Coordination
+Automatic notifications to the right teams at the right time
+Discharge confirmed → Emergency is alerted
+Cleaning finished → Ward receives immediate notification
+Predictive AI Applied to Flow
+Predicts when each bed will become available
+Suggests the best allocation according to patient profiles and priorities
+Universal Integration
+Works with Epic, Cerner, Dedalus, ChipSoft, CGM
+Fast implementation: 30 days (not 6–12 months)
+Zero lock-in, zero need to replace systems
+
+Real Impact in 47 Days – and the NATIONAL_HEALTH_SERVICE is desperate – 8 hours waiting for a bed?
+Measurable Results in Real Environments
+Hospital with 500 beds, before vs after PRODUCT_NAME:
+Waiting in the ER:
+8h waiting for a bed → 1.5h
+Waiting Time
+Occupancy:
+60% overcapacity → 15%
+87% → 95% (+40 beds/day)
+= €2.9M in savings*
+Communication:
+75% fewer calls
+between teams
+40% less time
+for admission
+74%
+fewer postponed surgeries
+ROI 8x
+in the first year
+47 days
+Payback
+PRODUCT_NAME Platform: €300K/year (€50/bed/month) (margin to increase to €100 or €200)
+RFID wristbands: €3/patient (replaces existing ID wristbands of €1–2) + RFID installation: €50K one-time
+Sources: Internal case study results from PRODUCT_NAME (2024).
+(500 + 8% occupancy = 40 beds × €1000/bed × 20% margin) × 365 days
+
+Business Model
+Scalable Hospital SaaS with 80% Margins
+Modular Subscription — Price per Bed/Month
+€25 / bed / month
+Base Module (visibility + updates)
+€50 / bed / month
+Intermediate Module (coordination + notifications)
+€100 / bed / month
+Advanced Module (predictive AI + analytics + integrations)
+CAC
+€35K (marketing + sales + pilots and
+demos)
+LTV (5 years)
+Expected average (portfolio mix): €750k*
+LTV/CAC
+~23:1
+Churn
+<5%
+Gross Margin:
+80%
+Scalable solution, low marginal cost,
+high retention, and multi-year contracts.
+* 40% hospitals 100–200 beds (LTV €300K–€600K) + 40% hospitals 200–350 beds (LTV €600K–€1M) + 20% hospitals 350–500 beds (LTV €1M–€1.5M)
+
+Path to Scale (2026–2028)
+Scaling is Imminent
+2026
+6–8 hospitals (clinical references)
+2027
+20–25 hospitals (regional clusters)
+2028
+50 hospitals (European expansion)
+2029
+100+ hospitals (<1% of total market)
+With 15,000 target hospitals, the path to scale is clear and sustained..
+Source: Eurostat/OECD 2024
+
+We Need €200K
+Pre-seed round: €500K (rolling close)
+First close: €200K (Q4 2025)
+Final close: €300K addicional (Q1 2026)
+Project Priority Distribution – First Close
+Application €200K (6 months):
+40% Sales (validate 3 additional hospitals)
+30% Product (accelerate AI roadmap)
+20% Team (CTO + Sales Lead)
+10% Regulatory (ISO 27001)
+
+STARTUP_NAME
+Digital Medical Devices, Artificial Intelligence and Deep Learning for
+a new era in healthcare
+Join us in transforming hospital operations and giving time back to clinicians.

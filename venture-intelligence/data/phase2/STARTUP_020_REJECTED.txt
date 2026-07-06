@@ -1,0 +1,111 @@
+Slide 1: STARTUP_NAME STARTUP_NAME The Collaborative Music Software Pitch Deck
+
+Slide 2: Problem B2C B2B
+
+No Collaborative tool There's a bunch of music softwares in the market and only a couple that explore collaboration. There's still no "Figma for Musicians".
+
+Lack of connections We have dreams but it's impossible to get there unless we know the right person, in the right place to help us out.
+
+Remote Collaboration Challenges Music schools and educators face difficulties providing interactive, real-time music experiences remotely, impacting student engagement.
+
+Limited Engagement Brands and event organizers struggle to offer engaging, collaborative music experiences for participants, especially in virtual settings.
+
+Struggle to make money It's a wild world and there's a lot of talented musicians that struggle deeply in order to make money.
+
+Event Experience Music events lack the capability for meaningful real-time audience participation, limiting the overall attendee experience.
+
+Slide 3: Solution Collaborative tool Community focused Play with no limitations
+
+Slide 4: Market validation 2015 $43-46 Billion The global music industry marked a digital recovery led by streaming.
+
+2025 $78-83 Billion The global music industry is fueled by streaming and live rebound.
+
+2035 $140-160 Billion The music industry is driven by tech innovation and emerging markets.
+
+2045 $233-308 Billion The music industry grows with AI and immersive experiences globally.
+
+The need for fast and secure financial solutions is on the rise.
+
+Slide 5: Market size TAM Total Available Market Our target markets (US, UK, Portugal) include musicians, bands, venues, festivals, schools, and record labels. 6.65-13.2 million potential users.
+
+SAM Serviceable Available Market Surveys show 50-70% of our target markets are active in music ecosystems. 3.4-7.2 million potential users.
+
+SOM Serviceable Obtainable Market Industry trends suggest 15-20% of our target markets are active in music ecosystems. 600K-1.2 million potential users in 5 years.
+
+Slide 6: Product Pick up your instrument Anything you want - guitar, bass, voice, drums...
+
+Connect it to your device Computer, tablet, mobile... wherever you can plug it, you can use it.
+
+Jam as hard as you can Embrace the change of paradigm and jam as hard as you can!
+
+Bass Electric Guitar Drums Project/Our new music
+
+Slide 7: Business Model Free €0.00 month Unlimited files Maximum number of 5 musicians per file Standard audio settings
+
+Community 10% comission in any service B2C Musicians
+
+B2C Bands €9.99 month Priority support Educator Tools Unlimited musicians per file Advanced audio settings and more...
+
+B2B Venues/Schools/Festivals/Labels €29.99 month €49.99 month Analytics Dashboard Educator Tools Unlimited musicians per file Advanced audio settings and more...
+
+Slide 8: Market Adoption Partnerships Musicians - B2C Music students - B2C Influencers - B2C Educational Institutions - B2B Industry Events and Conferences - B2B Venues and Festivals - B2B Record labels - B2B
+
+Referral program Once we start charging Premium, we'll allow existing users to invite friends to STARTUP_NAME and receive rewards, such as premium features for a limited time or exclusive content.
+
+Community engagement By promoting musicians and bands that belong to STARTUP_NAME's portfolio, we are promoting the service and the users are promoting STARTUP_NAME for free. The goal is to have this type of content on a regular basis online.
+
+Showcase at Music Tech Events Attend and present at music education and music tech conferences to demonstrate STARTUP_NAME as a cutting-edge solution for remote collaboration.
+
+Record Labels Collaborate with record labels to use STARTUP_NAME as a platform for discovering new talent through online jam sessions.
+
+Slide 9: Competition Real-Time collaboration This shows how well each platform supports live collaboration between musicians. The further right, the better the platform is at enabling seamless, real-time jam sessions.
+
+Ease of Use The higher up, the easier the platform is to use. We're looking at how intuitive and user-friendly each platform is for musicians.
+
+High collaboration, Easy to use: STARTUP_NAME GarageBand BandLab No collaboration Elk LIVE Logic Pro Elk Live Musiversal Difficult to use Ableton Live
+
+Slide 10: Competition Existing solutions Non-existent solutions In the near future
+
+STARTUP_NAME: Freemium €9.99/M or €99.99/Y. Platform: Mobile, Desktop, Tablet, Web. In-app Community: Yes. Monetization: Yes. B2B: Yes.
+
+BandLab: Freemium €14.95/M or €149.5/Y. Platform: Desktop, Tablet, Web, Mobile. In-app Community: Yes. Monetization: No. B2B: No.
+
+Musiversal: Premium subscription €185/M. Platform: Desktop, Tablet, Mobile, Web. In-app Community: No. Monetization: No. B2B: No.
+
+Elk LIVE: Premium subscription €15/M + €350 kit. Platform: Mobile, Web, Desktop, Tablet. In-app Community: No. Monetization: No. B2B: No.
+
+Ableton Live: Premium subscription Variate pricing. Platform: Desktop, Tablet, Mobile, Web. In-app Community: No. Monetization: No. B2B: No.
+
+GarageBand: Free. Platform: Mobile, Desktop, Tablet, Web. In-app Community: No. Monetization: No. B2B: No.
+
+Logic Pro: Premium 229.99€. Platform: Mobile, Tablet, Desktop, Web. In-app Community: No. Monetization: No. B2B: No.
+
+Slide 11: Testimonials "Feels like figma for music is finally here. Super cool." - [Name] "STARTUP_NAME is a game-changer for musicians like me who crave that live jam session vibe from home. Love how it brings everyone together in one virtual stage!" - [Name] "Pretty cool idea! No more sending files back and forth." - [Name] "Even though it's still in a early stage, it's amazing everything that the platform already has!" - [Name] "I found it super intuitive and simple to use. Uncomplicated. The layout is very clean, without major commands for other features." - [Name]
+
+Slide 12: Roadmap 2024 Q1 Q2 Q3 Q4 Beta launch We're here
+
+2025 Q1 PH Launch Q2 STARTUP_NAME 2.0 Q3 Seed Q4
+
+2026 Q1 Q2 Q3 Q4
+
+B2C Gather user feedback B2C Improve DAW B2C Community new features B2C Bring Audio Engineers B2C Launch Mobile App B2C B2B Launch premium model B2B Analytics Dashboard B2B Parternship with Music schools B2B Parternship with Record Labels B2B Partnership with Festivals
+
+Slide 13: Projections Total users Overall projection Year 1: 960 users Estimated Year 2: 4.800 users Estimated Year 3: 24.000 users Estimated Year 4: 120.000 users Estimated Year 5: 1.200.000 users Estimated
+
+Premium Yearly users (€99.99 per year) Year 1: €11.988 (144 users, 15% conversion) Year 2: €59.940 (576 users, 12% conversion) Year 3: €239.760 (2.400 users, 10% conversion) Year 4: €599.400 (9.600 users, 8% conversion) Year 5: €1.198.800 (84.000 users, 7% conversion)
+
+Passive income Year 1: €1.595 (5% conversion) Year 2: €11.760 (10% conversion) Year 3: €90.600 (15% conversion) Year 4: €618.000 (20% conversion) Year 5: €8.910.000 (25% conversion)
+
+Total income Year 1: €13.583 Year 2: €71.700 Year 3: €330.360 Year 4: €600.118 Year 5: €10.108.800
+
+Year 1 Stats: Bands 40, Music layers 2.064, Music files 1.008, Musics published 56 Year 2 Stats: Bands 216, Music layers 9.600, Music files 4.800, Musics published 288 Year 3 Stats: Bands 1.152, Music layers 45.600, Music files 22.800, Musics published 1.680 Year 4 Stats: Bands 6.000, Music layers 216.000, Music files 108.000, Musics published 9.600 Year 5 Stats: Bands 66.000, Music layers 2.040.000, Music files 1.020.000, Musics published 120.000
+
+Slide 14: The band [Name] CEO & Founder With nearly a decade of product design experience, [Name] has led teams across startups and NYSE-listed companies, uniting them under a shared vision. Focused on innovation, he believes in technology's power to break barriers and create new opportunities for artists through global collaboration. His drive is rooted in challenging the status quo and delivering meaningful impact through visionary leadership.
+
+[Name] CTO & Co-Founder [Name] is a lifelong programmer passionate about pushing the limits of interactive technology. Starting by building games and websites with his dad, he's been a full-stack developer on 3D applications since 2021. As a music enthusiast, [Name] focuses on enhancing how people connect with music through technology, driving innovation and shaping the product's evolution.
+
+[Name] COO & Co-Founder [Name] is an innovative thinker passionate about finding new opportunities and improving execution. After co-founding a startup with [Name], he gained valuable insights into growth. With 17 years of guitar experience and 9 years of teaching, he understands musicians' challenges and creates better solutions for them. His experience organizing events and leading music festivals bridges the gap between creativity and business.
+
+Slide 15: Investment We are looking for €250k Hiring & Team Expansion 41.4% Product Development 41.4% Marketing & User Acquisition 12.6% Business Operations & Administration 4.5%
+
+Slide 16: What are you waiting for? Join the Jam! STARTUP_WEBSITE

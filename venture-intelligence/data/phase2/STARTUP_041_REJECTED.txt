@@ -1,0 +1,613 @@
+The operating system for European manufacturing
+
+Problem Statement
+Problem Statement
+Finding suppliers is hard. Working with them is broken.
+European manufacturing still runs on emails, WhatsApp, and spreadsheets,
+with no end-to-end system to manage production.
+Pitch Deck
+STARTUP_NAME
+Directories, agents, and trade fairs solve
+discovery - not execution.
+They don’t manage negotiation, samples,
+production, or payments,
+so brands still fall back to manual coordination.
+
+Solution
+Solution
+STARTUP_NAME is an operating system that lets brands and European
+manufacturers work together inside one structured workflow, from sourcing
+and quotes to samples, orders, payments, and logistics.
+Discover → Chat → Quote → Sample → Order → Pay → Track
+Workflow + payments = retention and compounding
+End-to-end digital
+workflow
+Faster sourcing,
+lower risk
+Verified European
+suppliers
+Pitch Deck
+STARTUP_NAME
+
+Competitive
+Landscape
+Competitive Landscape
+No one owns the full workflow
+for Europe. That’s the gap.
+Discovery only.
+No execution, no workflows, no
+transactions.
+Directories (Europages, etc.)
+Asia-first marketplace.
+Weak fit for European standards, trust, and
+premium production.
+Alibaba
+Offline and expensive.
+High friction, no system, no repeatability.
+Trade Fairs
+Pitch Deck
+STARTUP_NAME
+
+Market Opportunity
+Market Opportunity
+The European B2B sourcing market
+represents all transactions between
+brands and manufacturers, with an
+estimated value of
+8 000
+/billion
+€
+Annual B2B product sourcing
+transactions between European
+manufacturers and global brands
+80
+/million
+Brands are structurally shifting production closer to demand,
+and Europe lacks the digital infrastructure to support it.
+Pitch Deck
+STARTUP_NAME
+Sourcing closer to demand lowers
+environmental impact, with emissions
+reduced by up to
+25%
+
+Size of MarketPitch Deck
+STARTUP_NAME
+450B
+150M
+8,000B
+Size of Market
+The total addressable market for B2B product
+sourcing in Europe exceeds €8,000B/year,
+covering all transactions between brands, retailers,
+and manufacturers across industries.
+TAM
+STARTUP_NAME focuses on brands and retailers
+seeking European manufacturers for higher quality,
+faster logistics, and lower ecological impact.
+Estimated segment value: €450B/year
+SAM
+Initial target: small to mid-sized brands embracing
+digital workflows and nearshoring.
+We aim to capture €150M/year, based on ~500
+suppliers transacting €20K each.
+SOM
+UE B2B sourcing market
+Focused segment (brands + retailers)
+Initial obtainable market
+
+Traction,
+early liquidity
+forming
+Traction
+80+ brands
+onboarded or in active sourcing
+verified & responding to RFQs
+55+ suppliers
+32 countries
+supplier coverage across Europe
+Pitch Deck
+STARTUP_NAME
+
+STARTUP_NAME monetizes by taking a percentage of transactions executed inside the
+platform, with no inventory, no fulfillment, and minimal variable costs.
+Transaction-first
+Business Model
+Transaction-Based
+Revenue
+Revenue is generated
+through
+1.
+Pitch Deck
+STARTUP_NAME
+3.5% per order
+Technical
+Infrastructure
+Lightweight Cost Structure
+1.
+Team, Infrastructure.
+€100M GMV → €3.5M revenue, with no inventory risk
+
+Founder-led,
+operator-driven team
+Team Overview
+Built STARTUP_NAME from first-hand pain
+sourcing and managing European
+manufacturers.
+Full-time founder with hands-on
+experience across ecommerce,
+software, and operations.
+FOUNDER_NAME, FOUNDER & CEO
+Studying Software Engineering at UNIVERSITY_NAME.
+Founder of a marketing agency, with
+experience in demand generation and
+acquisition.
+Focused on brand activation, outbound, and
+early growth loops.
+CO-FOUNDER_NAME_1, HEAD OF GROWTH (Q1 2026)
+Studying Software Engineering at
+UNIVERSITY_NAME.
+Product-focused developer.
+Responsible for translating sourcing
+workflows into structured product
+logic.
+CO-FOUNDER_NAME_2, HEAD OF PRODUCT
+Pitch Deck
+STARTUP_NAME
+Team built around ownership, execution, and compounding systems - not roles.
+
+Growth
+Funding Ask
+Funding Ask
+We are raising €150,000 in pre-seed
+capital at a €1.5M pre-money valuation.
+Pitch Deck
+60,000€
+STARTUP_NAME
+Product
+45,000€ 
+Operations
+30,000€ 
+Legal
+15,000€
+Capital is used to reach €1M+ GMV, validate transaction-led revenue, and position STARTUP_NAME for a larger seed round within 12–18 months.
+
+The operating system
+for European sourcing
+Closing
+European manufacturing is coming back.
+STARTUP_NAME is building the
+infrastructure to make it scalable.
+Nearshoring, sustainability, and
+speed are reshaping global sourcing
+Market
+End-to-end workflows replacing
+fragmented tools
+Product
+Built from first-hand pain, executed
+with operator discipline
+People
+Pitch Deck
+STARTUP_NAME
+We’re raising to turn early traction
+into a category-defining platform.
+
+Pitch Deck Contact Info
+STARTUP_NAME
+Q&A
+FOUNDER_NAME
+Founder & CEO
+FOUNDER_EMAIL
+STARTUP_WEBSITE
+
+Pitch Deck
+Appendix
+Appendix
+STARTUP_NAME
+
+What is STARTUP_NAME?
+Appendix / OverviewPitch Deck
+STARTUP_NAME
+STARTUP_NAME is an end-to-end sourcing operating system
+for European manufacturing.
+It replaces fragmented tools (email, WhatsApp, Excel,
+agents) with structured workflows from discovery to
+payment.
+Who. Brands sourcing in Europe + verified European
+manufacturers
+Scope. Discovery → RFQ → samples → orders →
+payments → repeat production
+Positioning. Infrastructure, not a directory or marketplace
+listing
+Geography. Europe-first, compliance-driven
+Stage. Live platform, early transaction activity
+
+Strategic Analysis
+Appendix / Strategic AnalysisPitch Deck
+STARTUP_NAME
+Strengths
+First Europe-focused, end-to-end sourcing
+platform spanning discovery → transaction
+Built from founder’s first-hand experience
+managing European suppliers, not theory
+SO strategies
+Leverage first-mover advantage and rising
+nearshoring demand to establish STARTUP_NAME as
+the go-to platform for verified European sourcing.
+Weaknesses
+Early execution still founder-dependent across
+product, supply, and demand
+Marketplace liquidity is forming, not yet self-
+reinforcing
+Opportunities
+Structural shift toward nearshoring makes European
+sourcing unavoidable, not optional
+Absence of modern European sourcing infrastructure
+creates a winner-takes-most outcome
+Threats
+Global platforms could localize into Europe with
+capital advantage
+Supplier adoption friction may slow early
+network effects
+WO strategies
+Use early traction and demand signals to attract
+strategic hires and advisors who can accelerate
+product and growth execution.
+ST strategies
+Double down on UX, transparency, and supplier
+onboarding to stay ahead of potential global
+entrants and retain market leadership.
+WT strategies
+Mitigate adoption friction through assisted
+onboarding, education, and partnerships to ease
+the digital transition for traditional suppliers.
+
+Pitch Deck
+Strategic
+Sustainability Edge
+Appendix / Strategic Sustainability Edge
+Nearshoring = Lower Emissions
+By enabling brands to source from closer, vetted suppliers, STARTUP_NAME
+reduces CO₂ emissions from long-haul logistics, naturally aligning with ESG
+goals.
+Compliance-Friendly Supplier Network
+Suppliers on STARTUP_NAME operate under EU labor, environmental, and
+trade regulations, reducing corporate risk and easing ESG reporting
+burdens.
+ESG Opportunity, Not Mandate
+While sustainability isn’t our core mission, STARTUP_NAME helps brands
+achieve greener outcomes through better sourcing, without sacrificing
+cost or performance.
+STARTUP_NAME
+Estimated Impact Per Transaction
+Based on logistics data from the European Environment Agency, sourcing
+locally within Europe can materially reduce transport-related emissions
+compared to intercontinental sourcing (e.g. China → EU).
+For a 150kg shipment, that’s a meaningful per-transaction reductions,
+especially for heavy or time-sensitive goods.
+At scale, 5,000+ transactions, STARTUP_NAME helps brands reduce up to
+500+ tons of CO₂e annually, simply by sourcing smarter.
+
+Go-to-Market
+Strategy
+Appendix / Go-to-Market Strategy
+STARTUP_NAME grows through direct operator-led sourcing,
+relationship-driven demand activation, and partnerships that
+compound distribution over time.
+Direct Sourcing & Cold Outreach
+Direct outreach to European manufacturers via
+industry lists, referrals, and existing relationships
+Hands-on onboarding to ensure quality,
+compliance, and early liquidity
+Avg. supplier acquisition cost kept low through
+manual outreach and warm introductions
+Why this works suppliers care about trust, not
+ads.
+Relationship-Led Demand Activation Ecosystem Partnerships
+Partnerships with sourcing consultants, logistics
+providers, and trade organizations
+Co-marketing with tools and platforms adjacent to
+procurement workflows
+Selective presence at high-signal industry events
+(not broad trade fairs)
+Why this works distribution compounds without
+increasing CAC.
+Pitch Deck
+STARTUP_NAME
+Direct outreach to founders, operators, and sourcing
+managers
+High-intent inbound from content, network
+effects, and word-of-mouth
+Early users sourced through personal network and
+warm referrals
+Why this works buyers don’t click ads to find
+factories, they ask people they trust.
+
+0
+200
+400
+600
+800
+1000
+2026 2027 2028
+0-100 0 100 200 300 400 500
+2026 2027 2028
+0
+100
+200
+300
+400
+Financial
+Model &
+Assumptions
+Appendix / Financial ModelPitch Deck
+Projected Revenue
+31,000€
+210,000€
+875,000€
+2026 
+2027 
+2028
+Gross Profit
+495,000€
+30,000€
+-59,000€
+2026
+2027
+2028
+Operational Costs
+90,000€ 
+180,000€
+380,000€
+Gross margin (platform-level)
+2027 2028
+83%
+84%
+STARTUP_NAME
+
+Exit Strategy
+Appendix / Exit Strategy
+STARTUP_NAME is being built as foundational infrastructure for European
+manufacturing.
+As supplier workflows, payments, and logistics consolidate into a single
+system, STARTUP_NAME becomes deeply embedded in how brands operate,
+creating long-term strategic gravity that supports outsized outcomes, not
+early exits.
+Strategic Gravity
+STARTUP_NAME sits at the intersection of
+commerce software, marketplaces, payments,
+and logistics.
+Owning sourcing workflows makes it a system
+of record for European supply, strategically
+valuable to multiple large platforms.
+Multiple Strategic Outcomes
+STARTUP_NAME is built for optionality, not a single
+exit.
+Outcomes include strategic acquisition, deep
+platform integration, or independent scale as
+profitable infrastructure.
+Category-Defining Economics
+Infrastructure platforms with embedded
+workflows and payments capture non-linear
+value.
+Valuations are driven by retention, expansion,
+and leverage, not short-term revenue multiples.
+Pitch Deck
+STARTUP_NAME
+
+Roadmap
+Appendix / Roadmap
+Project OS
+Payments
+Logistics Automation
+Phase 2
+Phase 1
+Phase 3
+Pitch Deck
+Finalize core team hires (Growth, Product, Ops)
+Refactor platform for scalability
+Prepare for international scale-up
+Escrow & milestone-based payments
+Lower fees, faster settlement
+→ Trust, control, and GMV expansion
+Structured sourcing workflows
+RFQs, specs, samples, supplier communication
+→ STARTUP_NAME becomes the system of record
+STARTUP_NAME
+Phase 5
+Demand & Growth Loops
+Supplier performance & visibility
+Repeat orders, referrals, data-driven matching
+→ Compounding liquidity
+
+Pitch Deck
+Governance &
+Culture
+Appendix / Governance & Culture
+Founder-Led, Long-Term Mission
+STARTUP_NAME is built to become core infrastructure for
+European sourcing.
+We optimize for durability, leverage, and strategic relevance,
+not short-term valuation or optics.
+Culture of Ownership & Execution
+We hire operators, not passengers.
+Every role owns outcomes, builds systems, and compounds
+value over time through disciplined execution.
+Governance That Scales Trust
+Governance exists to protect velocity, alignment, and credibility
+as we scale into payments, logistics, and trade infrastructure,
+without slowing the company down.
+STARTUP_NAME
+
+2026 2027 2028
+Assets
+Cash 91,000 121,000 616,000
+Other Assets 5,000 5,000 10,000
+Total Assets 96,000 126,000 626,000
+Equity & Liabilities
+Equity 96,000 126,000 626,000
+Liabilities 0 0 0
+Total Equity &
+Liabilities 
+96,000 126,000 626,000
+Lean, Cash-Driven
+Balance Sheet
+Appendix / Balance SheetPitch Deck
+STARTUP_NAME
+STARTUP_NAME operates with a simple, capital-efficient
+structure.
+Assets are primarily cash, with no inventory exposure
+and no long-term liabilities.
+As revenue scales, cash accumulation reflects strong
+margins and disciplined operating spend.
+This structure maximizes optionality, resilience, and
+reinvestment capacity as the platform scales.
+
+Revenue Expenses Net Cash Flow Ending Cash
+2026 31,000 90,000 -59,000 91,000
+2027 210,000 180,000 30,000 121,000
+2028 875,000 380,000 495,000 616,000
+Cash Flow
+Appendix / Cash FlowPitch Deck
+STARTUP_NAME
+STARTUP_NAME operates with controlled early burn in 2026, driven by lean operations and a high-margin, transaction-based model. Capital is intentionally
+allocated to platform development and supplier acquisition, not overhead.
+From 2027 onward, the business reaches breakeven and begins generating positive cash flow. With no inventory, no debt, and predictable costs, revenue
+scales directly with usage, enabling sustainable growth without reliance on continuous fundraising.
+
+Category 2026 2027 2028
+Team & Talent 55,000€ 110,000€ 240,000€
+Technical Infrastructure 18,000€ 32,000€ 55,000€
+Legal, Admin & Other 17,000€ 38,000€ 85,000€
+Total OPEX 90,000€ 180,000€ 380,000€
+OPEX Structure &
+Scalability
+Appendix / Operational Cost Structure & ScalabilityPitch Deck
+STARTUP_NAME
+STARTUP_NAME operates with a lean, scalable cost structure
+that grows with transaction volume, not headcount or
+assets.
+OPEX is focused on a small team, core infrastructure, and
+essential operations. The model remains asset-light, with no
+inventory, fulfillment, or logistics exposure.
+Spend scales predictably as usage grows, supported by
+modular architecture, automation, and high-ROI, execution-
+led growth efforts.
+
+Appendix / Cap TablePitch Deck
+STARTUP_NAME
+Post-Raise Ownership
+Structure
+STARTUP_NAME is founder-controlled with a clean cap table
+and one early investor committed via a SAFE.
+90% of equity is held by the founder, while 10% is reserved
+for a future ESOP to attract top talent and reward early
+contributors.
+This structure preserves strong founder alignment, execution
+speed, and flexibility for future fundraising.
+Founder (FOUNDER_NAME)
+81.9%
+Pre-Seed Investors
+9.1%
+Reserved for Team (ESOP)
+9%
+
+Unit Economics &
+LTV:CAC Ratio
+Appendix / Unit Economics & LTV:CAC Ratio
+STARTUP_NAME’s unit economics reflect a scalable, high-margin business model. With an average
+GMV of €1,500 per transaction and a 3.5% fee structure, each active supplier contributes over
+€1,000 annually in platform revenue. Our CAC ranges from €150–€220, yielding an estimated
+LTV:CAC ratio of 2.4× to 3.5×, well above best-practice benchmarks. This strong ratio
+demonstrates both capital efficiency and growth potential, driven by recurring use and
+embedded network effects.
+Pitch Deck
+STARTUP_NAME
+30,000€
+Avg. Annual GMV per Active Supplier
+Average Annual GMV per Active Supplier
+2.4× – 3.5×
+Infrastructure-Grade Unit Economics
+LTV : CAC
+1,050€
+Annual Revenue per Supplier
+3.5%
+of GMV
+Platform Take Rate
+
+Competitive Benchmark
+Matrix
+Appendix / Competitive Benchmark MatrixPitch Deck
+STARTUP_NAME
+Feature / Platform STARTUP_NAME Europages Alibaba Trade Fairs
+Geography Focus Europe-focused. Built to connect EU suppliers with global buyers. Global Asia-heavy Regional
+Verification EU-compliant supplier verification. Minimal Limited (esp. EU) None
+RFQ / Order Flow Integrated end-to-end workflow. No Basic Offline only
+Payments & Escrow Stripe-powered checkout with split payments. No Partial Manual
+Onboarding Cost Barrier-free entry for suppliers. €200+/yr €1,000+/yr €5K–€20K/booth
+UI / Usability Modern, UX-first, mobile responsive. Dated Cluttered N/A
+Messaging & Tracking Built-in live messaging and status tracking. None Some None
+Logistics Integration Designed to integrate with fulfillment and freight tools. No Partial Not applicable
+
+Appendix / SOM Rationale & Market SegmentationPitch Deck
+STARTUP_NAME
+SOM Rationale &
+Market Segmentation
+Our €150M initial obtainable market (SOM) is based on a bottom-up approach, targeting 500 active European suppliers, each
+transacting an average of €20K/year on the platform. This reflects a focused, realistic entry into a massive market, with clear constraints
+on onboarding capacity, quality control, and brand activation.
+We identify ~5,000 qualified supplier leads across platforms like Europages, public manufacturing directories, and trade fair databases (e.g.
+Texworld, Première Vision). Based on cold outreach benchmarks and pilot data, we project a 10% conversion rate, onboarding ~500
+verified suppliers by Q1 2026.
+The €20K annual GMV per supplier estimate is conservative, aligned with typical small-batch B2B production orders in home, lifestyle, and
+wellness categories.
+SOM Breakdown
+5,000 leads × 10% conversion → 500 suppliers
+500 suppliers × €20K annual GMV = €150M
+Revenue model: 3.5% take rate = €5.25M long-term annual revenue
+potential
+Market Size Validation
+EU manufacturing output across fashion, homeware, and lifestyle
+segments exceeds €450B annually, Eurostat (2023). Nearshoring
+demand continues to grow, McKinsey (2022) reports 67% of European
+brands plan to shift sourcing closer to home within the next 3 years
+to reduce risk and meet compliance goals.
+
+Appendix / Exit ROI & Valuation Milestones
+STARTUP_NAME is built as core infrastructure for
+European sourcing, not an opportunistic
+marketplace.
+As supplier workflows, payments, and logistics
+consolidate into a single system of record, value
+compounds through retention, transaction depth,
+and embedded financial flows.
+This creates multiple strategic outcomes, including
+large-scale acquisition or independent profitability,
+with valuation driven by infrastructure economics,
+not short-term revenue.
+Onboard 50–100 verified suppliers.
+Payments, workflows, and compliance live.
+Monetization starts via Pro plans (€120/year).
+No transactions yet.
+2025 – Foundation & Supply Build
+Supplier base grows to 300–500.
+First transactions executed as demand is activated.
+~€300K revenue, positive EBITDA, >80% net margin.
+2026 – Demand Activation & First GMV
+Platform becomes system of record for sourcing.
+€1M+ revenue visibility, €400K–€600K EBITDA potential.
+Valuation driven by infrastructure control, not early GMV
+→ €15M–€30M+ outcomes.
+2027 – Infrastructure Scale
+Pitch Deck
+STARTUP_NAME
+Exit ROI & Valuation
+Milestones
+
+Pitch Deck Contact Info
+STARTUP_NAME
+Q&A
+FOUNDER_NAME
+Founder & CEO
+FOUNDER_EMAIL
+STARTUP_WEBSITE

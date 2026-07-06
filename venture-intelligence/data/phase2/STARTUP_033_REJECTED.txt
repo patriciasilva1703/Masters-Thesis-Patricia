@@ -1,0 +1,495 @@
+Family Health Care.
+Finally Integrated.
+For Your Family’s Health
+
+Families face a fragmented healthcare
+system that is difficult to navigate and
+leads to emotional exhaustion.
+The burden falls on caregivers, who must
+make complex decisions without support,
+time, or knowledge.
+Care is chaotic and inefficient.
+STARTUP_NAME Problem
+62%
+43%
+of families feel that the available
+healthcare solutions are inefficient or
+temporary.
+of families do not know where to start
+when a problem arises.
+A fragmented
+system, with
+scattered
+solutions.
+approx.
+
+of the Portuguese population is over 65.
+The highest percentage in the EU.
+STARTUP_NAME Why Now
+25%
+88%
+of seniors who require care do not have access to
+nursing homes due to insufficient infrastructure.
+It has never been
+more urgent to care
+for those who care
+for others and for
+those they care for.
+While the system grows increasingly
+complex and harder to navigate, the
+country is aging rapidly.
+Resulting in rising pressure on families
+and escalating care needs, every year.
+Nationwide, only 1 in 10 seniors can secure
+a place in a nursing home.
+approx.
+
+STARTUP_NAME Beachhead
++1M
+informal caregivers in
+Portugal.
+71%
+experience physical and
+emotional exhaustion.
+The most significant
+pain point today:
+adult children caring
+for their parents.
+With a system that evolves slowly, or not at
+all, this is the segment facing the most
+urgency, the toughest decisions, and the
+highest demand for help.
+They’re known as Informal Caregivers.
+Of which 48% juggle caregiving with full-
+time jobs.
+
+STARTUP_NAME
+An integrated system,
+to care for the family.
+Combining human companionship,
+technology, and a network of services to
+bring clarity and peace of mind to
+families.
+Caring for those who care, for the
+well-being of those being cared for.
+STARTUP_NAME Solution
+Family Health
+Manager (“FHM”)
+360º
+Diagnostic
+Personalised
+Family Plan
+Continuous
+Care
+Partner
+Ecosystem
+Digital
+Platform
+The basis of our solution. A
+manager dedicated to
+centralising decisions,
+coordinating interventions,
+and accompanying the
+evolution over time.
+A thorough assessment
+of the health status,
+challenges, and family
+context, across various
+pillars of health.
+With routines, preventive
+care, clear objectives,
+and steps tailored to
+each family's reality and
+capacity.
+Monitoring evolution
+and effectiveness, always
+ensuring that care
+survives changes or
+emergencies.
+A hub where the family
+finds the plan, alerts,
+simplified history,
+routines, and direct
+access to the FHM.
+A trusted and curated
+network of clinics,
+therapeutic services, and
+well-being, integrated
+into the family plan.
+
+Our approach in three steps
+STARTUP_NAME Product
+We carry out a complete and
+multidimensional assessment of the
+elderly person, the family context and the
+home environment, producing clear
+diagnostics and strategic reports that
+guide the implementation of solutions by
+partners in an efficient, aligned manner.
+Comprehensive
+Assessment & Diagnosis
+Planning
+& Coordination
+Support
+& Optimisation
+Based on the assessment, we develop
+personalised care plans, aligned with
+the real needs, wishes and capabilities
+of the family, integrating partner
+solutions. The result is cohesive,
+operationally-efficient, and optimised
+execution.
+The FHM supports and monitors the
+implementation of the plan, using
+digital tools to produce alerts, analyse
+data, and adjust care. This ensures the
+plan evolves dynamically, guaranteeing
+effectiveness, safety and measurable
+impact for the family.
+1. 2. 3.
+
+STARTUP_NAME Process
+Notes: (1) This assessment integrates validated principles from the Calgary Family Assessment Model (CFAM) and applies a structured logic based on scientific scales including PHQ-4, Zarit-12, DUKE-UNC-11, and APGAR Family.
+FHM and Lead have an
+initial video call
+FHM builds the
+personalised STARTUP_NAME plan
+FHM coordinates and
+initiates implementation
+of the plan
+FHM and Client make
+alignment video calls
+FHM and Lead validate
+the plan in a video call
+FHM and Client have a
+final video call
+The caregiver provides the
+essential data for STARTUP_NAME to assess
+the family situation and begin
+the process.
+The caregiver receives a summary of
+the assessment with scores based
+on scientific scales and an indication
+of the main risks and needs.
+(1)
+The FHM deepens the
+diagnostic, clarifies problems,
+and collects all the information
+necessary to structure the plan.
+The FHM identifies practical solutions,
+defines priorities, organises resources,
+and prepares an intervention plan
+tailored to the family.
+Final review of the plan, explanation
+of the solutions, clarification, and
+confirmation before proceeding to
+implementation.
+FHM contacts suppliers, schedules
+services, coordinates interventions,
+and ensures total plan effectiveness.
+Adjustments to the plan based
+on the evolution of the family’s
+and caregiver’s situation.
+Feedback on implementation,
+collection of post-evaluation
+feedback, and process closure.
+Ability to retain the FHM for
+ongoing support and solving new
+family challenges.
+Conversion
+Implementation
+Deliberation
+Lead receives preliminary
+diagnostic by email
+Lead completes the initial
+digital assessment
+Support
+Client subscribes to
+ongoing STARTUP_NAME support
+
+FHM and Lead have an
+initial video call
+FHM builds the
+personalised STARTUP_NAME plan
+FHM coordinates and
+initiates implementation
+of the plan
+FHM and Client make
+alignment video calls
+FHM and Lead validate
+the plan in a video call
+FHM and client have a
+final video call
+Conversion
+Implementation
+Deliberation
+Lead receives preliminary
+diagnostic by email
+Lead completes the initial
+digital assessment
+Support
+Client subscribes to
+ongoing STARTUP_NAME support
+STARTUP_NAME Process
+20€ 100€
+517€
+access fee deducted from
+marketing costs
+base fee to cover the FHM’s initial working
+hours (deducted from the service fee)
+base fee for
+ongoing support
+average of the service fees calculated for our case-mix,
+adjusted to the specific complexity of each family
+100€
+
+STARTUP_NAME Business Model (2/2)
+Notes: (1) In June and December of each year, the Net Total LTV / Net CAC ratio is negatively affected due to the payment of the Marketing Director's holiday pay.
+Sustainable
+growth
+with a focus on
+the long term
+By the end of Y1 we reach our
+efficiency crossover point: net total
+LTV exceeds net CAC, and each family
+starts to generate net positive value.
+From this point onwards, efficiency
+accelerates every quarter, with the Net
+Total LTV / Net CAC ratio exceeding
+3.5x by the end of Y3, sustained by a
+decreasing CAC and higher retention. 
+0.0x
+0.5x
+1.0x
+1.5x
+2.0x
+2.5x
+3.0x
+3.5x
+4.0x
+€0
+€100
+€200
+€300
+€400
+€500
+€600
+€700
+Q1-Y1 Q2-Y1 Q3-Y1 Q4-Y1 Q1-Y2 Q2-Y2 Q3-Y2 Q4-Y2 Q1-Y3 Q2-Y3 Q3-Y3 Q4-Y3
+Key:
+See appendix at the end for additional detail
+Net CAC (€) 
+Net Total LTV / Net CAC (x)
+(1)
+
+STARTUP_NAME Go to Market
+Creation of the initial partner network
+(services and solutions for families).
+Product validation with B2C clients.
+Testing and adjustment of pricing based on
+the real case-mix.
+Digital marketing and performance
+campaigns.
+Active and consistent presence on social
+media and at events.
+Partial automation of onboarding and initial
+evaluation.
+Structured collection of family health data
+for the creation of the AI model.
+Harmonisation and organisation of client
+and service data.
+Creation and training of the personalised
+STARTUP_NAME AI model (diagnostic, scoring, risk
+prioritisation).
+Optimisation of internal processes and the
+operational funnel.
+Hiring of essential personnel (i.e., FHMs).
+Definition of playbooks and service
+guidelines.
+Development of a B2B2C network
+(insurance, advisers, medical clinics,
+municipalities).
+Offering the STARTUP_NAME service to major partners
+as a benefit or integrated solution.
+Scaling of the national network of clinical
+and social partners.
+Geographical expansion and replication of
+the model.
+Sustainable Profitability
+Launch Consolidation Expansion
+Months 1-12 Months 13-24 Months 24+
+
+STARTUP_NAME Market
+A vast and
+expanding market
+Support for the elderly in Portugal
+already moves billions of euros per
+year, combining informal care,
+home care services, and direct
+spending by families.
+A fragmented ecosystem that is
+difficult to navigate and under
+strong growth pressure, driven by
+accelerated ageing and the
+increasing burden on those who
+provide care.
+5-9B€ 
+1-2B€
+SAM
+TAM
+Total market for elderly
+support: informal care, home
+care services, long-term care,
+and direct spending by families
+Families with elderly people
+aged 65+ who have informal
+care needs and whose needs
+would benefit from integrated
+coordination.
+Achievable share with a focus on
+adoption by middle / upper-
+middle class families in urban
+areas, with average annual
+tickets of ~€1.5-1.8k.
+45-80M€
+SOM
+Total Addressable
+Market
+Serviceable
+Available Market
+Serviceable
+Obtainable Market
+
+STARTUP_NAME Vision & Expansion
+The next steps
+in family care
+After validating our system, we will
+evolve towards a complete system
+for family health management,
+acting on one of the biggest
+modern gaps in family health.
+A platform where each stage of life
+has continuous support, integrated
+data, and decisions guided by
+specialists and technology.
+Support for Parenthood
+and Children's Health
+Mental Health and Well-Being
+Management of Chronic Diseases
+
+STARTUP_NAME The Pledge
+Why Us 
+€200K 
+Request
+“Suscalable” plan: Convertible note:
+€50K request 
+€1M valuation cap
+& 20% discount
+45%
+28%
+17%
+10%
+Sales & Marketing
+Product Development
+Management
+Office, Incubation
+& Co-LIving
+Total Needs
+Massive, fragmented market
+with no clear owner
+40-50M informal caregivers
+underserved in Europe
+Only fully integrated family-care system
+High-retention, recurring revenue
+Data flywheel for leveraging AI
+The right team
+
+STARTUP_NAME Our Team
+CO-FOUNDER_NAME_1
+Co-Founder & CEO
+CO-FOUNDER_NAME_2
+Co-Founder & CFO
+TEAM_MEMBER_NAME_1
+Operations
+Management
+TEAM_MEMBER_NAME_2
+Product
+Management
+TEAM_MEMBER_NAME_3
+Marketing & Strategy
+Management
+TEAM_MEMBER_NAME_4
+Web & Design
+Management
+TEAM_MEMBER_NAME_5
+Care Team
+Management
+A multidisciplinary
+team working daily
+on building STARTUP_NAME
+
+STARTUP_NAME Our Advisors & Partners
+Advised By
+ADVISOR_NAME_1
+President @APMGF
+ADVISOR_NAME_2
+Founder & Health Mentor
+@EIT
+ADVISOR_NAME_3
+National Community
+Officer @EIT
+ADVISOR_NAME_4
+Co-Founder & Non-Executive
+Board Member
+@COREangels
+ADVISOR_NAME_5
+Marketing Consultant
+& University Professor
+ADVISOR_NAME_6
+Community Nursing
+Master’s Director
+ADVISOR_NAME_7
+Strategy Business
+Partner @Partneer
+ADVISOR_NAME_8
+President & Founder
+@Forum Saúde XXI
+Partnered With
+Recognized By
+3rd Most Promising
+Health Tech Startup
+of 2025 in Portugal
+
+Get in touch:
+For Your Family’s Health
+STARTUP_EMAIL Email:
+STARTUP_CONTACT_NUMBER STARTUP_WEBSITE
+
+STARTUP_NAME Business Model
+Appendix: Notes on Net Total LTV / Net CAC
+Geral:
+▪ In June and December of each year, the Net Total LTV / Net CAC ratio is negatively affected due to the payment of the Marketing Director's holiday pay.
+▪ The price of €517 is an average of the service fees calculated for our case-mix, adjusted to the specific complexity of each family in accordance with scientifically calculated metrics after
+gathering data during the initial diagnostic and subsequent video calls:
+ꟷ The greater the family’s complexity, the greater the number of hours required for FHM execution.
+ꟷ A price of €430 will be charged for a low-complexity family, €515 for a medium-complexity family, and €605 for a high-complexity family.
+Net CAC:
+▪ Includes marketing expenses deducted by the €20 access fee.
+▪ Includes the Marketing Director's salary.
+▪ Includes salaries paid to FHMs
+(1) 
+relating to the initial video call, development of the plan, and validation video call (i.e., during the conversion period)
+(2)
+.
+Implementation Net LTV:
+▪ One-off payment of €517 (includes the base fee) upon the start of the implementation phase.
+▪ Deduction of salaries paid to FHMs (i.e., COGS)
+(3)
+.
+Support Net LTV:
+▪ Payment of a base fee of €100 per month for an average support duration of 3 months.
+▪ Deduction of salaries paid to FHMs (i.e., COGS) 
+(3)
+.
+Notes: (1) €14.64 per hour corresponding to an equivalent monthly salary of €2,460 (social security included). (2) This portion of the FHM's salaries is accounted for as a cost of sales and therefore does not belong to the COGS function. Assumes that the average number of hours required during
+lead conversion is 5 hours per client per month. (3) For implementation and ongoing support, the average monthly hours required by the FHM per client are, respectively, 8 and 5 hours.
